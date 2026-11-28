@@ -6951,5 +6951,31 @@
   "ig_id": "18205293274382392",
   "fb_id": "1382195514976052_122123540697500466",
   "th_id": "18118766519104196"
+ },
+ {
+  "id": "20261128-2157-t1",
+  "ts": "2026-11-28T21:58:44+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "infinito",
+  "hook": "dato_preciso",
+  "tema_clave": "idea:infinito",
+  "area": "0.999… = 1: si 1/3 = 0.333…, multiplicar por 3 da 0.999… = 1; no hay ningún número entre ellos.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202610260350-18",
+  "frase_id": null,
+  "tema": "0.999… = 1 con 10x − x = 9",
+  "titulo": "$0.999\\ldots$ no se acerca a 1: **es** 1",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17990326932092873",
+  "fb_id": "1382195514976052_122123689953500466",
+  "th_id": "18120213428468204"
  }
 ]
