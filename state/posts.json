@@ -7107,5 +7107,31 @@
   "ig_id": "17935972176422178",
   "fb_id": "1382195514976052_122123810307500466",
   "th_id": "18003356031012660"
+ },
+ {
+  "id": "20261129-2159-t1",
+  "ts": "2026-11-29T22:00:16+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "demostracion",
+  "hook": "historia",
+  "tema_clave": "el área del círculo desenrollando anillos",
+  "area": "el área del círculo desenrollando anillos",
+  "key": null,
+  "nivel": "general",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": "Domingo de demostraciones",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "área del círculo desenrollando anillos: el triángulo de Arquímedes",
+  "titulo": "Arquímedes probó que un círculo mide lo mismo que un **triángulo**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18097989419160936",
+  "fb_id": "1382195514976052_122123953515500466",
+  "th_id": "17896081845618440"
  }
 ]
