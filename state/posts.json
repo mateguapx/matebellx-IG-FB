@@ -6977,5 +6977,31 @@
   "ig_id": "17990326932092873",
   "fb_id": "1382195514976052_122123689953500466",
   "th_id": "18120213428468204"
+ },
+ {
+  "id": "20261129-0011-t2",
+  "ts": "2026-11-29T00:12:20+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "identidad",
+  "hook": "historia",
+  "tema_clave": "libro:GEOMETRIA",
+  "area": "la elipse",
+  "key": "GEOMETRIA",
+  "nivel": "bach",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "Kepler (1609): la órbita de Marte es una elipse con el Sol en un foco",
+  "titulo": "En 1609, Kepler escribió que Marte recorre una **elipse**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18117920450170723",
+  "fb_id": "1382195514976052_122123710395500466",
+  "th_id": "18026773412718411"
  }
 ]
