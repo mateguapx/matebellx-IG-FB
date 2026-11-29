@@ -7029,5 +7029,31 @@
   "ig_id": "18224322790343664",
   "fb_id": "1382195514976052_122123773767500466",
   "th_id": "18119544544838098"
+ },
+ {
+  "id": "20261129-0952-t4",
+  "ts": "2026-11-29T09:53:25+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "infinito",
+  "hook": "historia",
+  "tema_clave": "idea:infinito",
+  "area": "π es irracional (Lambert, 1761): sus decimales nunca se repiten en bloque; ninguna fracción p/q lo iguala.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "fractal",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202610190351-23",
+  "frase_id": null,
+  "tema": "Lambert (1761): π es irracional",
+  "titulo": "En 1761, Lambert probó que $\\pi$ **nunca** será una fracción",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17935972176422178",
+  "fb_id": "1382195514976052_122123810307500466",
+  "th_id": "18003356031012660"
  }
 ]
