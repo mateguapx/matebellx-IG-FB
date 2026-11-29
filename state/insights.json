@@ -8,13 +8,13 @@
    "fondo": "espiral",
    "score": 5.0,
    "metricas": {
-    "reach": 6447,
+    "reach": 6497,
     "shares": 4,
     "saved": 45,
     "follows": 16,
     "profile_visits": 26,
-    "views": 18777,
-    "likes": 287,
+    "views": 18892,
+    "likes": 289,
     "comments": 1
    }
   },
@@ -24,15 +24,15 @@
    "hook": "pregunta",
    "tema": "al-Juarismi: de su libro viene álgebra y de su nombre, algoritmo",
    "fondo": "funciones",
-   "score": 4.986,
+   "score": 4.322,
    "metricas": {
-    "reach": 3757,
+    "reach": 4227,
     "shares": 1,
-    "saved": 25,
+    "saved": 29,
     "follows": 3,
-    "profile_visits": 11,
-    "views": 10754,
-    "likes": 154,
+    "profile_visits": 12,
+    "views": 12011,
+    "likes": 165,
     "comments": 0
    }
   },
@@ -42,34 +42,34 @@
    "hook": "historia",
    "tema": "Hipatia y la Aritmética de Diofanto: partir 16 en dos cuadrados",
    "fondo": "fractal",
-   "score": 4.77,
+   "score": 4.168,
    "metricas": {
-    "reach": 4180,
+    "reach": 4307,
     "shares": 0,
     "saved": 23,
     "follows": 4,
     "profile_visits": 11,
-    "views": 12466,
-    "likes": 168,
+    "views": 12873,
+    "likes": 171,
     "comments": 0
    }
   }
  ],
  "bottom": [
   {
-   "titulo": "Lleva el nombre de Gram y Schmidt, pero Laplace ya lo **usaba** antes",
-   "formato": "demostracion",
-   "hook": "historia",
-   "tema": "Gram-Schmidt: lleva el nombre de Gram (1883) y Schmidt (1907), pero Laplace ya lo usaba",
-   "fondo": "geometria",
-   "score": 0.334,
+   "titulo": "¿Sabías que este **conejo** sale de iterar $z^2+c$ con un solo $c$?",
+   "formato": "curva",
+   "hook": "pregunta",
+   "tema": "conejo de Douady: Julia con c ≈ −0.1226 + 0.7449i",
+   "fondo": "rejilla",
+   "score": 0.376,
    "metricas": {
-    "reach": 13,
+    "reach": 15,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 41,
+    "views": 29,
     "likes": 0,
     "comments": 0
    }
