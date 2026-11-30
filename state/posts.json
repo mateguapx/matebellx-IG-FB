@@ -7185,5 +7185,31 @@
   "ig_id": "18131645545885120",
   "fb_id": "1382195514976052_122124053607500466",
   "th_id": "18137681512684474"
+ },
+ {
+  "id": "20261130-1106-t4",
+  "ts": "2026-11-30T11:07:14+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "demostracion",
+  "hook": "historia",
+  "tema_clave": "idea:demostracion",
+  "area": "log₂ 3 es irracional: si fuera p/q, entonces 2ᵖ = 3^q, pero un lado es par y el otro impar.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "espiral",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": "Domingo de demostraciones",
+  "idea_id": "202610260350-05",
+  "frase_id": null,
+  "tema": "log₂ 3 es irracional por paridad",
+  "titulo": "Una prueba de dos líneas: $\\log_2 3$ jamás será una **fracción**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18109568696201673",
+  "fb_id": "1382195514976052_122124099381500466",
+  "th_id": "18121800911597507"
  }
 ]

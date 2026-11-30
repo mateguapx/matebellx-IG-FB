@@ -333,7 +333,7 @@
   "formato": "demostracion",
   "idea": "log₂ 3 es irracional: si fuera p/q, entonces 2ᵖ = 3^q, pero un lado es par y el otro impar.",
   "creada": "20261026",
-  "usada": null
+  "usada": "2026-11-30T11:07:14+00:00"
  },
  {
   "id": "202610260350-06",
