@@ -7159,5 +7159,31 @@
   "ig_id": "18078018866724407",
   "fb_id": "1382195514976052_122123994615500466",
   "th_id": "18508330633100427"
+ },
+ {
+  "id": "20261130-0708-t3",
+  "ts": "2026-11-30T07:09:44+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "pregunta",
+  "tema_clave": "curva:cardioide",
+  "area": "cardioide r = 1 − cos θ (forma de corazón)",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": "cardioide",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "el cuerpo principal del conjunto de Mandelbrot es una cardioide",
+  "titulo": "¿Sabías que el cuerpo del conjunto de Mandelbrot es este **corazón**?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18131645545885120",
+  "fb_id": "1382195514976052_122124053607500466",
+  "th_id": "18137681512684474"
  }
 ]
