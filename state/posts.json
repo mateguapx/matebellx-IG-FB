@@ -7133,5 +7133,31 @@
   "ig_id": "18097989419160936",
   "fb_id": "1382195514976052_122123953515500466",
   "th_id": "17896081845618440"
+ },
+ {
+  "id": "20261130-0100-t2",
+  "ts": "2026-11-30T01:01:35+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "demostracion",
+  "hook": "historia",
+  "tema_clave": "libro:LINEAL",
+  "area": "valores y vectores propios",
+  "key": "LINEAL",
+  "nivel": "uni",
+  "fondo": "rejilla",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "Cauchy (1829): las matrices simétricas reales tienen valores propios reales",
+  "titulo": "Cauchy, 1829: si $A$ es simétrica, sus valores propios son **reales**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18078018866724407",
+  "fb_id": "1382195514976052_122123994615500466",
+  "th_id": "18508330633100427"
  }
 ]
