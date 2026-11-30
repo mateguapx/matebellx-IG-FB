@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "demostracion",
+ "hook": "metafora",
+ "tema_clave": "idea:demostracion",
+ "area": "√2 es irracional: si √2 = p/q en mínimos términos, p² = 2q² obliga a p y q a ser pares, contradicción (prueba clásica griega).",
+ "key": null,
+ "nivel": "general",
+ "fondo": "fractal",
+ "curva_tipo": null,
+ "serie": "Domingo de demostraciones",
+ "idea_id": "202610190351-00",
+ "frase_id": null,
+ "semilla": 105382,
+ "modo": "explotar",
+ "fecha": "2026-12-06",
+ "tema": "√2 es irracional por paridad",
+ "caption": "Domingo de demostraciones: √2 no es una fracción.\nSupón que √2 = p/q, ya simplificada. Entonces p² = 2q², así que p² es par y p también: p = 2k. Sustituyendo, 4k² = 2q², o sea q² = 2k², y q también es par.\nPero si p y q son pares, la fracción no estaba simplificada. La suposición se contradice sola.\nEsta prueba tiene más de dos mil años y sigue intacta.\nMándaselo a quien te enseñó a demostrar.\n#matebellx #mateguapo #demostracion #irracionales",
+ "threads": "√2 no es una fracción, y la prueba cabe en dos líneas 💛 Si √2 = p/q simplificada, p² = 2q² obliga a p a ser par; luego q también. Pero entonces no estaba simplificada. Una contradicción con más de dos mil años. ¿Quién te la enseñó?",
+ "slides": [
+  {
+   "title": "$\\sqrt{2}$ es una **promesa** que ninguna fracción puede cumplir",
+   "text": "Si $\\sqrt2=p/q$ simplificada, $p$ y $q$ salen pares: entonces no estaba simplificada.",
+   "display": "\\begin{aligned}p^2=2q^2\\ &\\Rightarrow\\ p=2k\\\\ 4k^2=2q^2\\ &\\Rightarrow\\ q^2=2k^2\\ \\Rightarrow\\ q\\ \\text{par}\\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

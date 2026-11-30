@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "infinito",
+ "hook": "historia",
+ "tema_clave": "idea:infinito",
+ "area": "La serie armónica 1 + 1/2 + 1/3 + … crece sin límite (Oresme, c. 1350, agrupando términos), pero para pasar de 10 hacen falta 12 367 términos.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "funciones",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202611230351-16",
+ "frase_id": null,
+ "semilla": 133467,
+ "modo": "explorar",
+ "fecha": "2026-12-07",
+ "tema": "serie armónica: Oresme probó que diverge; 12 367 términos para pasar de 10",
+ "caption": "Los sumandos de 1 + 1/2 + 1/3 + 1/4 + … se vuelven diminutos, y aun así la suma crece sin límite.\nNicole Oresme lo probó hacia 1350 agrupando: 1/3 + 1/4 supera 1/2, de 1/5 a 1/8 también, de 1/9 a 1/16 otra vez. Mitades sin fin.\nPero la subida es lentísima: hasta el término 12 366 la suma sigue por debajo de 10; con el 12 367 lo rebasa.\nMándaselo a quien avanza despacio pero no se detiene.\n#matebellx #mateguapo #infinito #series",
+ "threads": "1 + 1/2 + 1/3 + 1/4 + … no tiene techo 💛 Oresme lo probó hacia 1350 agrupando términos que siempre superan 1/2. Pero sube despacísimo: para pasar de 10 necesitas 12 367 términos. ¿Cuántos crees que hacen falta para pasar de 20?",
+ "slides": [
+  {
+   "title": "Hacia 1350, Oresme probó que esta suma no tiene **techo**",
+   "text": "Pero sube con una calma enorme: para pasar de 10 hacen falta 12 367 términos.",
+   "display": "1+\\tfrac12+\\underbrace{\\tfrac13+\\tfrac14}_{>\\frac12}+\\underbrace{\\tfrac15+\\cdots+\\tfrac18}_{>\\frac12}+\\cdots=\\infty",
+   "layout": "normal"
+  }
+ ]
+}

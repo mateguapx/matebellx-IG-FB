@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "historia",
+ "hook": "historia",
+ "tema_clave": "idea:historia",
+ "area": "John Nash obtuvo su doctorado en 1950 con una tesis de 28 páginas sobre juegos no cooperativos; le valió el Nobel de Economía de 1994.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "lissajous",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202611230351-12",
+ "frase_id": null,
+ "semilla": 223151,
+ "modo": "explorar",
+ "fecha": "2026-12-03",
+ "tema": "John Nash: tesis de 28 páginas (1950) y Nobel 1994",
+ "caption": "En 1950, John Nash se doctoró en Princeton con una tesis de 28 páginas sobre juegos no cooperativos. En ella demostró que todo juego finito tiene al menos un equilibrio, si se permiten estrategias mixtas: un estado donde nadie mejora cambiando solo su jugada.\nEsa idea transformó la economía, la biología y la política. En 1994 compartió el Nobel de Economía con Harsanyi y Selten.\nMándaselo a alguien con quien siempre terminas en empate.\n#matebellx #mateguapo #nash #teoriadejuegos",
+ "threads": "28 páginas 💛 Eso midió la tesis de John Nash en 1950. Ahí probó que en todo juego finito existe un equilibrio: un punto donde nadie gana cambiando solo su estrategia. 44 años después le dio el Nobel de Economía. ¿Has estado en un equilibrio de Nash sin saberlo?",
+ "slides": [
+  {
+   "title": "Una tesis de 28 páginas en 1950 le dio a Nash el **Nobel** de 1994",
+   "text": "En un equilibrio de Nash, nadie gana cambiando solo su estrategia si los demás no cambian la suya.",
+   "display": "u_i(s_i^*,s_{-i}^*)\\ \\ge\\ u_i(s_i,s_{-i}^*)",
+   "layout": "normal"
+  }
+ ]
+}

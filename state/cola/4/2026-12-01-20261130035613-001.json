@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "historia",
+ "hook": "historia",
+ "tema_clave": "Carl Friedrich Gauss de niño",
+ "area": "Carl Friedrich Gauss de niño",
+ "key": null,
+ "nivel": "general",
+ "fondo": "red",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 914444,
+ "modo": "explotar",
+ "fecha": "2026-12-01",
+ "tema": "Gauss niño y la suma de 1 a 100 por parejas",
+ "caption": "Se cuenta que un maestro puso a su clase a sumar del 1 al 100 para tenerla ocupada, y que el pequeño Carl Friedrich Gauss entregó la respuesta casi enseguida: 5050.\nEl truco es mirar la fila desde los dos extremos. 1 + 100, 2 + 99, 3 + 98… Siempre 101, y hay 50 parejas.\nLa anécdota viene de sus biógrafos y quizá creció con los años; la idea es exacta.\nMándaselo a quien siempre encuentra el atajo.\n#matebellx #mateguapo #gauss #historiadelasmatematicas",
+ "threads": "Se cuenta que Gauss, de niño, sumó del 1 al 100 mientras sus compañeros apenas empezaban 💛 Juntó el primero con el último: 1 + 100, 2 + 99… siempre 101, y hay 50 parejas. Total: 5050. Quizá la anécdota creció con los años, pero el truco es perfecto. ¿Lo conocías?",
+ "slides": [
+  {
+   "title": "Se cuenta que Gauss, de niño, sumó del 1 al 100 **antes** que todos",
+   "text": "Juntó extremos: 1 + 100, 2 + 99, 3 + 98… son 50 parejas que suman 101 cada una.",
+   "display": "1+2+\\cdots+100=\\frac{100\\cdot 101}{2}=5050",
+   "layout": "normal"
+  }
+ ]
+}

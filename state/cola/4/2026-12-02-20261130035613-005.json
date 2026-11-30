@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "historia",
+ "hook": "historia",
+ "tema_clave": "idea:historia",
+ "area": "Niels Henrik Abel probó en 1824 que no hay fórmula con radicales para la ecuación general de quinto grado; murió en 1829 a los 26 años.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "funciones",
+ "curva_tipo": null,
+ "serie": "Bellxs de la historia",
+ "idea_id": "202611230351-03",
+ "frase_id": null,
+ "semilla": 844104,
+ "modo": "explotar",
+ "fecha": "2026-12-02",
+ "tema": "Abel y la ecuación de quinto grado (1824)",
+ "caption": "Bellxs de la historia: Niels Henrik Abel.\nLa de grado 2 se conocía desde la Antigüedad; las de grado 3 y 4, desde el Renacimiento. Durante siglos se buscó la de grado 5. En 1824, Abel, noruego y sin recursos, demostró que no existe para la ecuación general (Ruffini lo había intentado en 1799 con una prueba incompleta).\nMurió en 1829, a los 26 años.\nMándaselo a quien no se rinde con un problema difícil.\n#matebellx #mateguapo #abel #historiadelasmatematicas",
+ "threads": "Hubo fórmula con raíces para ecuaciones de grado 2, 3 y 4, y durante siglos se buscó la de grado 5. En 1824, Niels Henrik Abel probó que no existe 💛 Murió en 1829, con solo 26 años. A veces demostrar que algo es imposible es la respuesta más bella. ¿Conocías su historia?",
+ "slides": [
+  {
+   "title": "Abel vivió 26 años y le bastaron para cerrar un problema de **siglos**",
+   "text": "En 1824 probó que la ecuación general de grado 5 no se puede resolver con radicales.",
+   "display": "ax^5+bx^4+cx^3+dx^2+ex+f=0",
+   "layout": "normal"
+  }
+ ]
+}

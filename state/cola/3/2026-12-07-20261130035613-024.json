@@ -1,0 +1,34 @@
+{
+ "tipo": 3,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "curva",
+ "hook": "metafora",
+ "tema_clave": "curva:cardioide",
+ "area": "cardioide r = 1 − cos θ (forma de corazón)",
+ "key": null,
+ "nivel": "general",
+ "fondo": "rejilla",
+ "curva_tipo": "cardioide",
+ "serie": "Ecuación del día",
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 925560,
+ "modo": "explorar",
+ "fecha": "2026-12-07",
+ "tema": "micrófonos cardioides: patrón de captación en forma de cardioide",
+ "caption": "Ecuación del día: la cardioide.\nSi midieras cuánto capta un micrófono cardioide desde cada dirección y lo dibujaras alrededor de él, obtendrías esta curva: el máximo de un lado y cero exactamente hacia el pico. Por eso se usan en escenarios: oyen al cantante y casi no oyen a las bocinas de atrás.\nEl nombre viene del griego kardia, corazón.\nDedícasela a quien sabe escucharte.\n#matebellx #mateguapo #cardioide #curvas",
+ "threads": "Hay micrófonos que escuchan con forma de corazón 💛 Se llaman cardioides: si dibujas cuánto captan desde cada dirección, sale r = 1 − cos θ, con el máximo de un lado y cero hacia el pico. Por eso oyen a quien canta y no a las bocinas de atrás. ¿Quién sabe escucharte así?",
+ "slides": [
+  {
+   "title": "Hay micrófonos que **escuchan** con forma de corazón",
+   "text": "Se llaman cardioides: captan al máximo de un lado y nada en la dirección del pico.",
+   "display": "r=1-\\cos\\theta",
+   "curva": {
+    "tipo": "cardioide",
+    "params": {}
+   },
+   "layout": "curva"
+  }
+ ]
+}

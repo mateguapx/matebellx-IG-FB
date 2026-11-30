@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "naturaleza",
+ "hook": "pregunta",
+ "tema_clave": "idea:naturaleza",
+ "area": "Leyes de Plateau (1873): en la espuma de jabón las películas se juntan siempre de tres en tres a 120°; Jean Taylor lo demostró en 1976.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "espiral",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202610260350-25",
+ "frase_id": null,
+ "semilla": 772032,
+ "modo": "explorar",
+ "fecha": "2026-12-05",
+ "tema": "leyes de Plateau: películas de jabón de tres en tres a 120°",
+ "caption": "Mira de cerca la espuma del jabón: las películas nunca se juntan de cuatro en cuatro. Se encuentran siempre de tres en tres, formando ángulos de 120°, y esas líneas se juntan de cuatro en cuatro a unos 109.47°.\nJoseph Plateau lo describió en 1873, tras años de experimentos con alambres y jabón. Jean Taylor demostró en 1976 que las superficies que minimizan área solo pueden juntarse así.\nGuárdalo para tu próximo baño de burbujas.\n#matebellx #mateguapo #burbujas #naturaleza",
+ "threads": "La próxima vez que laves los trastes, mira la espuma 💛 Las paredes de las burbujas se juntan siempre de tres en tres, a 120°. Plateau lo observó en 1873 y Jean Taylor lo demostró en 1976. ¿Ya lo habías notado?",
+ "slides": [
+  {
+   "title": "¿Sabías que en la espuma las películas se unen de **tres** en tres?",
+   "text": "Plateau lo observó en 1873; Jean Taylor lo demostró en 1976.",
+   "display": "\\begin{aligned}\\text{películas:}&\\ \\ 3\\ \\text{a}\\ 120^\\circ\\\\ \\text{bordes:}&\\ \\ 4\\ \\text{a}\\ \\arccos\\!\\left(-\\tfrac13\\right)\\approx 109.47^\\circ\\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

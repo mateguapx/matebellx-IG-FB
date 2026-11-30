@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "infinito",
+ "hook": "historia",
+ "tema_clave": "idea:infinito",
+ "area": "Constante de Brun (1919): la suma de los inversos de los primos gemelos 1/3 + 1/5 + 1/5 + 1/7 + 1/11 + 1/13 + … converge a un número cercano a 1.902, aunque no sepamos si son infinitos.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "fractal",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202611230351-18",
+ "frase_id": null,
+ "semilla": 971997,
+ "modo": "explorar",
+ "fecha": "2026-12-04",
+ "tema": "constante de Brun (1919): la suma de inversos de primos gemelos converge",
+ "caption": "Los primos gemelos son parejas como 3 y 5, 11 y 13, 41 y 43. Nadie sabe si se acaban.\nAun así, en 1919 Viggo Brun demostró que la suma de sus inversos no crece sin límite: converge a un número que hoy se estima en 1.902. Con todos los primos, en cambio, la suma es infinita.\nEn 1994, calculando esta constante, Thomas Nicely descubrió un error en los procesadores Pentium.\nMándaselo a tu gemelo matemático.\n#matebellx #mateguapo #primos #infinito",
+ "threads": "Nadie sabe si los primos gemelos se acaban 💛 Pero en 1919 Viggo Brun probó que la suma de sus inversos es finita, y hoy se estima en 1.902. Y en 1994, calculándola, Thomas Nicely encontró un error en los procesadores Pentium. ¿Quién es tu gemelo matemático?",
+ "slides": [
+  {
+   "title": "En 1919, Brun probó que esta suma es **finita**, se acaben o no",
+   "text": "Inversos de los primos gemelos. Nadie sabe si hay infinitos, pero su suma converge; se estima en 1.902.",
+   "display": "\\left(\\tfrac13+\\tfrac15\\right)+\\left(\\tfrac15+\\tfrac17\\right)+\\left(\\tfrac1{11}+\\tfrac1{13}\\right)+\\cdots",
+   "layout": "normal"
+  }
+ ]
+}

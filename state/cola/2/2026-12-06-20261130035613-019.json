@@ -1,0 +1,30 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "identidad",
+ "hook": "asombro",
+ "tema_clave": "libro:PROBABILIDAD",
+ "area": "distribución normal",
+ "key": "PROBABILIDAD",
+ "nivel": "bach",
+ "fondo": "probabilidad",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 913088,
+ "modo": "explotar",
+ "fecha": "2026-12-06",
+ "tema": "integral de Gauss: el área bajo e^(−x²) es √π",
+ "caption": "La campana e^(−x²) no tiene nada redondo: es una exponencial que decae a ambos lados. Y sin embargo, el área total bajo ella es exactamente √π.\nEl π aparece porque, al elevar la integral al cuadrado, el problema se vuelve simétrico alrededor de un punto, como un círculo.\nPor eso la distribución normal lleva 1/√(2π) delante: es lo que hace que su área total sea 1.\nGuárdalo para cuando te digan que π es solo de círculos.\n#matebellx #mateguapo #probabilidad #pi",
+ "threads": "La campana e^(−x²) no tiene ningún círculo, y aun así su área total es √π 💛 El π aparece cuando elevas la integral al cuadrado y el problema se vuelve redondo. Por eso la normal lleva 1/√(2π) delante. ¿Quién te dijo que π era solo de círculos?",
+ "slides": [
+  {
+   "title": "Sin círculos a la vista, esta campana encierra **justo** $\\sqrt{\\pi}$",
+   "text": "Por eso la distribución normal lleva $\\tfrac{1}{\\sqrt{2\\pi}}$ delante: para que su área total sea 1.",
+   "display": "\\int_{-\\infty}^{\\infty} e^{-x^2}\\,dx=\\sqrt{\\pi}",
+   "layout": "normal"
+  }
+ ]
+}

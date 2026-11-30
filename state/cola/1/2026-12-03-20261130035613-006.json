@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "infinito",
+ "hook": "historia",
+ "tema_clave": "hay infinitos más grandes que otros (Cantor)",
+ "area": "hay infinitos más grandes que otros (Cantor)",
+ "key": null,
+ "nivel": "general",
+ "fondo": "espiral",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 277494,
+ "modo": "explotar",
+ "fecha": "2026-12-03",
+ "tema": "argumento diagonal de Cantor (1891): los reales no se pueden listar",
+ "caption": "Los pares y los naturales se emparejan uno a uno. Con los decimales eso falla.\nEn 1891, Georg Cantor lo mostró así: imagina una lista con todos los números entre 0 y 1. Construye uno nuevo cambiando la primera cifra del primero, la segunda del segundo, y así. Ese número difiere de todos los de la lista, así que ninguna lista los contiene todos.\nHay infinitos, y luego hay infinitos más grandes.\nMándaselo a quien dice que el infinito es uno solo.\n#matebellx #mateguapo #infinito #cantor",
+ "threads": "Hay infinitos más grandes que otros, y la prueba cabe en una diagonal 💛 Cantor, 1891: toma cualquier lista de decimales y cambia la cifra n del número n. El número que obtienes no está en la lista. Ninguna lista alcanza para todos los reales. ¿Te da vértigo?",
+ "slides": [
+  {
+   "title": "En 1891, Cantor probó con una **diagonal** que hay infinitos mayores",
+   "text": "Haz cualquier lista de decimales: cambia la cifra n del número n y obtienes uno que no está en ella.",
+   "display": "|\\mathbb{N}|<|\\mathbb{R}|",
+   "layout": "normal"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "identidad",
+ "hook": "pregunta",
+ "tema_clave": "libro:LINEAL",
+ "area": "matrices e inversas",
+ "key": "LINEAL",
+ "nivel": "uni",
+ "fondo": "rejilla",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 360344,
+ "modo": "explorar",
+ "fecha": "2026-12-02",
+ "tema": "serie de Neumann: (I − A)⁻¹ = I + A + A² + …",
+ "caption": "La fórmula de la serie geométrica, 1/(1 − x) = 1 + x + x² + …, también vale para matrices: (I − A)⁻¹ = I + A + A² + …, siempre que los valores propios de A tengan módulo menor que 1.\nSe llama serie de Neumann y aparece en economía (el modelo de Leontief), en redes y en métodos numéricos: invertir se vuelve sumar potencias.\nUna idea de bachillerato que sobrevive en dimensión n.\nCompártelo con quien está llevando álgebra lineal este semestre.\n#matebellx #mateguapo #algebralineal #matrices",
+ "threads": "La serie geométrica 1 + x + x² + … no solo sirve para números 💛 Con matrices, (I − A)⁻¹ = I + A + A² + …, si los valores propios de A tienen módulo menor que 1. Invertir una matriz se vuelve sumar sus potencias. ¿La habías visto en clase?",
+ "slides": [
+  {
+   "title": "¿Sabías que la serie geométrica también **invierte** matrices?",
+   "text": "Converge cuando todos los valores propios de $A$ tienen módulo menor que 1.",
+   "display": "(I-A)^{-1}=I+A+A^2+A^3+\\cdots",
+   "layout": "normal"
+  }
+ ]
+}

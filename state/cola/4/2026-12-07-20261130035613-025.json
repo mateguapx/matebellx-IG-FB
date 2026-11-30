@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "demostracion",
+ "hook": "asombro",
+ "tema_clave": "los ángulos de un triángulo suman 180°",
+ "area": "los ángulos de un triángulo suman 180°",
+ "key": null,
+ "nivel": "general",
+ "fondo": "espiral",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 336179,
+ "modo": "explorar",
+ "fecha": "2026-12-07",
+ "tema": "los ángulos de un triángulo suman 180° con una paralela (Euclides I.32)",
+ "caption": "Dibuja cualquier triángulo y, por el vértice de arriba, una recta paralela a la base. Los ángulos que se forman a cada lado son iguales a los de la base (ángulos alternos internos), y junto con el del vértice llenan una línea recta: 180°.\nEs la proposición 32 del libro I de los Elementos de Euclides.\nY depende del plano: en una esfera hay triángulos con tres ángulos rectos, que suman 270°.\nMándaselo a quien te dijo que la geometría era memorizar.\n#matebellx #mateguapo #geometria #demostracion",
+ "threads": "¿Por qué todo triángulo suma 180°? 💛 Traza por un vértice la paralela a la base: aparecen dos copias de los otros ángulos, y los tres juntos forman una línea recta. Euclides, libro I, proposición 32. Y en una esfera no funciona: hay triángulos de 270°. ¿Lo sabías?",
+ "slides": [
+  {
+   "title": "Una sola paralela basta para que todo triángulo sume **180°**",
+   "text": "Traza la paralela a la base por el vértice: los ángulos alternos copian a $\\alpha$ y $\\beta$.",
+   "display": "\\begin{aligned}\\alpha'&=\\alpha,\\qquad \\beta'=\\beta\\\\ \\alpha'+\\gamma+\\beta'&=180^\\circ\\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

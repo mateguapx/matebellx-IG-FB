@@ -1,0 +1,36 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "curva",
+ "hook": "asombro",
+ "tema_clave": "curva:rosa",
+ "area": "rosa polar r = cos(kθ); k entero da k pétalos si es impar y 2k si es par; k fraccionario da rosas entrelazadas",
+ "key": "EDO",
+ "nivel": "uni",
+ "fondo": "geometria",
+ "curva_tipo": "rosa",
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 736660,
+ "modo": "explotar",
+ "fecha": "2026-12-03",
+ "tema": "rosa r = cos(5θ/4): diez pétalos entrelazados tras cuatro vueltas",
+ "caption": "Con k entero, la rosa r = cos(kθ) se cierra en una vuelta. Con k = 5/4 no: el ángulo tiene que recorrer 8π, cuatro vueltas completas, para que todo coincida otra vez.\nEn cada vuelta los pétalos caen en un lugar nuevo, y al final quedan 10 entrelazados en un solo trazo continuo.\nUna fracción convierte una flor en un tejido.\nCompártelo con quien está aprendiendo coordenadas polares.\n#matebellx #mateguapo #curvas #polares",
+ "threads": "Con k = 5/4, la rosa r = cos(kθ) no se cierra en una vuelta 💛 Necesita cuatro, hasta θ = 8π, y deja 10 pétalos entrelazados en un solo trazo. Cambias un entero por una fracción y la flor se vuelve tejido. ¿Qué k probarías?",
+ "slides": [
+  {
+   "title": "Con $k=\\tfrac{5}{4}$, la rosa da **cuatro** vueltas antes de cerrarse",
+   "text": "Si $k=p/q$ y $p$ o $q$ es par, la curva se cierra en $2q\\pi$: aquí $8\\pi$, con 10 pétalos entrelazados.",
+   "display": "r=\\cos(\\tfrac{5}{4}\\theta)",
+   "curva": {
+    "tipo": "rosa",
+    "params": {
+     "k": 1.25
+    }
+   },
+   "layout": "curva"
+  }
+ ]
+}

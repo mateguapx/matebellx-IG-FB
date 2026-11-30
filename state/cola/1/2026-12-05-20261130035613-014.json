@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "infinito",
+ "hook": "historia",
+ "tema_clave": "idea:infinito",
+ "area": "Cantor (1874): los racionales se pueden contar uno por uno en una lista, aunque entre dos de ellos siempre haya infinitos más.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "espiral",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202611230351-27",
+ "frase_id": null,
+ "semilla": 322942,
+ "modo": "explotar",
+ "fecha": "2026-12-05",
+ "tema": "las fracciones positivas se pueden poner en una lista (Cantor)",
+ "caption": "Entre 1/2 y 1/3 hay infinitas fracciones, y entre cualquier par de ellas, infinitas más. Parece imposible ponerlas en fila.\nPero Georg Cantor mostró que sí: ordénalas según cuánto suman numerador y denominador, 2, 3, 4…, y salta las repetidas como 2/2. Cada fracción positiva llega a la lista en algún momento finito. Hay tantas fracciones como números naturales.\nMándaselo a quien cree que más denso significa más grande.\n#matebellx #mateguapo #infinito #cantor",
+ "threads": "Entre dos fracciones siempre caben infinitas más 💛 Y aun así se pueden contar: ordénalas por cuánto suman numerador y denominador, 1/1, 1/2, 2/1, 1/3, 3/1… y ninguna se queda fuera. Cantor lo mostró: hay tantas fracciones como números naturales. ¿Te lo esperabas?",
+ "slides": [
+  {
+   "title": "Entre dos fracciones caben infinitas más, y aun así se **cuentan**",
+   "text": "Recórrelas por $p+q=2,3,4,\\ldots$ y salta las repetidas: ninguna fracción positiva se queda fuera.",
+   "display": "\\tfrac11,\\ \\tfrac12,\\ \\tfrac21,\\ \\tfrac13,\\ \\tfrac31,\\ \\tfrac14,\\ \\tfrac23,\\ \\tfrac32,\\ \\tfrac41,\\ \\ldots",
+   "layout": "normal"
+  }
+ ]
+}
