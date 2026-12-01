@@ -8,13 +8,13 @@
    "fondo": "espiral",
    "score": 5.0,
    "metricas": {
-    "reach": 6497,
+    "reach": 6557,
     "shares": 4,
     "saved": 45,
     "follows": 16,
     "profile_visits": 26,
-    "views": 18892,
-    "likes": 289,
+    "views": 19067,
+    "likes": 293,
     "comments": 1
    }
   },
@@ -24,15 +24,15 @@
    "hook": "pregunta",
    "tema": "al-Juarismi: de su libro viene álgebra y de su nombre, algoritmo",
    "fondo": "funciones",
-   "score": 4.322,
+   "score": 4.279,
    "metricas": {
-    "reach": 4227,
+    "reach": 4434,
     "shares": 1,
-    "saved": 29,
+    "saved": 30,
     "follows": 3,
     "profile_visits": 12,
-    "views": 12011,
-    "likes": 165,
+    "views": 12665,
+    "likes": 171,
     "comments": 0
    }
   },
@@ -42,27 +42,45 @@
    "hook": "historia",
    "tema": "Hipatia y la Aritmética de Diofanto: partir 16 en dos cuadrados",
    "fondo": "fractal",
-   "score": 4.168,
+   "score": 4.211,
    "metricas": {
-    "reach": 4307,
+    "reach": 4408,
     "shares": 0,
-    "saved": 23,
+    "saved": 25,
     "follows": 4,
     "profile_visits": 11,
-    "views": 12873,
-    "likes": 171,
+    "views": 13214,
+    "likes": 176,
     "comments": 0
    }
   }
  ],
  "bottom": [
   {
+   "titulo": "¿Sabías que $r=\\cos 7\\theta$ tiene **siete** pétalos y no catorce?",
+   "formato": "curva",
+   "hook": "pregunta",
+   "tema": "rosa r = cos 7θ: siete pétalos, no catorce",
+   "fondo": "geometria",
+   "score": 0.384,
+   "metricas": {
+    "reach": 17,
+    "shares": 0,
+    "saved": 0,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 40,
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  {
    "titulo": "¿Sabías que este **conejo** sale de iterar $z^2+c$ con un solo $c$?",
    "formato": "curva",
    "hook": "pregunta",
    "tema": "conejo de Douady: Julia con c ≈ −0.1226 + 0.7449i",
    "fondo": "rejilla",
-   "score": 0.376,
+   "score": 0.346,
    "metricas": {
     "reach": 15,
     "shares": 0,
@@ -75,37 +93,19 @@
    }
   },
   {
-   "titulo": "¿Sabías que el **espirógrafo** de tu infancia dibuja ecuaciones?",
-   "formato": "curva",
-   "hook": "pregunta",
-   "tema": "epitrocoide del espirógrafo con R = 5, r = 3",
-   "fondo": "geometria",
-   "score": 0.27,
+   "titulo": "Reacomodas los mismos sumandos y la suma **cambia**",
+   "formato": "infinito",
+   "hook": "historia",
+   "tema": "reordenar 1 − 1/2 + 1/3 − … cambia la suma (Riemann)",
+   "fondo": "espiral",
+   "score": 0.311,
    "metricas": {
-    "reach": 11,
+    "reach": 16,
     "shares": 0,
     "saved": 0,
     "follows": 0,
-    "profile_visits": 0,
-    "views": 24,
-    "likes": 0,
-    "comments": 0
-   }
-  },
-  {
-   "titulo": "Euler y Lagrange resolvieron dos trompos. Kovalévskaya, el **tercero**",
-   "formato": "historia",
-   "hook": "asombro",
-   "tema": "Kovalévskaya y el tercer trompo integrable (Premio Bordin 1888)",
-   "fondo": "fractal",
-   "score": 0.217,
-   "metricas": {
-    "reach": 10,
-    "shares": 0,
-    "saved": 0,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 26,
+    "profile_visits": 1,
+    "views": 37,
     "likes": 0,
     "comments": 0
    }
