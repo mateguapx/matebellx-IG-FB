@@ -7289,5 +7289,31 @@
   "ig_id": "18109568696201673",
   "fb_id": "1382195514976052_122124099381500466",
   "th_id": "18121800911597507"
+ },
+ {
+  "id": "20261201-0520-t1",
+  "ts": "2026-12-01T05:21:11+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "identidad",
+  "hook": "historia",
+  "tema_clave": "idea:identidad",
+  "area": "Producto de Euler (1737): ∑ 1/nˢ = ∏ 1/(1 − p⁻ˢ) sobre todos los primos; la suma sobre todos los enteros se factoriza en los primos.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "fractal",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202610190351-16",
+  "frase_id": null,
+  "tema": "producto de Euler (1737): la suma sobre enteros se factoriza en primos",
+  "titulo": "En 1737, Euler descubrió que los **primos** esconden a los enteros",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18200171020724218",
+  "fb_id": "1382195514976052_122124301587500466",
+  "th_id": "17944580532391443"
  }
 ]
