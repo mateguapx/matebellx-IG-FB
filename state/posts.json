@@ -7341,5 +7341,31 @@
   "ig_id": "17878519230593402",
   "fb_id": "1382195514976052_122124338199500466",
   "th_id": "18000865170048689"
+ },
+ {
+  "id": "20261201-1505-t3",
+  "ts": "2026-12-01T15:06:36+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "pregunta",
+  "tema_clave": "curva:hipotrocoide",
+  "area": "espirógrafo interior (hipotrocoide) con radios R, r y distancia d",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explorar",
+  "curva_tipo": "hipotrocoide",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "hipotrocoide R = 10, r = 7, d = 6: diez lazos de un espirógrafo",
+  "titulo": "¿Sabías que este **encaje** es una rueda girando dentro de otra?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18155597044555301",
+  "fb_id": "1382195514976052_122124414909500466",
+  "th_id": null
  }
 ]
