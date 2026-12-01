@@ -7367,5 +7367,31 @@
   "ig_id": "18155597044555301",
   "fb_id": "1382195514976052_122124414909500466",
   "th_id": null
+ },
+ {
+  "id": "20261201-1840-t4",
+  "ts": "2026-12-01T18:41:18+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "historia",
+  "hook": "historia",
+  "tema_clave": "Carl Friedrich Gauss de niño",
+  "area": "Carl Friedrich Gauss de niño",
+  "key": null,
+  "nivel": "general",
+  "fondo": "red",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "Gauss niño y la suma de 1 a 100 por parejas",
+  "titulo": "Se cuenta que Gauss, de niño, sumó del 1 al 100 **antes** que todos",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17993036102874804",
+  "fb_id": "1382195514976052_122124455787500466",
+  "th_id": "18182389108439814"
  }
 ]
