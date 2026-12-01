@@ -7315,5 +7315,31 @@
   "ig_id": "18200171020724218",
   "fb_id": "1382195514976052_122124301587500466",
   "th_id": "17944580532391443"
+ },
+ {
+  "id": "20261201-0849-t2",
+  "ts": "2026-12-01T08:50:08+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "demostracion",
+  "hook": "asombro",
+  "tema_clave": "libro:FINANCIERAS",
+  "area": "interés simple y compuesto",
+  "key": "FINANCIERAS",
+  "nivel": "bach",
+  "fondo": "lissajous",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "antes de un año, el interés simple supera al compuesto por convexidad",
+  "titulo": "Durante el primer año, el interés simple le **gana** al compuesto",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17878519230593402",
+  "fb_id": "1382195514976052_122124338199500466",
+  "th_id": "18000865170048689"
  }
 ]
