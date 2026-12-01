@@ -222,7 +222,17 @@ def _th(method: str, path: str, reintentar: bool | None = None, **params) -> dic
 def publish_threads(image_url: str, text: str) -> str:
     """Post de una imagen en Threads: contenedor -> esperar a que termine de procesar -> publicar."""
     extra = {"text": text} if text else {}
-    cont = _th("POST", f"{TH_ID()}/threads", reintentar=True, media_type="IMAGE", image_url=image_url, **extra)["id"]
+    # Threads a veces no logra descargar la imagen (subcódigo 2207052) aunque IG y FB sí la bajaron: es pasajero,
+    # así que se reintenta crear el contenedor (aún no publica nada, no hay riesgo de duplicar).
+    for espera in (20, 60, None):
+        try:
+            cont = _th("POST", f"{TH_ID()}/threads", reintentar=True, media_type="IMAGE", image_url=image_url, **extra)["id"]
+            break
+        except RuntimeError as e:
+            if espera is None or "2207052" not in str(e):
+                raise
+            print(f"Threads no pudo descargar la imagen; reintento en {espera} s")
+            time.sleep(espera)
     time.sleep(10)
     for _ in range(18):  # hasta ~2 min
         st = _th("GET", cont, fields="status,error_message")
