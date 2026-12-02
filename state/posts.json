@@ -7497,5 +7497,31 @@
   "ig_id": "18087320579705822",
   "fb_id": "1382195514976052_122124622545500466",
   "th_id": "18137090800705965"
+ },
+ {
+  "id": "20261202-1532-t2",
+  "ts": "2026-12-02T15:32:58+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "identidad",
+  "hook": "pregunta",
+  "tema_clave": "libro:LINEAL",
+  "area": "matrices e inversas",
+  "key": "LINEAL",
+  "nivel": "uni",
+  "fondo": "rejilla",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "serie de Neumann: (I − A)⁻¹ = I + A + A² + …",
+  "titulo": "¿Sabías que la serie geométrica también **invierte** matrices?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17992680326933893",
+  "fb_id": "1382195514976052_122124657351500466",
+  "th_id": "18002413964823177"
  }
 ]
