@@ -7549,5 +7549,31 @@
   "ig_id": "18064295909536840",
   "fb_id": "1382195514976052_122124715299500466",
   "th_id": "18151294117585569"
+ },
+ {
+  "id": "20261202-2354-t4",
+  "ts": "2026-12-02T23:55:32+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "historia",
+  "hook": "historia",
+  "tema_clave": "idea:historia",
+  "area": "Niels Henrik Abel probó en 1824 que no hay fórmula con radicales para la ecuación general de quinto grado; murió en 1829 a los 26 años.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "funciones",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": "Bellxs de la historia",
+  "idea_id": "202611230351-03",
+  "frase_id": null,
+  "tema": "Abel y la ecuación de quinto grado (1824)",
+  "titulo": "Abel vivió 26 años y le bastaron para cerrar un problema de **siglos**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18123690274989248",
+  "fb_id": "1382195514976052_122124737913500466",
+  "th_id": "18162123580451824"
  }
 ]
