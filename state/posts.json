@@ -7523,5 +7523,31 @@
   "ig_id": "17992680326933893",
   "fb_id": "1382195514976052_122124657351500466",
   "th_id": "18002413964823177"
+ },
+ {
+  "id": "20261202-2049-t3",
+  "ts": "2026-12-02T20:50:11+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "asombro",
+  "tema_clave": "curva:mariposa",
+  "area": "mariposa de Fay r = e^(sen θ) − 2cos 4θ + sen⁵((2θ − π)/24)",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": "mariposa",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "la mariposa de Temple Fay (1989)",
+  "titulo": "Una **mariposa** entera cabe en una sola ecuación polar",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18064295909536840",
+  "fb_id": "1382195514976052_122124715299500466",
+  "th_id": "18151294117585569"
  }
 ]
