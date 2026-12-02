@@ -1,74 +1,92 @@
 {
  "top": [
   {
-   "titulo": "Cantor borró tercios sin fin; quedaron tantos puntos como la **recta**",
-   "formato": "infinito",
-   "hook": "historia",
-   "tema": "conjunto de Cantor: longitud 0, tantos puntos como la recta",
-   "fondo": "espiral",
-   "score": 5.0,
-   "metricas": {
-    "reach": 6557,
-    "shares": 4,
-    "saved": 45,
-    "follows": 16,
-    "profile_visits": 26,
-    "views": 19067,
-    "likes": 293,
-    "comments": 1
-   }
-  },
-  {
-   "titulo": "¿Sabías que **álgebra** y algoritmo vienen del mismo sabio de Bagdad?",
+   "titulo": "La víspera de su duelo, a los 20 años, Galois escribió una **carta**",
    "formato": "historia",
-   "hook": "pregunta",
-   "tema": "al-Juarismi: de su libro viene álgebra y de su nombre, algoritmo",
-   "fondo": "funciones",
-   "score": 4.279,
+   "hook": "historia",
+   "tema": "Galois y su carta a Chevalier la víspera del duelo",
+   "fondo": "espiral",
+   "score": 4.317,
    "metricas": {
-    "reach": 4434,
-    "shares": 1,
-    "saved": 30,
-    "follows": 3,
-    "profile_visits": 12,
-    "views": 12665,
-    "likes": 171,
+    "reach": 148,
+    "shares": 0,
+    "saved": 1,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 272,
+    "likes": 14,
     "comments": 0
    }
   },
   {
-   "titulo": "Hacia el año 400, Hipatia **explicaba** a Diofanto en Alejandría",
-   "formato": "historia",
-   "hook": "historia",
-   "tema": "Hipatia y la Aritmética de Diofanto: partir 16 en dos cuadrados",
-   "fondo": "fractal",
-   "score": 4.211,
+   "titulo": "Un reloj de **doce** pétalos que cabe en una sola ecuación",
+   "formato": "curva",
+   "hook": "metafora",
+   "tema": "rosa r = cos 6θ: doce pétalos",
+   "fondo": "formulas",
+   "score": 3.647,
    "metricas": {
-    "reach": 4408,
+    "reach": 38,
     "shares": 0,
-    "saved": 25,
-    "follows": 4,
-    "profile_visits": 11,
-    "views": 13214,
-    "likes": 176,
+    "saved": 0,
+    "follows": 1,
+    "profile_visits": 0,
+    "views": 88,
+    "likes": 3,
+    "comments": 0
+   }
+  },
+  {
+   "titulo": "Sumas 25 senos y, junto al salto, **siempre** queda un pico",
+   "formato": "curva",
+   "hook": "asombro",
+   "tema": "fenómeno de Gibbs en la suma de Fourier de 25 términos",
+   "fondo": "formulas",
+   "score": 3.391,
+   "metricas": {
+    "reach": 23,
+    "shares": 0,
+    "saved": 1,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 52,
+    "likes": 1,
     "comments": 0
    }
   }
  ],
  "bottom": [
   {
-   "titulo": "¿Sabías que $r=\\cos 7\\theta$ tiene **siete** pétalos y no catorce?",
-   "formato": "curva",
-   "hook": "pregunta",
-   "tema": "rosa r = cos 7θ: siete pétalos, no catorce",
-   "fondo": "geometria",
-   "score": 0.384,
+   "titulo": "Dos tasas son **equivalentes** si llegan al mismo lugar en un año",
+   "formato": "demostracion",
+   "hook": "metafora",
+   "tema": "tasas equivalentes: 1 % mensual equivale a 12.68 % anual",
+   "fondo": "fractal",
+   "score": 0.37,
    "metricas": {
-    "reach": 17,
+    "reach": 19,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
+    "views": 48,
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  {
+   "titulo": "Reacomodas los mismos sumandos y la suma **cambia**",
+   "formato": "infinito",
+   "hook": "historia",
+   "tema": "reordenar 1 − 1/2 + 1/3 − … cambia la suma (Riemann)",
+   "fondo": "espiral",
+   "score": 0.327,
+   "metricas": {
+    "reach": 18,
+    "shares": 0,
+    "saved": 0,
+    "follows": 0,
+    "profile_visits": 1,
     "views": 40,
     "likes": 0,
     "comments": 0
@@ -80,7 +98,7 @@
    "hook": "pregunta",
    "tema": "conejo de Douady: Julia con c ≈ −0.1226 + 0.7449i",
    "fondo": "rejilla",
-   "score": 0.346,
+   "score": 0.305,
    "metricas": {
     "reach": 15,
     "shares": 0,
@@ -88,24 +106,6 @@
     "follows": 0,
     "profile_visits": 0,
     "views": 29,
-    "likes": 0,
-    "comments": 0
-   }
-  },
-  {
-   "titulo": "Reacomodas los mismos sumandos y la suma **cambia**",
-   "formato": "infinito",
-   "hook": "historia",
-   "tema": "reordenar 1 − 1/2 + 1/3 − … cambia la suma (Riemann)",
-   "fondo": "espiral",
-   "score": 0.311,
-   "metricas": {
-    "reach": 16,
-    "shares": 0,
-    "saved": 0,
-    "follows": 0,
-    "profile_visits": 1,
-    "views": 37,
     "likes": 0,
     "comments": 0
    }
