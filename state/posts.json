@@ -7471,5 +7471,31 @@
   "ig_id": "17993036102874804",
   "fb_id": "1382195514976052_122124455787500466",
   "th_id": "18182389108439814"
+ },
+ {
+  "id": "20261202-1254-t1",
+  "ts": "2026-12-02T12:55:22+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "naturaleza",
+  "hook": "historia",
+  "tema_clave": "idea:naturaleza",
+  "area": "Tercera ley de Kepler (1619): el cuadrado del periodo de un planeta es proporcional al cubo de su distancia media al Sol, T² ∝ a³; Marte tarda 1.88 años con a ≈ 1.52 UA.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "lissajous",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202610260350-24",
+  "frase_id": null,
+  "tema": "tercera ley de Kepler (1619): T² = a³ en años y UA",
+  "titulo": "En 1619, Kepler encontró la regla que **todos** los planetas obedecen",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18087320579705822",
+  "fb_id": "1382195514976052_122124622545500466",
+  "th_id": "18137090800705965"
  }
 ]
