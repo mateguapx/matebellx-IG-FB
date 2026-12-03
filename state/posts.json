@@ -7615,5 +7615,31 @@
   "ig_id": "18123690274989248",
   "fb_id": "1382195514976052_122124737913500466",
   "th_id": "18162123580451824"
+ },
+ {
+  "id": "20261203-1703-t1",
+  "ts": "2026-12-03T17:04:45+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "infinito",
+  "hook": "historia",
+  "tema_clave": "hay infinitos más grandes que otros (Cantor)",
+  "area": "hay infinitos más grandes que otros (Cantor)",
+  "key": null,
+  "nivel": "general",
+  "fondo": "espiral",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "argumento diagonal de Cantor (1891): los reales no se pueden listar",
+  "titulo": "En 1891, Cantor probó con una **diagonal** que hay infinitos mayores",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18124266047472983",
+  "fb_id": "1382195514976052_122124916611500466",
+  "th_id": "18250630981315534"
  }
 ]
