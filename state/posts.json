@@ -7641,5 +7641,31 @@
   "ig_id": "18124266047472983",
   "fb_id": "1382195514976052_122124916611500466",
   "th_id": "18250630981315534"
+ },
+ {
+  "id": "20261203-2002-t2",
+  "ts": "2026-12-03T20:03:44+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "curva",
+  "hook": "asombro",
+  "tema_clave": "curva:rosa",
+  "area": "rosa polar r = cos(kθ); k entero da k pétalos si es impar y 2k si es par; k fraccionario da rosas entrelazadas",
+  "key": "EDO",
+  "nivel": "uni",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": "rosa",
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "rosa r = cos(5θ/4): diez pétalos entrelazados tras cuatro vueltas",
+  "titulo": "Con $k=\\tfrac{5}{4}$, la rosa da **cuatro** vueltas antes de cerrarse",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17960984214295814",
+  "fb_id": "1382195514976052_122124943335500466",
+  "th_id": "18114279278189424"
  }
 ]
