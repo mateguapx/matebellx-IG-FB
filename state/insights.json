@@ -6,14 +6,14 @@
    "hook": "historia",
    "tema": "Galois y su carta a Chevalier la víspera del duelo",
    "fondo": "espiral",
-   "score": 4.317,
+   "score": 4.301,
    "metricas": {
-    "reach": 148,
+    "reach": 149,
     "shares": 0,
     "saved": 1,
     "follows": 0,
     "profile_visits": 0,
-    "views": 272,
+    "views": 274,
     "likes": 14,
     "comments": 0
    }
@@ -24,52 +24,70 @@
    "hook": "metafora",
    "tema": "rosa r = cos 6θ: doce pétalos",
    "fondo": "formulas",
-   "score": 3.647,
+   "score": 3.65,
    "metricas": {
-    "reach": 38,
+    "reach": 39,
     "shares": 0,
     "saved": 0,
     "follows": 1,
     "profile_visits": 0,
-    "views": 88,
+    "views": 89,
     "likes": 3,
     "comments": 0
    }
   },
   {
-   "titulo": "Sumas 25 senos y, junto al salto, **siempre** queda un pico",
-   "formato": "curva",
-   "hook": "asombro",
-   "tema": "fenómeno de Gibbs en la suma de Fourier de 25 términos",
-   "fondo": "formulas",
-   "score": 3.391,
+   "titulo": "En 1737, Euler descubrió que los **primos** esconden a los enteros",
+   "formato": "identidad",
+   "hook": "historia",
+   "tema": "producto de Euler (1737): la suma sobre enteros se factoriza en primos",
+   "fondo": "fractal",
+   "score": 3.451,
    "metricas": {
-    "reach": 23,
+    "reach": 31,
     "shares": 0,
-    "saved": 1,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 52,
-    "likes": 1,
+    "saved": 0,
+    "follows": 1,
+    "profile_visits": 1,
+    "views": 86,
+    "likes": 4,
     "comments": 0
    }
   }
  ],
  "bottom": [
   {
-   "titulo": "Dos tasas son **equivalentes** si llegan al mismo lugar en un año",
-   "formato": "demostracion",
-   "hook": "metafora",
-   "tema": "tasas equivalentes: 1 % mensual equivale a 12.68 % anual",
-   "fondo": "fractal",
-   "score": 0.37,
+   "titulo": "¿Sabías que este **encaje** es una rueda girando dentro de otra?",
+   "formato": "curva",
+   "hook": "pregunta",
+   "tema": "hipotrocoide R = 10, r = 7, d = 6: diez lazos de un espirógrafo",
+   "fondo": "formulas",
+   "score": 0.427,
    "metricas": {
-    "reach": 19,
+    "reach": 22,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 48,
+    "views": 42,
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  {
+   "titulo": "¿Sabías que esta espiral da **infinitas** vueltas y mide algo finito?",
+   "formato": "curva",
+   "hook": "pregunta",
+   "tema": "la espiral áurea da infinitas vueltas hacia el centro con longitud finita",
+   "fondo": "formulas",
+   "score": 0.41,
+   "metricas": {
+    "reach": 21,
+    "shares": 0,
+    "saved": 0,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 47,
     "likes": 0,
     "comments": 0
    }
@@ -80,32 +98,14 @@
    "hook": "historia",
    "tema": "reordenar 1 − 1/2 + 1/3 − … cambia la suma (Riemann)",
    "fondo": "espiral",
-   "score": 0.327,
+   "score": 0.341,
    "metricas": {
-    "reach": 18,
+    "reach": 19,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 1,
-    "views": 40,
-    "likes": 0,
-    "comments": 0
-   }
-  },
-  {
-   "titulo": "¿Sabías que este **conejo** sale de iterar $z^2+c$ con un solo $c$?",
-   "formato": "curva",
-   "hook": "pregunta",
-   "tema": "conejo de Douady: Julia con c ≈ −0.1226 + 0.7449i",
-   "fondo": "rejilla",
-   "score": 0.305,
-   "metricas": {
-    "reach": 15,
-    "shares": 0,
-    "saved": 0,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 29,
+    "views": 42,
     "likes": 0,
     "comments": 0
    }
