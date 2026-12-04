@@ -7693,5 +7693,31 @@
   "ig_id": "18110082356529654",
   "fb_id": "1382195514976052_122124974979500466",
   "th_id": "17919923868552763"
+ },
+ {
+  "id": "20261204-0252-t4",
+  "ts": "2026-12-04T02:53:45+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "historia",
+  "hook": "historia",
+  "tema_clave": "idea:historia",
+  "area": "John Nash obtuvo su doctorado en 1950 con una tesis de 28 páginas sobre juegos no cooperativos; le valió el Nobel de Economía de 1994.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "lissajous",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202611230351-12",
+  "frase_id": null,
+  "tema": "John Nash: tesis de 28 páginas (1950) y Nobel 1994",
+  "titulo": "Una tesis de 28 páginas en 1950 le dio a Nash el **Nobel** de 1994",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18134581082501697",
+  "fb_id": "1382195514976052_122124989379500466",
+  "th_id": "18101659661466769"
  }
 ]
