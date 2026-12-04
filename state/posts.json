@@ -7771,5 +7771,31 @@
   "ig_id": "18134581082501697",
   "fb_id": "1382195514976052_122124989379500466",
   "th_id": "18101659661466769"
+ },
+ {
+  "id": "20261204-2216-t1",
+  "ts": "2026-12-04T22:17:04+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "naturaleza",
+  "hook": "metafora",
+  "tema_clave": "idea:naturaleza",
+  "area": "Conjetura del panal: Thomas Hales demostró en 1999 que el hexágono regular divide el plano en celdas de igual área con el menor perímetro total.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "geometria",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202610190351-24",
+  "frase_id": null,
+  "tema": "teorema del panal de Hales (1999): perímetros de celdas de área 1",
+  "titulo": "Un panal es el arte de compartir **paredes** gastando lo mínimo",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18420977626080225",
+  "fb_id": "1382195514976052_122125176849500466",
+  "th_id": "18024062585956223"
  }
 ]
