@@ -6,14 +6,14 @@
    "hook": "historia",
    "tema": "Galois y su carta a Chevalier la víspera del duelo",
    "fondo": "espiral",
-   "score": 4.301,
+   "score": 4.286,
    "metricas": {
-    "reach": 149,
+    "reach": 150,
     "shares": 0,
     "saved": 1,
     "follows": 0,
     "profile_visits": 0,
-    "views": 274,
+    "views": 277,
     "likes": 14,
     "comments": 0
    }
@@ -42,14 +42,14 @@
    "hook": "historia",
    "tema": "producto de Euler (1737): la suma sobre enteros se factoriza en primos",
    "fondo": "fractal",
-   "score": 3.451,
+   "score": 3.48,
    "metricas": {
-    "reach": 31,
+    "reach": 33,
     "shares": 0,
     "saved": 0,
     "follows": 1,
     "profile_visits": 1,
-    "views": 86,
+    "views": 93,
     "likes": 4,
     "comments": 0
    }
@@ -69,25 +69,7 @@
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 42,
-    "likes": 0,
-    "comments": 0
-   }
-  },
-  {
-   "titulo": "¿Sabías que esta espiral da **infinitas** vueltas y mide algo finito?",
-   "formato": "curva",
-   "hook": "pregunta",
-   "tema": "la espiral áurea da infinitas vueltas hacia el centro con longitud finita",
-   "fondo": "formulas",
-   "score": 0.41,
-   "metricas": {
-    "reach": 21,
-    "shares": 0,
-    "saved": 0,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 47,
+    "views": 46,
     "likes": 0,
     "comments": 0
    }
@@ -98,15 +80,33 @@
    "hook": "historia",
    "tema": "reordenar 1 − 1/2 + 1/3 − … cambia la suma (Riemann)",
    "fondo": "espiral",
-   "score": 0.341,
+   "score": 0.351,
    "metricas": {
-    "reach": 19,
+    "reach": 20,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 1,
-    "views": 42,
+    "views": 44,
     "likes": 0,
+    "comments": 0
+   }
+  },
+  {
+   "titulo": "En 1619, Kepler encontró la regla que **todos** los planetas obedecen",
+   "formato": "naturaleza",
+   "hook": "historia",
+   "tema": "tercera ley de Kepler (1619): T² = a³ en años y UA",
+   "fondo": "lissajous",
+   "score": 0.317,
+   "metricas": {
+    "reach": 10,
+    "shares": 0,
+    "saved": 0,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 19,
+    "likes": 1,
     "comments": 0
    }
   }
