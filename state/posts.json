@@ -7915,5 +7915,31 @@
   "ig_id": "17892043032689091",
   "fb_id": "1382195514976052_122125274523500466",
   "th_id": "18140519377671602"
+ },
+ {
+  "id": "20261205-2206-t1",
+  "ts": "2026-12-05T22:07:15+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "infinito",
+  "hook": "historia",
+  "tema_clave": "idea:infinito",
+  "area": "Cantor (1874): los racionales se pueden contar uno por uno en una lista, aunque entre dos de ellos siempre haya infinitos más.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "espiral",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202611230351-27",
+  "frase_id": null,
+  "tema": "las fracciones positivas se pueden poner en una lista (Cantor)",
+  "titulo": "Entre dos fracciones caben infinitas más, y aun así se **cuentan**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18650310325031244",
+  "fb_id": "1382195514976052_122125397601500466",
+  "th_id": "18113641907258762"
  }
 ]
