@@ -7797,5 +7797,31 @@
   "ig_id": "18420977626080225",
   "fb_id": "1382195514976052_122125176849500466",
   "th_id": "18024062585956223"
+ },
+ {
+  "id": "20261205-0129-t2",
+  "ts": "2026-12-05T01:30:15+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "identidad",
+  "hook": "asombro",
+  "tema_clave": "libro:GEOMETRIA",
+  "area": "la hipérbola",
+  "key": "GEOMETRIA",
+  "nivel": "bach",
+  "fondo": "geometria",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "hipérbola: diferencia constante de distancias a los focos",
+  "titulo": "En la hipérbola, la **diferencia** de distancias a los focos no cambia",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18118643180618094",
+  "fb_id": "1382195514976052_122125208571500466",
+  "th_id": "17971668447027445"
  }
 ]
