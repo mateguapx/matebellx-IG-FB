@@ -1,24 +1,6 @@
 {
  "top": [
   {
-   "titulo": "La víspera de su duelo, a los 20 años, Galois escribió una **carta**",
-   "formato": "historia",
-   "hook": "historia",
-   "tema": "Galois y su carta a Chevalier la víspera del duelo",
-   "fondo": "espiral",
-   "score": 4.286,
-   "metricas": {
-    "reach": 150,
-    "shares": 0,
-    "saved": 1,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 277,
-    "likes": 14,
-    "comments": 0
-   }
-  },
-  {
    "titulo": "Un reloj de **doce** pétalos que cabe en una sola ecuación",
    "formato": "curva",
    "hook": "metafora",
@@ -37,39 +19,57 @@
    }
   },
   {
-   "titulo": "En 1737, Euler descubrió que los **primos** esconden a los enteros",
-   "formato": "identidad",
+   "titulo": "La víspera de su duelo, a los 20 años, Galois escribió una **carta**",
+   "formato": "historia",
    "hook": "historia",
-   "tema": "producto de Euler (1737): la suma sobre enteros se factoriza en primos",
-   "fondo": "fractal",
-   "score": 3.48,
+   "tema": "Galois y su carta a Chevalier la víspera del duelo",
+   "fondo": "espiral",
+   "score": 3.6,
    "metricas": {
-    "reach": 33,
+    "reach": 150,
     "shares": 0,
-    "saved": 0,
-    "follows": 1,
-    "profile_visits": 1,
-    "views": 93,
-    "likes": 4,
+    "saved": 1,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 277,
+    "likes": 14,
+    "comments": 0
+   }
+  },
+  {
+   "titulo": "Sumas 25 senos y, junto al salto, **siempre** queda un pico",
+   "formato": "curva",
+   "hook": "asombro",
+   "tema": "fenómeno de Gibbs en la suma de Fourier de 25 términos",
+   "fondo": "formulas",
+   "score": 3.417,
+   "metricas": {
+    "reach": 25,
+    "shares": 0,
+    "saved": 1,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 56,
+    "likes": 1,
     "comments": 0
    }
   }
  ],
  "bottom": [
   {
-   "titulo": "¿Sabías que este **encaje** es una rueda girando dentro de otra?",
-   "formato": "curva",
-   "hook": "pregunta",
-   "tema": "hipotrocoide R = 10, r = 7, d = 6: diez lazos de un espirógrafo",
-   "fondo": "formulas",
-   "score": 0.427,
+   "titulo": "Abel vivió 26 años y le bastaron para cerrar un problema de **siglos**",
+   "formato": "historia",
+   "hook": "historia",
+   "tema": "Abel y la ecuación de quinto grado (1824)",
+   "fondo": "funciones",
+   "score": 0.407,
    "metricas": {
-    "reach": 22,
+    "reach": 23,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 46,
+    "views": 44,
     "likes": 0,
     "comments": 0
    }
@@ -80,7 +80,7 @@
    "hook": "historia",
    "tema": "reordenar 1 − 1/2 + 1/3 − … cambia la suma (Riemann)",
    "fondo": "espiral",
-   "score": 0.351,
+   "score": 0.362,
    "metricas": {
     "reach": 20,
     "shares": 0,
@@ -98,14 +98,14 @@
    "hook": "historia",
    "tema": "tercera ley de Kepler (1619): T² = a³ en años y UA",
    "fondo": "lissajous",
-   "score": 0.317,
+   "score": 0.265,
    "metricas": {
     "reach": 10,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 19,
+    "views": 20,
     "likes": 1,
     "comments": 0
    }
