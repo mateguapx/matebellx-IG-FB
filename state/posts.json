@@ -7849,5 +7849,31 @@
   "ig_id": "18021321260960839",
   "fb_id": "1382195514976052_122125248171500466",
   "th_id": "18186041698433618"
+ },
+ {
+  "id": "20261205-1014-t4",
+  "ts": "2026-12-05T10:15:12+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "infinito",
+  "hook": "historia",
+  "tema_clave": "idea:infinito",
+  "area": "Constante de Brun (1919): la suma de los inversos de los primos gemelos 1/3 + 1/5 + 1/5 + 1/7 + 1/11 + 1/13 + … converge a un número cercano a 1.902, aunque no sepamos si son infinitos.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "fractal",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202611230351-18",
+  "frase_id": null,
+  "tema": "constante de Brun (1919): la suma de inversos de primos gemelos converge",
+  "titulo": "En 1919, Brun probó que esta suma es **finita**, se acaben o no",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17892043032689091",
+  "fb_id": "1382195514976052_122125274523500466",
+  "th_id": "18140519377671602"
  }
 ]
