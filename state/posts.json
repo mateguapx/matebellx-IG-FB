@@ -7823,5 +7823,31 @@
   "ig_id": "18118643180618094",
   "fb_id": "1382195514976052_122125208571500466",
   "th_id": "17971668447027445"
+ },
+ {
+  "id": "20261205-0650-t3",
+  "ts": "2026-12-05T06:51:12+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "asombro",
+  "tema_clave": "curva:epitrocoide",
+  "area": "espirógrafo exterior (epitrocoide) con radios R, r y distancia d",
+  "key": null,
+  "nivel": "general",
+  "fondo": "rejilla",
+  "modo": "explorar",
+  "curva_tipo": "epitrocoide",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "epitrocoide R = 7, r = 2, d = 4: siete lazos y los epiciclos",
+  "titulo": "Un círculo que rueda sobre otro deja esta **flor** de siete lazos",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18021321260960839",
+  "fb_id": "1382195514976052_122125248171500466",
+  "th_id": "18186041698433618"
  }
 ]
