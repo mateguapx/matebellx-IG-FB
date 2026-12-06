@@ -1,20 +1,20 @@
 {
  "top": [
   {
-   "titulo": "Un reloj de **doce** pétalos que cabe en una sola ecuación",
-   "formato": "curva",
-   "hook": "metafora",
-   "tema": "rosa r = cos 6θ: doce pétalos",
-   "fondo": "formulas",
-   "score": 3.65,
+   "titulo": "Una tesis de 28 páginas en 1950 le dio a Nash el **Nobel** de 1994",
+   "formato": "historia",
+   "hook": "historia",
+   "tema": "John Nash: tesis de 28 páginas (1950) y Nobel 1994",
+   "fondo": "lissajous",
+   "score": 4.143,
    "metricas": {
-    "reach": 39,
-    "shares": 0,
-    "saved": 0,
-    "follows": 1,
-    "profile_visits": 0,
-    "views": 89,
-    "likes": 3,
+    "reach": 80,
+    "shares": 1,
+    "saved": 1,
+    "follows": 2,
+    "profile_visits": 1,
+    "views": 144,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -62,14 +62,14 @@
    "hook": "historia",
    "tema": "Abel y la ecuación de quinto grado (1824)",
    "fondo": "funciones",
-   "score": 0.407,
+   "score": 0.403,
    "metricas": {
-    "reach": 23,
+    "reach": 24,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 44,
+    "views": 45,
     "likes": 0,
     "comments": 0
    }
@@ -80,7 +80,7 @@
    "hook": "historia",
    "tema": "reordenar 1 − 1/2 + 1/3 − … cambia la suma (Riemann)",
    "fondo": "espiral",
-   "score": 0.362,
+   "score": 0.346,
    "metricas": {
     "reach": 20,
     "shares": 0,
@@ -98,14 +98,14 @@
    "hook": "historia",
    "tema": "tercera ley de Kepler (1619): T² = a³ en años y UA",
    "fondo": "lissajous",
-   "score": 0.265,
+   "score": 0.28,
    "metricas": {
-    "reach": 10,
+    "reach": 11,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 20,
+    "views": 22,
     "likes": 1,
     "comments": 0
    }
