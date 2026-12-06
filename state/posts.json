@@ -7941,5 +7941,31 @@
   "ig_id": "18650310325031244",
   "fb_id": "1382195514976052_122125397601500466",
   "th_id": "18113641907258762"
+ },
+ {
+  "id": "20261206-0043-t2",
+  "ts": "2026-12-06T00:44:24+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "demostracion",
+  "hook": "metafora",
+  "tema_clave": "libro:LINEAL",
+  "area": "sistemas lineales y eliminación gaussiana",
+  "key": "LINEAL",
+  "nivel": "uni",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "eliminación gaussiana como factorización A = LU",
+  "titulo": "Escalonar una matriz deja **huellas**, y esas huellas forman $L$",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18081488693752724",
+  "fb_id": "1382195514976052_122125411485500466",
+  "th_id": "18109361756374213"
  }
 ]
