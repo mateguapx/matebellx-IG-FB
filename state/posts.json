@@ -7993,5 +7993,31 @@
   "ig_id": "17935605057162787",
   "fb_id": "1382195514976052_122125453689500466",
   "th_id": "18225261319353282"
+ },
+ {
+  "id": "20261206-0955-t4",
+  "ts": "2026-12-06T09:56:19+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "naturaleza",
+  "hook": "pregunta",
+  "tema_clave": "idea:naturaleza",
+  "area": "Leyes de Plateau (1873): en la espuma de jabón las películas se juntan siempre de tres en tres a 120°; Jean Taylor lo demostró en 1976.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "espiral",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202610260350-25",
+  "frase_id": null,
+  "tema": "leyes de Plateau: películas de jabón de tres en tres a 120°",
+  "titulo": "¿Sabías que en la espuma las películas se unen de **tres** en tres?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18041069924890352",
+  "fb_id": "1382195514976052_122125477779500466",
+  "th_id": "18138283414864711"
  }
 ]
