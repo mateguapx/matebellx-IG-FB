@@ -7967,5 +7967,31 @@
   "ig_id": "18081488693752724",
   "fb_id": "1382195514976052_122125411485500466",
   "th_id": "18109361756374213"
+ },
+ {
+  "id": "20261206-0637-t3",
+  "ts": "2026-12-06T06:38:04+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "pregunta",
+  "tema_clave": "curva:lissajous",
+  "area": "curva de Lissajous x = sen(a t + δ), y = sen(b t)",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": "lissajous",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "Lissajous 3 : 2, la razón de una quinta musical",
+  "titulo": "¿Sabías que una **quinta** musical, vista con luz, se dibuja así?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17935605057162787",
+  "fb_id": "1382195514976052_122125453689500466",
+  "th_id": "18225261319353282"
  }
 ]
