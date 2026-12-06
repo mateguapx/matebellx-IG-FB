@@ -8047,5 +8047,31 @@
   "ig_id": "18041069924890352",
   "fb_id": "1382195514976052_122125477779500466",
   "th_id": "18138283414864711"
+ },
+ {
+  "id": "20261206-2211-t1",
+  "ts": "2026-12-06T22:12:24+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "demostracion",
+  "hook": "historia",
+  "tema_clave": "suma de cubos sin palabras",
+  "area": "suma de cubos sin palabras",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": "Domingo de demostraciones",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "suma de cubos: cada cubo es una fila de impares (Nicómaco)",
+  "titulo": "Hacia el año 100, Nicómaco vio cada cubo como una fila de **impares**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18110671268571223",
+  "fb_id": "1382195514976052_122125593171500466",
+  "th_id": "18021746405966371"
  }
 ]
