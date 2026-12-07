@@ -8125,5 +8125,31 @@
   "ig_id": "18089287298522022",
   "fb_id": "1382195514976052_122125661037500466",
   "th_id": "17961184965319677"
+ },
+ {
+  "id": "20261207-1100-t4",
+  "ts": "2026-12-07T11:01:04+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "demostracion",
+  "hook": "metafora",
+  "tema_clave": "idea:demostracion",
+  "area": "√2 es irracional: si √2 = p/q en mínimos términos, p² = 2q² obliga a p y q a ser pares, contradicción (prueba clásica griega).",
+  "key": null,
+  "nivel": "general",
+  "fondo": "fractal",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": "Domingo de demostraciones",
+  "idea_id": "202610190351-00",
+  "frase_id": null,
+  "tema": "√2 es irracional por paridad",
+  "titulo": "$\\sqrt{2}$ es una **promesa** que ninguna fracción puede cumplir",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17982484299178940",
+  "fb_id": "1382195514976052_122125702365500466",
+  "th_id": "18119591468625344"
  }
 ]
