@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "demostracion",
+ "hook": "pregunta",
+ "tema_clave": "idea:demostracion",
+ "area": "Regla del 9: un número y la suma de sus cifras dejan el mismo residuo al dividir entre 9, porque 10 ≡ 1 (mod 9) y entonces cada 10ᵏ ≡ 1; así 9 divide a 7 245 porque 7 + 2 + 4 + 5 = 18.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "formulas",
+ "curva_tipo": null,
+ "serie": "Domingo de demostraciones",
+ "idea_id": "202611090350-05",
+ "frase_id": null,
+ "semilla": 522450,
+ "modo": "explotar",
+ "fecha": "2026-12-13",
+ "tema": "criterio de divisibilidad entre 9 con 7245",
+ "caption": "Domingo de demostraciones: la regla del 9.\nTodos aprendimos que un número es múltiplo de 9 si sus cifras suman un múltiplo de 9. Pocos nos dijeron por qué.\nEl secreto está en que 10, 100 y 1000 son 9 + 1, 99 + 1 y 999 + 1. Al separar los nueves, que ya son múltiplos de 9, solo quedan las cifras sumadas. En 7245 suman 18, y sí: 7245 = 9 · 805.\nMándaselo a quien siempre preguntaba por qué en clase.\n#matebellx #mateguapo #demostracion #aritmetica",
+ "threads": "¿Por qué para saber si un número es múltiplo de 9 basta sumar sus cifras? 💛 Porque 10 = 9 + 1, 100 = 99 + 1, 1000 = 999 + 1… Quitas los nueves y solo quedan las cifras. En 7245 suman 18, así que sí: es 9 · 805. ¿A ti te lo explicaron o te lo hicieron memorizar?",
+ "slides": [
+  {
+   "title": "¿Sabías que las cifras de un número **delatan** si es múltiplo de 9?",
+   "text": "Los nueves ya son múltiplos de 9. Solo decide la suma de las cifras: 18.",
+   "display": "\\begin{aligned}7245&=7(999+1)+2(99+1)+4(9+1)+5\\\\ &=(7\\cdot999+2\\cdot99+4\\cdot9)+(7+2+4+5)\\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

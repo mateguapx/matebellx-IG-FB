@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "naturaleza",
+ "hook": "historia",
+ "tema_clave": "idea:naturaleza",
+ "area": "Zhu Zaiyu, príncipe de la dinastía Ming, calculó en 1584 la raíz doceava de 2 = 1.059463… para dividir la octava en 12 pasos iguales.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "funciones",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202612070350-29",
+ "frase_id": null,
+ "semilla": 537230,
+ "modo": "explorar",
+ "fecha": "2026-12-12",
+ "tema": "Zhu Zaiyu (1584) y la raíz doceava de 2 del temperamento igual",
+ "caption": "Subir una octava es duplicar la frecuencia. Pero ¿cómo repartir ese salto en doce pasos idénticos?\nHay que hallar un número cuya potencia 12 sea 2. Zhu Zaiyu, príncipe de la dinastía Ming, lo calculó en 1584, sacando raíces a mano.\nHoy, en el temperamento igual, cada tecla del piano vibra 1.059463… veces más rápido que la anterior, contando blancas y negras.\nMándaselo a quien hace música.\n#matebellx #mateguapo #musica #historia",
+ "threads": "Un príncipe de la dinastía Ming, Zhu Zaiyu, calculó en 1584 el número que hoy afina los pianos 💛 Es la raíz doceava de 2, 1.059463…: multiplicas la frecuencia por él doce veces y llegas justo a la octava. ¿Tocas algún instrumento?",
+ "slides": [
+  {
+   "title": "En 1584, un **príncipe** Ming halló el número que hoy afina los pianos",
+   "text": "Zhu Zaiyu calculó la raíz doceava de 2: doce pasos iguales que completan una octava.",
+   "display": "\\sqrt[12]{2}=1.059463\\ldots",
+   "layout": "normal"
+  }
+ ]
+}

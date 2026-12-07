@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "historia",
+ "hook": "pregunta",
+ "tema_clave": "idea:historia",
+ "area": "Se cuenta que Gauss, de niño, sumó del 1 al 100 en segundos emparejando extremos: 1 + 100 = 2 + 99 = … = 101, cincuenta veces, da 5050.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "red",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202611230351-01",
+ "frase_id": null,
+ "semilla": 807418,
+ "modo": "explotar",
+ "fecha": "2026-12-10",
+ "tema": "el «Eureka» de Gauss (1796): todo número es suma de tres triangulares",
+ "caption": "El 10 de julio de 1796, Gauss escribió en su diario: «ΕΥΡΗΚΑ! num = Δ + Δ + Δ».\nLos números triangulares son los que se acomodan en triángulo, como los pinos del boliche: 1, 3, 6, 10, 15… Gauss acababa de probar que con tres de ellos, contando el 0 y repitiendo si hace falta, se forma cualquier número natural. Fermat lo había afirmado más de un siglo antes.\nElige un número e inténtalo.\nMándaselo a alguien con quien quieras gritar eureka.\n#matebellx #mateguapo #gauss #historiadelasmatematicas",
+ "threads": "A los 19 años, Gauss anotó en su diario: «ΕΥΡΗΚΑ! num = Δ + Δ + Δ» 💛 Había probado que todo número natural es suma de tres triangulares (0, 1, 3, 6, 10, 15…). Por ejemplo, 17 = 1 + 6 + 10. ¿Cómo queda tu edad?",
+ "slides": [
+  {
+   "title": "¿Sabías que Gauss anotó **Eureka** en su diario por esta suma?",
+   "text": "Tenía 19 años. Todo número natural es suma de tres triangulares: 0, 1, 3, 6, 10, 15…",
+   "display": "\\begin{aligned}n&=\\triangle+\\triangle+\\triangle\\\\ 17&=1+6+10\\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

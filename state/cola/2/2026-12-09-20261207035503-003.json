@@ -1,0 +1,30 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "demostracion",
+ "hook": "asombro",
+ "tema_clave": "libro:EDO",
+ "area": "lineales de primer orden",
+ "key": "EDO",
+ "nivel": "uni",
+ "fondo": "rejilla",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 5468,
+ "modo": "explotar",
+ "fecha": "2026-12-09",
+ "tema": "factor integrante: la ecuación lineal de primer orden se vuelve una derivada",
+ "caption": "El factor integrante no es un truco: es la regla del producto buscando su otra mitad.\nEn y′ + p·y = q, el lado izquierdo se parece a la derivada de un producto. Le falta un factor μ que cumpla μ′ = μ·p, y la exponencial de ∫p dx es justo eso.\nAl multiplicar queda μy′ + μ′y = μq, es decir, (μy)′ = μq. Integras, divides entre μ y tienes todas las soluciones.\nGuárdalo para cuando una ecuación parezca no tener forma.\n#matebellx #mateguapo #ecuacionesdiferenciales #calculo",
+ "threads": "Hay ecuaciones a las que solo les falta un factor para mostrar su forma 💛 En y′ + p·y = q multiplicas por μ = e^(∫p dx) y todo el lado izquierdo se vuelve (μy)′. La regla del producto, leída al revés. Integras y listo. ¿Te lo explicaron así o te dieron la fórmula?",
+ "slides": [
+  {
+   "title": "Con el factor justo, la ecuación entera se vuelve **una** derivada",
+   "text": "Como $\\mu'=\\mu p$, el lado izquierdo es la regla del producto leída al revés. Solo falta integrar.",
+   "display": "\\begin{aligned}y'+p(x)\\,y&=q(x)\\\\ \\mu&=e^{\\int p(x)\\,dx}\\\\ (\\mu y)'&=\\mu\\,q(x)\\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

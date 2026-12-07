@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "historia",
+ "hook": "asombro",
+ "tema_clave": "idea:historia",
+ "area": "Karen Uhlenbeck fue en 2019 la primera mujer en recibir el Premio Abel, por su trabajo en ecuaciones diferenciales parciales geométricas y teoría gauge.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "geometria",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202611230351-11",
+ "frase_id": null,
+ "semilla": 793465,
+ "modo": "explotar",
+ "fecha": "2026-12-14",
+ "tema": "Karen Uhlenbeck, primera mujer en recibir el Premio Abel (2019)",
+ "caption": "Desde 2003, el Premio Abel había reconocido solo a hombres. En 2019 lo recibió Karen Uhlenbeck.\nEstudió formas que gastan la menor energía, como las películas de jabón. Esta integral mide la energía de un campo, y ella probó que, en dimensión cuatro, las singularidades aisladas de sus soluciones con energía finita se pueden quitar.\nTambién cofundó un programa para apoyar a mujeres matemáticas.\nMándaselo a quien abre camino.\n#matebellx #mateguapo #mujeresenlaciencia #premioabel",
+ "threads": "El Premio Abel se entrega desde 2003 y la primera mujer en recibirlo fue Karen Uhlenbeck, en 2019 💛 Trabajó con ecuaciones que nacieron en la física y con formas que gastan la menor energía posible, como las películas de jabón. ¿A qué matemática te gustaría que más gente conociera?",
+ "slides": [
+  {
+   "title": "Karen Uhlenbeck fue la **primera** mujer en recibir el Premio Abel",
+   "text": "Fue en 2019, en parte por su trabajo con las ecuaciones de Yang-Mills, nacidas en la física.",
+   "display": "\\mathrm{YM}(A)=\\int_M \\lVert F_A\\rVert^2\\,dV",
+   "layout": "normal"
+  }
+ ]
+}

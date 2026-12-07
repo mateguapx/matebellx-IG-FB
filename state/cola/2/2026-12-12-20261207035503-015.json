@@ -1,0 +1,30 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "identidad",
+ "hook": "historia",
+ "tema_clave": "libro:MULTIVARIABLE",
+ "area": "derivada direccional",
+ "key": "MULTIVARIABLE",
+ "nivel": "uni",
+ "fondo": "funciones",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 615483,
+ "modo": "explotar",
+ "fecha": "2026-12-12",
+ "tema": "nabla, el arpa, y la derivada direccional como producto punto",
+ "caption": "Nabla es el nombre griego de un arpa antigua, y el símbolo ∇ tiene su silueta.\nHamilton usó el operador en el siglo XIX; el nombre lo sugirió William Robertson Smith, y lo difundió su amigo, el físico Peter Guthrie Tait.\nSu música: si f es suave, conoces ∇f y eliges una dirección unitaria u, la pendiente hacia allá es ∇f · u. Es máxima cuando u apunta como ∇f y cero cuando es perpendicular.\nMándaselo a quien siempre sabe hacia dónde subir.\n#matebellx #mateguapo #calculo #gradiente",
+ "threads": "El símbolo ∇ se llama nabla porque se parece a un arpa antigua con ese nombre 💛 Y sí que suena: con ∇f conoces la pendiente en todas las direcciones, porque hacia u es ∇f · u. Hacia donde apunta, subes más rápido; en perpendicular, no subes ni bajas. ¿Sabías de dónde venía el nombre?",
+ "slides": [
+  {
+   "title": "El símbolo $\\nabla$ se llama nabla por un **arpa** antigua",
+   "text": "Con él, la pendiente en cualquier dirección unitaria $\\mathbf{u}$ cabe en un producto punto.",
+   "display": "D_{\\mathbf{u}}f=\\nabla f\\cdot\\mathbf{u}=\\lVert\\nabla f\\rVert\\cos\\theta",
+   "layout": "normal"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "demostracion",
+ "hook": "metafora",
+ "tema_clave": "libro:LINEAL",
+ "area": "determinantes",
+ "key": "LINEAL",
+ "nivel": "uni",
+ "fondo": "rejilla",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 368415,
+ "modo": "explotar",
+ "fecha": "2026-12-14",
+ "tema": "det(AB) = det A · det B como factores de área",
+ "caption": "El determinante de una matriz 2×2 dice, sin el signo, por cuánto multiplica las áreas.\nSi B convierte un cuadrado de área 1 en una figura de área 3, y A multiplica toda área por 2, aplicar B y luego A da área 6. Pero aplicar una tras otra es aplicar AB. Por eso los determinantes se multiplican.\nEl signo también se multiplica: dice si la figura quedó volteada como en un espejo.\nGuárdalo para cuando un determinante parezca solo una cuenta.\n#matebellx #mateguapo #matrices #determinantes",
+ "threads": "Piensa en una matriz como una lupa 💛 Su determinante, sin el signo, dice cuánto escala las áreas. Si pones una lupa de 3 y luego una de 2, el área queda multiplicada por 6. Eso es todo lo que dice |det(AB)| = |det A| · |det B|. ¿Te lo habían contado con áreas?",
+ "slides": [
+  {
+   "title": "Dos matrices seguidas son dos **lupas**: sus aumentos se multiplican",
+   "text": "$B$ escala toda área por $|\\det B|$; después $A$ la escala por $|\\det A|$.",
+   "display": "|\\det(AB)|=|\\det A|\\cdot|\\det B|",
+   "layout": "normal"
+  }
+ ]
+}

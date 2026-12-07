@@ -175,6 +175,132 @@
   "usada": "2026-11-16T09:02:15+00:00"
  },
  {
+  "id": "202610190351-08",
+  "formato": "historia",
+  "idea": "Évariste Galois murió en 1832 a los 20 años tras un duelo; la víspera escribió a Auguste Chevalier una carta que resume su teoría: la quíntica general no se resuelve por radicales.",
+  "creada": "20261019",
+  "usada": "2026-11-24T23:43:04+00:00"
+ },
+ {
+  "id": "202610190351-11",
+  "formato": "historia",
+  "idea": "Al-Juarismi escribió en Bagdad (c. 820) el libro de al-jabr, de donde viene la palabra álgebra; su nombre latinizado dio la palabra algoritmo. Resolvía x² + 10x = 39 completando el cuadrado.",
+  "creada": "20261019",
+  "usada": "2026-11-25T10:54:24+00:00"
+ },
+ {
+  "id": "202610190351-16",
+  "formato": "identidad",
+  "idea": "Producto de Euler (1737): ∑ 1/nˢ = ∏ 1/(1 − p⁻ˢ) sobre todos los primos; la suma sobre todos los enteros se factoriza en los primos.",
+  "creada": "20261019",
+  "usada": "2026-12-01T05:21:11+00:00"
+ },
+ {
+  "id": "202610190351-21",
+  "formato": "infinito",
+  "idea": "Primos gemelos: nadie sabe si hay infinitos pares como (11, 13); en 2013 Yitang Zhang probó que hay infinitos pares de primos a distancia menor que 70 millones.",
+  "creada": "20261019",
+  "usada": "2026-11-26T23:26:22+00:00"
+ },
+ {
+  "id": "202610190351-23",
+  "formato": "infinito",
+  "idea": "π es irracional (Lambert, 1761): sus decimales nunca se repiten en bloque; ninguna fracción p/q lo iguala.",
+  "creada": "20261019",
+  "usada": "2026-11-29T09:53:25+00:00"
+ },
+ {
+  "id": "202610190351-24",
+  "formato": "naturaleza",
+  "idea": "Conjetura del panal: Thomas Hales demostró en 1999 que el hexágono regular divide el plano en celdas de igual área con el menor perímetro total.",
+  "creada": "20261019",
+  "usada": "2026-12-04T22:17:04+00:00"
+ },
+ {
+  "id": "202610260350-01",
+  "formato": "demostracion",
+  "idea": "Suma telescópica: 1/(1·2) + 1/(2·3) + 1/(3·4) + … = 1, porque 1/(n(n+1)) = 1/n − 1/(n+1) y todo se cancela menos el primer 1.",
+  "creada": "20261026",
+  "usada": "2026-11-23T10:21:37+00:00"
+ },
+ {
+  "id": "202610260350-05",
+  "formato": "demostracion",
+  "idea": "log₂ 3 es irracional: si fuera p/q, entonces 2ᵖ = 3^q, pero un lado es par y el otro impar.",
+  "creada": "20261026",
+  "usada": "2026-11-30T11:07:14+00:00"
+ },
+ {
+  "id": "202610260350-06",
+  "formato": "historia",
+  "idea": "Euler y los siete puentes de Königsberg (1736): demostró que no hay paseo que cruce cada puente una sola vez, porque haría falta tener 0 o 2 zonas con un número impar de puentes; ahí nace la teoría de grafos.",
+  "creada": "20261026",
+  "usada": "2026-11-26T10:30:10+00:00"
+ },
+ {
+  "id": "202610260350-13",
+  "formato": "identidad",
+  "idea": "Fórmula de Machin (1706): π/4 = 4·arctan(1/5) − arctan(1/239); con ella John Machin calculó 100 decimales de π.",
+  "creada": "20261026",
+  "usada": "2026-11-25T23:27:24+00:00"
+ },
+ {
+  "id": "202610260350-18",
+  "formato": "infinito",
+  "idea": "0.999… = 1: si 1/3 = 0.333…, multiplicar por 3 da 0.999… = 1; no hay ningún número entre ellos.",
+  "creada": "20261026",
+  "usada": "2026-11-28T21:58:44+00:00"
+ },
+ {
+  "id": "202610260350-23",
+  "formato": "infinito",
+  "idea": "1 − 1/2 + 1/3 − 1/4 + … = ln 2, pero el teorema de Riemann dice que reordenando sus términos puede sumar cualquier número que elijas.",
+  "creada": "20261026",
+  "usada": "2026-11-28T09:49:26+00:00"
+ },
+ {
+  "id": "202610260350-24",
+  "formato": "naturaleza",
+  "idea": "Tercera ley de Kepler (1619): el cuadrado del periodo de un planeta es proporcional al cubo de su distancia media al Sol, T² ∝ a³; Marte tarda 1.88 años con a ≈ 1.52 UA.",
+  "creada": "20261026",
+  "usada": "2026-12-02T12:55:22+00:00"
+ },
+ {
+  "id": "202610260350-25",
+  "formato": "naturaleza",
+  "idea": "Leyes de Plateau (1873): en la espuma de jabón las películas se juntan siempre de tres en tres a 120°; Jean Taylor lo demostró en 1976.",
+  "creada": "20261026",
+  "usada": "2026-12-06T09:56:19+00:00"
+ },
+ {
+  "id": "202611230351-03",
+  "formato": "historia",
+  "idea": "Niels Henrik Abel probó en 1824 que no hay fórmula con radicales para la ecuación general de quinto grado; murió en 1829 a los 26 años.",
+  "creada": "20261123",
+  "usada": "2026-12-02T23:55:32+00:00"
+ },
+ {
+  "id": "202611230351-12",
+  "formato": "historia",
+  "idea": "John Nash obtuvo su doctorado en 1950 con una tesis de 28 páginas sobre juegos no cooperativos; le valió el Nobel de Economía de 1994.",
+  "creada": "20261123",
+  "usada": "2026-12-04T02:53:45+00:00"
+ },
+ {
+  "id": "202611230351-18",
+  "formato": "infinito",
+  "idea": "Constante de Brun (1919): la suma de los inversos de los primos gemelos 1/3 + 1/5 + 1/5 + 1/7 + 1/11 + 1/13 + … converge a un número cercano a 1.902, aunque no sepamos si son infinitos.",
+  "creada": "20261123",
+  "usada": "2026-12-05T10:15:12+00:00"
+ },
+ {
+  "id": "202611230351-27",
+  "formato": "infinito",
+  "idea": "Cantor (1874): los racionales se pueden contar uno por uno en una lista, aunque entre dos de ellos siempre haya infinitos más.",
+  "creada": "20261123",
+  "usada": "2026-12-05T22:07:15+00:00"
+ },
+ {
   "id": "202610190351-00",
   "formato": "demostracion",
   "idea": "√2 es irracional: si √2 = p/q en mínimos términos, p² = 2q² obliga a p y q a ser pares, contradicción (prueba clásica griega).",
@@ -201,20 +327,6 @@
   "idea": "Sophie Germain escribió a Gauss firmando como Monsieur LeBlanc (1804); los primos p con 2p+1 también primo llevan su nombre (2, 3, 5, 11, 23…).",
   "creada": "20261019",
   "usada": null
- },
- {
-  "id": "202610190351-08",
-  "formato": "historia",
-  "idea": "Évariste Galois murió en 1832 a los 20 años tras un duelo; la víspera escribió a Auguste Chevalier una carta que resume su teoría: la quíntica general no se resuelve por radicales.",
-  "creada": "20261019",
-  "usada": "2026-11-24T23:43:04+00:00"
- },
- {
-  "id": "202610190351-11",
-  "formato": "historia",
-  "idea": "Al-Juarismi escribió en Bagdad (c. 820) el libro de al-jabr, de donde viene la palabra álgebra; su nombre latinizado dio la palabra algoritmo. Resolvía x² + 10x = 39 completando el cuadrado.",
-  "creada": "20261019",
-  "usada": "2026-11-25T10:54:24+00:00"
  },
  {
   "id": "202610190351-12",
@@ -245,13 +357,6 @@
   "usada": null
  },
  {
-  "id": "202610190351-16",
-  "formato": "identidad",
-  "idea": "Producto de Euler (1737): ∑ 1/nˢ = ∏ 1/(1 − p⁻ˢ) sobre todos los primos; la suma sobre todos los enteros se factoriza en los primos.",
-  "creada": "20261019",
-  "usada": "2026-12-01T05:21:11+00:00"
- },
- {
   "id": "202610190351-17",
   "formato": "identidad",
   "idea": "Fórmula de De Moivre: (cos θ + i sen θ)ⁿ = cos nθ + i sen nθ; elevar a una potencia es girar n veces.",
@@ -266,32 +371,11 @@
   "usada": null
  },
  {
-  "id": "202610190351-21",
-  "formato": "infinito",
-  "idea": "Primos gemelos: nadie sabe si hay infinitos pares como (11, 13); en 2013 Yitang Zhang probó que hay infinitos pares de primos a distancia menor que 70 millones.",
-  "creada": "20261019",
-  "usada": "2026-11-26T23:26:22+00:00"
- },
- {
   "id": "202610190351-22",
   "formato": "infinito",
   "idea": "La suma de los inversos de los primos 1/2 + 1/3 + 1/5 + 1/7 + … diverge (Euler, 1737), aunque crece como ln ln n, lentísimo.",
   "creada": "20261019",
   "usada": null
- },
- {
-  "id": "202610190351-23",
-  "formato": "infinito",
-  "idea": "π es irracional (Lambert, 1761): sus decimales nunca se repiten en bloque; ninguna fracción p/q lo iguala.",
-  "creada": "20261019",
-  "usada": "2026-11-29T09:53:25+00:00"
- },
- {
-  "id": "202610190351-24",
-  "formato": "naturaleza",
-  "idea": "Conjetura del panal: Thomas Hales demostró en 1999 que el hexágono regular divide el plano en celdas de igual área con el menor perímetro total.",
-  "creada": "20261019",
-  "usada": "2026-12-04T22:17:04+00:00"
  },
  {
   "id": "202610190351-25",
@@ -322,27 +406,6 @@
   "usada": null
  },
  {
-  "id": "202610260350-01",
-  "formato": "demostracion",
-  "idea": "Suma telescópica: 1/(1·2) + 1/(2·3) + 1/(3·4) + … = 1, porque 1/(n(n+1)) = 1/n − 1/(n+1) y todo se cancela menos el primer 1.",
-  "creada": "20261026",
-  "usada": "2026-11-23T10:21:37+00:00"
- },
- {
-  "id": "202610260350-05",
-  "formato": "demostracion",
-  "idea": "log₂ 3 es irracional: si fuera p/q, entonces 2ᵖ = 3^q, pero un lado es par y el otro impar.",
-  "creada": "20261026",
-  "usada": "2026-11-30T11:07:14+00:00"
- },
- {
-  "id": "202610260350-06",
-  "formato": "historia",
-  "idea": "Euler y los siete puentes de Königsberg (1736): demostró que no hay paseo que cruce cada puente una sola vez, porque haría falta tener 0 o 2 zonas con un número impar de puentes; ahí nace la teoría de grafos.",
-  "creada": "20261026",
-  "usada": "2026-11-26T10:30:10+00:00"
- },
- {
   "id": "202610260350-08",
   "formato": "historia",
   "idea": "Brahmagupta, en su Brahmasphutasiddhanta (628), dio reglas para operar con el cero como número: a − a = 0 y a · 0 = 0.",
@@ -355,13 +418,6 @@
   "idea": "Euler (1735): 1 + 1/2⁴ + 1/3⁴ + 1/4⁴ + … = π⁴/90; las cuartas potencias de los inversos también esconden a π.",
   "creada": "20261026",
   "usada": null
- },
- {
-  "id": "202610260350-13",
-  "formato": "identidad",
-  "idea": "Fórmula de Machin (1706): π/4 = 4·arctan(1/5) − arctan(1/239); con ella John Machin calculó 100 decimales de π.",
-  "creada": "20261026",
-  "usada": "2026-11-25T23:27:24+00:00"
  },
  {
   "id": "202610260350-15",
@@ -385,39 +441,11 @@
   "usada": null
  },
  {
-  "id": "202610260350-18",
-  "formato": "infinito",
-  "idea": "0.999… = 1: si 1/3 = 0.333…, multiplicar por 3 da 0.999… = 1; no hay ningún número entre ellos.",
-  "creada": "20261026",
-  "usada": "2026-11-28T21:58:44+00:00"
- },
- {
   "id": "202610260350-22",
   "formato": "infinito",
   "idea": "Teorema de los números primos (Hadamard y de la Vallée Poussin, 1896): la cantidad de primos hasta x se parece a x/ln x, y el cociente tiende a 1.",
   "creada": "20261026",
   "usada": null
- },
- {
-  "id": "202610260350-23",
-  "formato": "infinito",
-  "idea": "1 − 1/2 + 1/3 − 1/4 + … = ln 2, pero el teorema de Riemann dice que reordenando sus términos puede sumar cualquier número que elijas.",
-  "creada": "20261026",
-  "usada": "2026-11-28T09:49:26+00:00"
- },
- {
-  "id": "202610260350-24",
-  "formato": "naturaleza",
-  "idea": "Tercera ley de Kepler (1619): el cuadrado del periodo de un planeta es proporcional al cubo de su distancia media al Sol, T² ∝ a³; Marte tarda 1.88 años con a ≈ 1.52 UA.",
-  "creada": "20261026",
-  "usada": "2026-12-02T12:55:22+00:00"
- },
- {
-  "id": "202610260350-25",
-  "formato": "naturaleza",
-  "idea": "Leyes de Plateau (1873): en la espuma de jabón las películas se juntan siempre de tres en tres a 120°; Jean Taylor lo demostró en 1976.",
-  "creada": "20261026",
-  "usada": "2026-12-06T09:56:19+00:00"
  },
  {
   "id": "202610260350-26",
@@ -525,13 +553,6 @@
   "usada": null
  },
  {
-  "id": "202611230351-03",
-  "formato": "historia",
-  "idea": "Niels Henrik Abel probó en 1824 que no hay fórmula con radicales para la ecuación general de quinto grado; murió en 1829 a los 26 años.",
-  "creada": "20261123",
-  "usada": "2026-12-02T23:55:32+00:00"
- },
- {
   "id": "202611230351-04",
   "formato": "historia",
   "idea": "Alan Turing, en 1936 y con 24 años, demostró en 'On Computable Numbers' que ningún programa puede decidir si cualquier otro programa termina (el problema de la parada).",
@@ -588,13 +609,6 @@
   "usada": null
  },
  {
-  "id": "202611230351-12",
-  "formato": "historia",
-  "idea": "John Nash obtuvo su doctorado en 1950 con una tesis de 28 páginas sobre juegos no cooperativos; le valió el Nobel de Economía de 1994.",
-  "creada": "20261123",
-  "usada": "2026-12-04T02:53:45+00:00"
- },
- {
   "id": "202611230351-13",
   "formato": "historia",
   "idea": "Eratóstenes midió la Tierra hacia el 240 a. C.: la sombra en Alejandría marcaba 7.2°, 1/50 de círculo, así que la circunferencia era 50 veces la distancia a Siena.",
@@ -628,13 +642,6 @@
   "idea": "Paradoja de Galileo (1638): hay tantos cuadrados perfectos 1, 4, 9, 16, … como números naturales, aunque los cuadrados se vuelven cada vez más escasos.",
   "creada": "20261123",
   "usada": null
- },
- {
-  "id": "202611230351-18",
-  "formato": "infinito",
-  "idea": "Constante de Brun (1919): la suma de los inversos de los primos gemelos 1/3 + 1/5 + 1/5 + 1/7 + 1/11 + 1/13 + … converge a un número cercano a 1.902, aunque no sepamos si son infinitos.",
-  "creada": "20261123",
-  "usada": "2026-12-05T10:15:12+00:00"
  },
  {
   "id": "202611230351-19",
@@ -693,13 +700,6 @@
   "usada": null
  },
  {
-  "id": "202611230351-27",
-  "formato": "infinito",
-  "idea": "Cantor (1874): los racionales se pueden contar uno por uno en una lista, aunque entre dos de ellos siempre haya infinitos más.",
-  "creada": "20261123",
-  "usada": "2026-12-05T22:07:15+00:00"
- },
- {
   "id": "202611230351-28",
   "formato": "infinito",
   "idea": "La serie de Grandi 1 − 1 + 1 − 1 + … no tiene suma: sus sumas parciales saltan para siempre entre 1 y 0.",
@@ -711,6 +711,209 @@
   "formato": "infinito",
   "idea": "Todo número racional tiene decimales que terminan o se repiten para siempre: 1/7 = 0.142857142857…, con un bloque de 6 cifras, porque al dividir entre 7 solo hay 6 residuos posibles distintos de 0.",
   "creada": "20261123",
+  "usada": null
+ },
+ {
+  "id": "202612070350-00",
+  "formato": "naturaleza",
+  "idea": "Ley del cuadrado-cubo (Galileo, 1638): si un animal duplicara todas sus medidas, sus huesos serían 4 veces más gruesos en área pero cargarían 8 veces más peso; por eso no hay hormigas gigantes.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-01",
+  "formato": "naturaleza",
+  "idea": "Ley de Kleiber (1932): la energía que gasta un mamífero en reposo crece aproximadamente como la masa a la potencia 3/4; un animal 16 veces más pesado gasta unas 8 veces más.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-02",
+  "formato": "naturaleza",
+  "idea": "Tautócrona (Huygens, 1659): en una cicloide invertida, una cuenta que resbala sin fricción tarda lo mismo en llegar al fondo desde cualquier altura: π√(r/g).",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-03",
+  "formato": "naturaleza",
+  "idea": "Braquistócrona (Johann Bernoulli, 1696): la rampa de descenso más rápido entre dos puntos no es la recta, es un arco de cicloide, la curva de un punto de una rueda.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-04",
+  "formato": "naturaleza",
+  "idea": "Sismos: subir 1 en la escala de magnitud multiplica la energía liberada por 10^1.5 ≈ 31.6, y subir 2 la multiplica por 1000.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-05",
+  "formato": "naturaleza",
+  "idea": "Restricción cristalográfica: un cristal periódico solo puede tener simetría de giro de orden 2, 3, 4 o 6, porque 2cos θ debe ser entero; nunca de orden 5.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-06",
+  "formato": "naturaleza",
+  "idea": "Los 17 grupos de papel tapiz: Fedorov probó en 1891 que todo patrón que se repite en dos direcciones del plano tiene una de solo 17 simetrías posibles.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-07",
+  "formato": "naturaleza",
+  "idea": "Escher y Coxeter: Límite circular III (1959) llena un disco con peces cada vez más pequeños que, en la geometría hiperbólica, son todos iguales.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-08",
+  "formato": "naturaleza",
+  "idea": "Kepler escribió en 1611 un librito sobre el copo de nieve de seis puntas y lo relacionó con la forma de apilar esferas, siglos antes de conocer la red hexagonal del hielo.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-09",
+  "formato": "naturaleza",
+  "idea": "Apilar naranjas en pirámide llena π/√18 ≈ 74.05 % del espacio; Kepler lo conjeturó como máximo en 1611 y Hales anunció la prueba en 1998.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-10",
+  "formato": "naturaleza",
+  "idea": "Número de besos: alrededor de una esfera caben exactamente 12 esferas iguales que la toquen; Newton y Gregory lo discutieron en 1694 y se probó en 1953 (Schütte y van der Waerden).",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-11",
+  "formato": "naturaleza",
+  "idea": "Ley de Torricelli: el agua sale por un agujero a profundidad h con la velocidad √(2gh), la misma que tendría una gota al caer desde esa altura.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-12",
+  "formato": "naturaleza",
+  "idea": "Estela de Kelvin: en aguas profundas, la V que deja un pato o un barco tiene un semiángulo de arcsen(1/3) ≈ 19.47°, sin importar su velocidad en el modelo clásico.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-13",
+  "formato": "naturaleza",
+  "idea": "Teorema de la bola peluda (Brouwer, 1912): en cada instante hay al menos un punto de la Tierra donde el viento horizontal es cero.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-14",
+  "formato": "naturaleza",
+  "idea": "Borsuk-Ulam (1933): en todo momento hay dos puntos opuestos de la Tierra con la misma temperatura y la misma presión, si ambas varían de manera continua.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-15",
+  "formato": "naturaleza",
+  "idea": "Una hoja A4 doblada a la mitad conserva su forma: solo lo logra la proporción 1 : √2, porque x/1 = 1/(x/2) obliga a x² = 2.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-16",
+  "formato": "naturaleza",
+  "idea": "Ley del inverso del cuadrado: al duplicar la distancia a una vela, su luz se reparte en una esfera 4 veces mayor (4πr²) y llega 4 veces más débil.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-17",
+  "formato": "naturaleza",
+  "idea": "Lotka-Volterra (1925-1926): las poblaciones de presas y depredadores suben y bajan en ciclos desfasados que salen de dos ecuaciones diferenciales.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-18",
+  "formato": "naturaleza",
+  "idea": "Crecimiento logístico (Verhulst, 1838): una población con recursos limitados sigue una curva en S y crece más rápido justo al llegar a la mitad de su capacidad.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-19",
+  "formato": "naturaleza",
+  "idea": "Mapa logístico (Robert May, 1976): x → r·x(1 − x), una regla de población de una línea, pasa del equilibrio a ciclos de 2 en r = 3 y más adelante al caos.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-20",
+  "formato": "naturaleza",
+  "idea": "Lorenz (1963): tres ecuaciones simplificadas del aire que se calienta bastaron para descubrir que errores diminutos cambian por completo un pronóstico.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-21",
+  "formato": "naturaleza",
+  "idea": "El sombrero (2023): David Smith, aficionado a las formas, halló una sola pieza de 13 lados que cubre el plano pero nunca de forma periódica.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-23",
+  "formato": "naturaleza",
+  "idea": "Ritmos euclidianos (Toussaint, 2005): repartir 3 golpes en 8 tiempos lo más parejo posible, con la idea del algoritmo de Euclides, da el tresillo cubano x..x..x.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-24",
+  "formato": "naturaleza",
+  "idea": "Repique de campanas inglés: con 7 campanas hay 7! = 5040 órdenes distintos, y tocarlos todos sin repetir toma unas tres horas.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-25",
+  "formato": "naturaleza",
+  "idea": "Péndulo: para oscilaciones pequeñas T = 2π√(L/g); uno de un metro tarda unos 2 segundos en ir y volver, sin importar el peso que cuelgue.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-26",
+  "formato": "naturaleza",
+  "idea": "Ley de Benford (Newcomb, 1881): en muchos datos reales, como áreas de ríos, la primera cifra es 1 cerca del 30.1 % de las veces, log₁₀ 2.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-27",
+  "formato": "naturaleza",
+  "idea": "Rueda calendárica mesoamericana: el calendario de 260 días y el de 365 vuelven a coincidir cada mcm(260, 365) = 18 980 días, justo 52 años de 365 días.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-28",
+  "formato": "naturaleza",
+  "idea": "Quipus incas: los nudos guardaban números en base 10 por posición a lo largo de la cuerda; Leland Locke lo descifró en 1912.",
+  "creada": "20261207",
+  "usada": null
+ },
+ {
+  "id": "202612070350-29",
+  "formato": "naturaleza",
+  "idea": "Zhu Zaiyu, príncipe de la dinastía Ming, calculó en 1584 la raíz doceava de 2 = 1.059463… para dividir la octava en 12 pasos iguales.",
+  "creada": "20261207",
   "usada": null
  }
 ]

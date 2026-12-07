@@ -1,0 +1,38 @@
+{
+ "tipo": 3,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "curva",
+ "hook": "metafora",
+ "tema_clave": "curva:hipotrocoide",
+ "area": "espirógrafo interior (hipotrocoide) con radios R, r y distancia d",
+ "key": null,
+ "nivel": "general",
+ "fondo": "formulas",
+ "curva_tipo": "hipotrocoide",
+ "serie": "Ecuación del día",
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 58986,
+ "modo": "explotar",
+ "fecha": "2026-12-12",
+ "tema": "hipotrocoide R = 9, r = 5, d = 7: dos giros que se reencuentran tras cinco vueltas",
+ "caption": "Ecuación del día: una hipotrocoide, la curva del espirógrafo.\nDetrás del encaje hay solo dos movimientos circulares sumados. Uno gira hacia un lado; el otro, hacia el contrario y un poco más lento: 4 vueltas por cada 5. Nunca van al mismo paso, pero al completar la quinta vuelta los dos están otra vez donde empezaron, y la curva se cierra.\nLas 9 puntas también están ahí: 5 + 4.\nDedícasela a quien siempre vuelves a encontrar.\n#matebellx #mateguapo #espirografo #curvas",
+ "threads": "Esta curva es la historia de dos giros que no van al mismo ritmo 💛 Mientras uno da 5 vueltas, el otro da 4 en sentido contrario. Se separan, se cruzan, y justo al terminar la quinta vuelta vuelven a estar como al principio. Por eso tiene 9 puntas: 5 + 4. ¿A quién se la dedicas?",
+ "slides": [
+  {
+   "title": "Dos giros a distinto ritmo se **reencuentran** tras cinco vueltas",
+   "text": "Mientras uno da 5 vueltas, el otro da 4 en sentido contrario. Su suma es esta curva de 9 puntas.",
+   "display": "\\begin{aligned}x&=4\\cos t+7\\cos(\\tfrac{4}{5}\\,t)\\\\ y&=4\\sin t-7\\sin(\\tfrac{4}{5}\\,t)\\end{aligned}",
+   "curva": {
+    "tipo": "hipotrocoide",
+    "params": {
+     "R": 9,
+     "r": 5,
+     "d": 7.0
+    }
+   },
+   "layout": "curva"
+  }
+ ]
+}

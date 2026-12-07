@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "infinito",
+ "hook": "metafora",
+ "tema_clave": "idea:infinito",
+ "area": "Función de Weierstrass (1872): una curva continua en todas partes que no tiene recta tangente en ningún punto.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "lissajous",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202611230351-25",
+ "frase_id": null,
+ "semilla": 160101,
+ "modo": "explotar",
+ "fecha": "2026-12-12",
+ "tema": "función de Weierstrass (1872): continua sin derivada en ningún punto",
+ "caption": "Puedes recorrerla sin saltos, pero en ningún punto sabrías decir hacia dónde va.\nCada término es una onda suave, la mitad de alta que la anterior y 13 veces más apretada. La suma es continua, pero al acercarte siempre aparecen ondas más pequeñas: nunca se ve recta, así que no hay tangente en ningún punto.\nWeierstrass la presentó en Berlín en 1872, cuando muchos creían que algo así era imposible.\nMándaselo a quien nunca se decide.\n#matebellx #mateguapo #infinito #analisis",
+ "threads": "Hay una curva que no da ni un salto y aun así cambia de opinión en cada punto 💛 Weierstrass la presentó en 1872: una suma infinita de ondas suaves que, al juntarse, no tiene tangente en ningún lugar. Por más que te acerques, nunca se ve recta. ¿A qué indeciso se la mandas?",
+ "slides": [
+  {
+   "title": "Una curva sin saltos que cambia de opinión en **cada** punto",
+   "text": "Weierstrass la presentó en 1872: es continua en todas partes y no tiene tangente en ninguna.",
+   "display": "W(x)=\\sum_{n=0}^{\\infty}\\frac{\\cos(13^n\\pi x)}{2^n}",
+   "layout": "normal"
+  }
+ ]
+}

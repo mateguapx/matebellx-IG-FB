@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "demostracion",
+ "hook": "dato_preciso",
+ "tema_clave": "idea:demostracion",
+ "area": "Hay infinitos primos de la forma 4k + 3: si fueran solo p₁, …, pₙ, el número N = 4p₁·…·pₙ − 1 deja residuo 3 al dividir entre 4, así que tiene un factor primo de esa forma que no está en la lista.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "fractal",
+ "curva_tipo": null,
+ "serie": "Domingo de demostraciones",
+ "idea_id": "202611090350-00",
+ "frase_id": null,
+ "semilla": 588318,
+ "modo": "explorar",
+ "fecha": "2026-12-13",
+ "tema": "hay infinitos primos de la forma 4k + 3",
+ "caption": "Domingo de demostraciones: infinitos primos que dejan residuo 3 al dividir entre 4.\nSupón que fueran solo p₁, …, pₙ. Multiplícalos, luego por 4, y resta 1: ese número N deja residuo 3.\nSi todos sus factores primos dejaran residuo 1, N también dejaría 1. Así que tiene un factor que deja residuo 3, y no es ninguno de la lista, porque al dividir N entre ellos siempre falta 1.\nLa lista nunca estuvo completa.\nMándaselo a quien ama los argumentos limpios.\n#matebellx #mateguapo #primos #demostracion",
+ "threads": "3, 7, 11, 19, 23, 31… Los primos que dejan residuo 3 al dividir entre 4 no se acaban 💛 Si tuvieras la lista completa, multiplícala toda por 4 y resta 1: el número que sale tiene que tener un factor de ese mismo tipo que no estaba. Es la idea de Euclides, con un giro. ¿Cuál es tu primo favorito?",
+ "slides": [
+  {
+   "title": "3, 7, 11, 19, 23… Los primos $4k+3$ **nunca** se acaban",
+   "text": "Los factores $4k+1$ solo dan números $4k+1$: $N$ tiene un primo $4k+3$ que no está en la lista.",
+   "display": "\\begin{aligned}N&=4\\,p_1p_2\\cdots p_n-1\\\\ N&\\equiv 3 \\pmod 4\\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

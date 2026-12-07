@@ -1,0 +1,37 @@
+{
+ "tipo": 3,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "curva",
+ "hook": "asombro",
+ "tema_clave": "curva:julia",
+ "area": "conjunto de Julia z → z² + c con c = c_re + i·c_im",
+ "key": null,
+ "nivel": "general",
+ "fondo": "formulas",
+ "curva_tipo": "julia",
+ "serie": "Ecuación del día",
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 221296,
+ "modo": "explotar",
+ "fecha": "2026-12-10",
+ "tema": "conjunto de Julia c = 0.285 + 0.01i: puntos sueltos, totalmente disconexo",
+ "caption": "Ecuación del día: z → z² + c, con c = 0.285 + 0.01i.\nEmpieza en 0 y repite la regla. Si la órbita se queda cerca, el conjunto de Julia es de una sola pieza; si se escapa, como aquí, es un polvo: infinitos puntos y ningún tramo que una a dos de ellos.\nNo hay punto medio. Pierre Fatou y Gaston Julia lo descubrieron hacia 1918, sin computadoras para verlo.\nMándaselo a quien encuentra orden en el polvo.\n#matebellx #mateguapo #fractales #conjuntodejulia",
+ "threads": "Parece un encaje continuo, pero es polvo 💛 Con c = 0.285 + 0.01i, la regla z → z² + c lleva al 0 hasta el infinito, y entonces el conjunto de Julia se rompe en infinitos puntos sin ningún tramo que los una. Fatou y Julia lo supieron hacia 1918, sin poder verlo. ¿Qué ves tú en la figura?",
+ "slides": [
+  {
+   "title": "Parece una sola figura, pero está hecha de puntos **sueltos**",
+   "text": "Con este $c$, la órbita de 0 se va a infinito y el conjunto de Julia se rompe en polvo.",
+   "display": "z_{n+1}=z_n^2+0.285+0.01\\,i",
+   "curva": {
+    "tipo": "julia",
+    "params": {
+     "c_re": 0.285,
+     "c_im": 0.01
+    }
+   },
+   "layout": "curva"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "demostracion",
+ "hook": "pregunta",
+ "tema_clave": "libro:TRIGONOMETRIA",
+ "area": "identidades trigonométricas",
+ "key": "TRIGONOMETRIA",
+ "nivel": "bach",
+ "fondo": "trig",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 802163,
+ "modo": "explorar",
+ "fecha": "2026-12-13",
+ "tema": "cos 20° · cos 40° · cos 80° = 1/8 (ley de Morrie)",
+ "caption": "Ninguno de los tres cosenos es racional, pero su producto es exactamente 1/8.\nMultiplica por sen 20° y mira cómo se pliega: sen 20°·cos 20° es la mitad de sen 40°. Con cos 40° pasa a ser un cuarto de sen 80°, y con cos 80°, un octavo de sen 160°. Pero sen 160° = sen 20°, y todo se cancela.\nRichard Feynman la recordó toda su vida: se la contó de niño su amigo Morrie Jacobs.\nMándasela a tu amigo de la infancia.\n#matebellx #mateguapo #cosenos #demostracion",
+ "threads": "cos 20° · cos 40° · cos 80° = 1/8, exacto 💛 Multiplicas por sen 20° y el ángulo se va duplicando: 40°, 80°, 160°. Como sen 160° = sen 20°, todo se cancela. Feynman la aprendió de niño, de su amigo Morrie, y nunca la olvidó. ¿Qué dato te contó un amigo y sigue contigo?",
+ "slides": [
+  {
+   "title": "¿Sabías que el producto de estos tres cosenos es **justo** $\\frac18$?",
+   "text": "Usas tres veces $\\sin 2\\alpha=2\\sin\\alpha\\cos\\alpha$, y al final $\\sin160^\\circ=\\sin20^\\circ$.",
+   "display": "\\begin{aligned}\\cos20^\\circ\\cos40^\\circ\\cos80^\\circ&=\\frac{\\sin160^\\circ}{8\\,\\sin20^\\circ}\\\\[8pt]&=\\frac18\\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

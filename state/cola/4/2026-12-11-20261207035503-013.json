@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "historia",
+ "hook": "pregunta",
+ "tema_clave": "idea:historia",
+ "area": "Omar Jayam, el poeta de las Rubaiyat, resolvió hacia 1070 ecuaciones cúbicas cortando una parábola con un círculo.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "geometria",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202611230351-06",
+ "frase_id": null,
+ "semilla": 880327,
+ "modo": "explotar",
+ "fecha": "2026-12-11",
+ "tema": "Omar Jayam: cúbicas con una parábola y un círculo",
+ "caption": "El mundo lo recuerda por sus versos; las matemáticas, por sus curvas.\nOmar Jayam, a quien se atribuyen las Rubaiyat, escribió hacia 1070 un tratado de álgebra. Para resolver x³ + b²x = b²c dibujaba la parábola x² = by y el círculo x² + y² = cx. Se cortan en el origen y en un punto más: su distancia horizontal es la solución.\nLa fórmula con raíces para las cúbicas llegó unos 450 años después, en Italia.\nMándaselo a quien ama la poesía y los números.\n#matebellx #mateguapo #omarjayam #algebra",
+ "threads": "Omar Jayam, el poeta de las Rubaiyat, también resolvía ecuaciones cúbicas 💛 Hacia 1070 dibujaba una parábola y un círculo, y donde se cortaban leía la solución. La fórmula con raíces tardó unos 450 años más. ¿Eres más de versos, de números o de las dos cosas?",
+ "slides": [
+  {
+   "title": "¿Sabías que un **poeta** resolvió cúbicas cruzando dos curvas?",
+   "text": "Hacia 1070, Omar Jayam halló la raíz donde una parábola corta a un círculo.",
+   "display": "\\begin{aligned}x^2&=b\\,y\\\\ x^2+y^2&=c\\,x\\end{aligned}\\;\\Rightarrow\\; x^3+b^2x=b^2c",
+   "layout": "normal"
+  }
+ ]
+}

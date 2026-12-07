@@ -1,0 +1,34 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "curva",
+ "hook": "asombro",
+ "tema_clave": "curva:cardioide",
+ "area": "cardioide r = 1 − cos θ (forma de corazón)",
+ "key": "PROBABILIDAD",
+ "nivel": "bach",
+ "fondo": "geometria",
+ "curva_tipo": "cardioide",
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 621776,
+ "modo": "explotar",
+ "fecha": "2026-12-11",
+ "tema": "toda cuerda de la cardioide por su pico mide 2",
+ "caption": "Traza una recta por el pico de la cardioide, en la dirección que quieras: el tramo que queda dentro mide siempre 2.\nLa razón cabe en una línea. Hacia un lado, el radio es 1 − cos θ. Hacia el lado opuesto, el ángulo aumenta 180°, el coseno cambia de signo y el radio es 1 + cos θ. Al sumarlos, el coseno desaparece.\nLo que falta de un lado, sobra del otro.\nDedícasela a quien te completa en cualquier dirección.\n#matebellx #mateguapo #cardioide #curvas",
+ "threads": "Cualquier recta que pase por el pico de este corazón queda cortada en un tramo de largo 2 💛 Hacia un lado el radio mide 1 − cos θ; hacia el otro, 1 + cos θ. Lo que falta aquí sobra allá. ¿A quién se la dedicas?",
+ "slides": [
+  {
+   "title": "Toda cuerda que pasa por el pico de este corazón mide **2**",
+   "text": "En direcciones opuestas, los radios suman $(1-\\cos\\theta)+(1+\\cos\\theta)=2$.",
+   "display": "r=1-\\cos\\theta",
+   "curva": {
+    "tipo": "cardioide",
+    "params": {}
+   },
+   "layout": "curva"
+  }
+ ]
+}

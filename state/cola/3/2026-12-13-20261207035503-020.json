@@ -1,0 +1,38 @@
+{
+ "tipo": 3,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "curva",
+ "hook": "asombro",
+ "tema_clave": "curva:epitrocoide",
+ "area": "espirógrafo exterior (epitrocoide) con radios R, r y distancia d",
+ "key": null,
+ "nivel": "general",
+ "fondo": "geometria",
+ "curva_tipo": "epitrocoide",
+ "serie": "Ecuación del día",
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 523097,
+ "modo": "explotar",
+ "fecha": "2026-12-13",
+ "tema": "nefroide: la curva de luz en la taza de café",
+ "caption": "Ecuación del día: la nefroide.\nPon una taza bajo una luz lejana y mira el fondo: aparece una curva brillante con un pico. Cada rayo rebota en la pared redonda y sigue una recta, pero todas esas rectas rozan una misma curva, y ahí la luz se acumula.\nCon rayos paralelos, esa curva es parte de una nefroide, la misma que traza un punto de un círculo al rodar alrededor de otro del doble de radio.\nMándaselo a alguien con quien quieras tomar un café.\n#matebellx #mateguapo #curvas #cafe",
+ "threads": "La próxima vez que tomes café, mira la curva brillante dentro de la taza 💛 Son los rayos de luz que rebotan en la pared redonda y se juntan. Si la luz viene de lejos, lo que ves es parte de esta curva: la nefroide. ¿Con quién te tomarías ese café? ☕",
+ "slides": [
+  {
+   "title": "La luz dibuja un pedazo de esta curva en tu taza de **café**",
+   "text": "Es la nefroide: la envuelven los rayos paralelos al reflejarse dentro de un círculo.",
+   "display": "\\begin{aligned}x&=6\\cos t-2\\cos(3\\,t)\\\\ y&=6\\sin t-2\\sin(3\\,t)\\end{aligned}",
+   "curva": {
+    "tipo": "epitrocoide",
+    "params": {
+     "R": 4,
+     "r": 2,
+     "d": 2.0
+    }
+   },
+   "layout": "curva"
+  }
+ ]
+}
