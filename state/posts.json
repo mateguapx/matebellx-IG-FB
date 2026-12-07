@@ -8099,5 +8099,31 @@
   "ig_id": "17983016117925232",
   "fb_id": "1382195514976052_122125611411500466",
   "th_id": "18151009222601948"
+ },
+ {
+  "id": "20261207-0706-t3",
+  "ts": "2026-12-07T07:07:47+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "asombro",
+  "tema_clave": "curva:astroide",
+  "area": "astroide x = cos³t, y = sen³t",
+  "key": null,
+  "nivel": "general",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": "astroide",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "el astroide como envolvente de una escalera que resbala",
+  "titulo": "Una escalera que **resbala** por la pared dibuja esta estrella",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18089287298522022",
+  "fb_id": "1382195514976052_122125661037500466",
+  "th_id": "17961184965319677"
  }
 ]
