@@ -8073,5 +8073,31 @@
   "ig_id": "18110671268571223",
   "fb_id": "1382195514976052_122125593171500466",
   "th_id": "18021746405966371"
+ },
+ {
+  "id": "20261207-0051-t2",
+  "ts": "2026-12-07T00:52:40+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "identidad",
+  "hook": "asombro",
+  "tema_clave": "libro:PROBABILIDAD",
+  "area": "distribución normal",
+  "key": "PROBABILIDAD",
+  "nivel": "bach",
+  "fondo": "probabilidad",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "integral de Gauss: el área bajo e^(−x²) es √π",
+  "titulo": "Sin círculos a la vista, esta campana encierra **justo** $\\sqrt{\\pi}$",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17983016117925232",
+  "fb_id": "1382195514976052_122125611411500466",
+  "th_id": "18151009222601948"
  }
 ]
