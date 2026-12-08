@@ -8255,5 +8255,31 @@
   "ig_id": "18106008422386573",
   "fb_id": "1382195514976052_122125864353500466",
   "th_id": "18041141384897664"
+ },
+ {
+  "id": "20261208-0620-t2",
+  "ts": "2026-12-08T06:21:06+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "curva",
+  "hook": "metafora",
+  "tema_clave": "curva:espiral_arquimedes",
+  "area": "espiral de Arquímedes r = θ",
+  "key": "PRECALCULO",
+  "nivel": "bach",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": "espiral_arquimedes",
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "espiral de Arquímedes: el radio mide el ángulo y permite trisecar",
+  "titulo": "En esta espiral, la distancia al centro es un **reloj** del ángulo",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18122177356971606",
+  "fb_id": "1382195514976052_122125881309500466",
+  "th_id": "18139880887662926"
  }
 ]
