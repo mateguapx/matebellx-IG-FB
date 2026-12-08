@@ -8307,5 +8307,31 @@
   "ig_id": "18656710087000899",
   "fb_id": "1382195514976052_122125915479500466",
   "th_id": "17917680033285183"
+ },
+ {
+  "id": "20261208-1250-t4",
+  "ts": "2026-12-08T12:51:56+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "infinito",
+  "hook": "pregunta",
+  "tema_clave": "idea:infinito",
+  "area": "Gödel (1931): en cualquier sistema de axiomas consistente que contenga la aritmética hay afirmaciones verdaderas que no se pueden demostrar dentro de él.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "espiral",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202611230351-20",
+  "frase_id": null,
+  "tema": "sucesiones de Goodstein: todas llegan a 0 y Peano no puede probarlo",
+  "titulo": "¿Sabías que esta lista, que crece y crece, termina en **cero**?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17935528008166699",
+  "fb_id": "1382195514976052_122125940787500466",
+  "th_id": "18169831705441970"
  }
 ]
