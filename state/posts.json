@@ -8281,5 +8281,31 @@
   "ig_id": "18122177356971606",
   "fb_id": "1382195514976052_122125881309500466",
   "th_id": "18139880887662926"
+ },
+ {
+  "id": "20261208-1022-t3",
+  "ts": "2026-12-08T10:23:46+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "metafora",
+  "tema_clave": "curva:cardioide",
+  "area": "cardioide r = 1 − cos θ (forma de corazón)",
+  "key": null,
+  "nivel": "general",
+  "fondo": "rejilla",
+  "modo": "explorar",
+  "curva_tipo": "cardioide",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "micrófonos cardioides: patrón de captación en forma de cardioide",
+  "titulo": "Hay micrófonos que **escuchan** con forma de corazón",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18656710087000899",
+  "fb_id": "1382195514976052_122125915479500466",
+  "th_id": "17917680033285183"
  }
 ]
