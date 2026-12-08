@@ -6,81 +6,63 @@
    "hook": "historia",
    "tema": "John Nash: tesis de 28 páginas (1950) y Nobel 1994",
    "fondo": "lissajous",
-   "score": 4.143,
+   "score": 4.228,
    "metricas": {
-    "reach": 80,
+    "reach": 89,
     "shares": 1,
     "saved": 1,
     "follows": 2,
     "profile_visits": 1,
-    "views": 144,
+    "views": 160,
     "likes": 1,
     "comments": 0
    }
   },
   {
-   "titulo": "La víspera de su duelo, a los 20 años, Galois escribió una **carta**",
-   "formato": "historia",
-   "hook": "historia",
-   "tema": "Galois y su carta a Chevalier la víspera del duelo",
-   "fondo": "espiral",
-   "score": 3.6,
-   "metricas": {
-    "reach": 150,
-    "shares": 0,
-    "saved": 1,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 277,
-    "likes": 14,
-    "comments": 0
-   }
-  },
-  {
-   "titulo": "Sumas 25 senos y, junto al salto, **siempre** queda un pico",
+   "titulo": "Un círculo que rueda sobre otro deja esta **flor** de siete lazos",
    "formato": "curva",
    "hook": "asombro",
-   "tema": "fenómeno de Gibbs en la suma de Fourier de 25 términos",
-   "fondo": "formulas",
-   "score": 3.417,
+   "tema": "epitrocoide R = 7, r = 2, d = 4: siete lazos y los epiciclos",
+   "fondo": "rejilla",
+   "score": 3.4,
    "metricas": {
     "reach": 25,
     "shares": 0,
-    "saved": 1,
+    "saved": 2,
     "follows": 0,
     "profile_visits": 0,
-    "views": 56,
+    "views": 43,
     "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "titulo": "El infinito se cruza consigo mismo en un ángulo **recto**",
+   "formato": "curva",
+   "hook": "asombro",
+   "tema": "la lemniscata se cruza a sí misma en ángulo recto",
+   "fondo": "geometria",
+   "score": 3.352,
+   "metricas": {
+    "reach": 22,
+    "shares": 0,
+    "saved": 0,
+    "follows": 1,
+    "profile_visits": 0,
+    "views": 42,
+    "likes": 3,
     "comments": 0
    }
   }
  ],
  "bottom": [
   {
-   "titulo": "Abel vivió 26 años y le bastaron para cerrar un problema de **siglos**",
-   "formato": "historia",
-   "hook": "historia",
-   "tema": "Abel y la ecuación de quinto grado (1824)",
-   "fondo": "funciones",
-   "score": 0.403,
-   "metricas": {
-    "reach": 24,
-    "shares": 0,
-    "saved": 0,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 45,
-    "likes": 0,
-    "comments": 0
-   }
-  },
-  {
    "titulo": "Reacomodas los mismos sumandos y la suma **cambia**",
    "formato": "infinito",
    "hook": "historia",
    "tema": "reordenar 1 − 1/2 + 1/3 − … cambia la suma (Riemann)",
    "fondo": "espiral",
-   "score": 0.346,
+   "score": 0.336,
    "metricas": {
     "reach": 20,
     "shares": 0,
@@ -93,12 +75,30 @@
    }
   },
   {
+   "titulo": "Escalonar una matriz deja **huellas**, y esas huellas forman $L$",
+   "formato": "demostracion",
+   "hook": "metafora",
+   "tema": "eliminación gaussiana como factorización A = LU",
+   "fondo": "geometria",
+   "score": 0.303,
+   "metricas": {
+    "reach": 14,
+    "shares": 0,
+    "saved": 0,
+    "follows": 0,
+    "profile_visits": 1,
+    "views": 30,
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  {
    "titulo": "En 1619, Kepler encontró la regla que **todos** los planetas obedecen",
    "formato": "naturaleza",
    "hook": "historia",
    "tema": "tercera ley de Kepler (1619): T² = a³ en años y UA",
    "fondo": "lissajous",
-   "score": 0.28,
+   "score": 0.243,
    "metricas": {
     "reach": 11,
     "shares": 0,
