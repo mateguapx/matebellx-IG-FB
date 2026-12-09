@@ -8425,5 +8425,31 @@
   "ig_id": "17919873180560160",
   "fb_id": "1382195514976052_122126120097500466",
   "th_id": "18124344059282357"
+ },
+ {
+  "id": "20261209-1027-t3",
+  "ts": "2026-12-09T10:28:48+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "pregunta",
+  "tema_clave": "curva:fourier",
+  "area": "sumas parciales de Fourier de la onda cuadrada con n términos",
+  "key": null,
+  "nivel": "general",
+  "fondo": "rejilla",
+  "modo": "explotar",
+  "curva_tipo": "fourier",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "π en la meseta de la onda cuadrada: 1 − 1/3 + 1/5 − … = π/4",
+  "titulo": "¿Sabías que en las mesetas de esta onda se esconde **π**?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18112947236251512",
+  "fb_id": "1382195514976052_122126181771500466",
+  "th_id": "18161215726525336"
  }
 ]
