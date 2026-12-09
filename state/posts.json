@@ -8451,5 +8451,31 @@
   "ig_id": "18112947236251512",
   "fb_id": "1382195514976052_122126181771500466",
   "th_id": "18161215726525336"
+ },
+ {
+  "id": "20261209-1417-t4",
+  "ts": "2026-12-09T14:17:59+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "historia",
+  "hook": "asombro",
+  "tema_clave": "idea:historia",
+  "area": "Sophie Germain escribió a Gauss firmando como Monsieur LeBlanc (1804); los primos p con 2p+1 también primo llevan su nombre (2, 3, 5, 11, 23…).",
+  "key": null,
+  "nivel": "general",
+  "fondo": "primos",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": "Bellxs de la historia",
+  "idea_id": "202610190351-06",
+  "frase_id": null,
+  "tema": "Gauss descubre en 1807 que LeBlanc era Sophie Germain; primos de Germain",
+  "titulo": "En 1807, Gauss supo que su corresponsal LeBlanc era **Sophie Germain**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17997922821052967",
+  "fb_id": "1382195514976052_122126244681500466",
+  "th_id": "18113320112228960"
  }
 ]
