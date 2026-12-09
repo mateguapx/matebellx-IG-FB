@@ -8373,5 +8373,31 @@
   "ig_id": "17935528008166699",
   "fb_id": "1382195514976052_122125940787500466",
   "th_id": "18169831705441970"
+ },
+ {
+  "id": "20261209-0105-t1",
+  "ts": "2026-12-09T01:06:27+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "infinito",
+  "hook": "historia",
+  "tema_clave": "idea:infinito",
+  "area": "Jakob Bernoulli (1683), estudiando interés compuesto, llegó a (1 + 1/n)ⁿ cuando n crece sin fin: el límite es e = 2.71828…",
+  "key": null,
+  "nivel": "general",
+  "fondo": "funciones",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202611230351-26",
+  "frase_id": null,
+  "tema": "Jakob Bernoulli (1683): interés compuesto continuo y el número e",
+  "titulo": "En 1683, Jakob Bernoulli compuso el interés **sin parar**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18121103908983519",
+  "fb_id": "1382195514976052_122126091933500466",
+  "th_id": "18131385859904952"
  }
 ]
