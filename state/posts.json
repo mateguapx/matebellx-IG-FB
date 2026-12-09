@@ -8399,5 +8399,31 @@
   "ig_id": "18121103908983519",
   "fb_id": "1382195514976052_122126091933500466",
   "th_id": "18131385859904952"
+ },
+ {
+  "id": "20261209-0358-t2",
+  "ts": "2026-12-09T03:59:50+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "identidad",
+  "hook": "asombro",
+  "tema_clave": "libro:CALCULO",
+  "area": "derivadas y regla de la cadena",
+  "key": "CALCULO",
+  "nivel": "uni",
+  "fondo": "funciones",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "mínimo de x^x en x = 1/e con la regla de la cadena",
+  "titulo": "La función $x^x$ toca fondo **exactamente** en $x=1/e$",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17919873180560160",
+  "fb_id": "1382195514976052_122126120097500466",
+  "th_id": "18124344059282357"
  }
 ]
