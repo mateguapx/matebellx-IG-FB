@@ -8607,5 +8607,31 @@
   "ig_id": "18112290803356989",
   "fb_id": "1382195514976052_122126503983500466",
   "th_id": "17998252695026697"
+ },
+ {
+  "id": "20261210-1623-t4",
+  "ts": "2026-12-10T16:24:51+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "historia",
+  "hook": "pregunta",
+  "tema_clave": "idea:historia",
+  "area": "Se cuenta que Gauss, de niño, sumó del 1 al 100 en segundos emparejando extremos: 1 + 100 = 2 + 99 = … = 101, cincuenta veces, da 5050.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "red",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202611230351-01",
+  "frase_id": null,
+  "tema": "el «Eureka» de Gauss (1796): todo número es suma de tres triangulares",
+  "titulo": "¿Sabías que Gauss anotó **Eureka** en su diario por esta suma?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18112729592365700",
+  "fb_id": "1382195514976052_122126535021500466",
+  "th_id": "18042914927890854"
  }
 ]
