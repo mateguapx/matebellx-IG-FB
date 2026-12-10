@@ -8555,5 +8555,31 @@
   "ig_id": "17961635613277250",
   "fb_id": "1382195514976052_122126426661500466",
   "th_id": "17956660449048961"
+ },
+ {
+  "id": "20261210-0801-t2",
+  "ts": "2026-12-10T08:02:18+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "demostracion",
+  "hook": "asombro",
+  "tema_clave": "libro:EDO",
+  "area": "lineales de primer orden",
+  "key": "EDO",
+  "nivel": "uni",
+  "fondo": "rejilla",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "factor integrante: la ecuación lineal de primer orden se vuelve una derivada",
+  "titulo": "Con el factor justo, la ecuación entera se vuelve **una** derivada",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17960107488296382",
+  "fb_id": "1382195514976052_122126444661500466",
+  "th_id": "18119813519026881"
  }
 ]
