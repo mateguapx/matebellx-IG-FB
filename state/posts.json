@@ -8529,5 +8529,31 @@
   "ig_id": "17997922821052967",
   "fb_id": "1382195514976052_122126244681500466",
   "th_id": "18113320112228960"
+ },
+ {
+  "id": "20261210-0523-t1",
+  "ts": "2026-12-10T05:24:29+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "naturaleza",
+  "hook": "asombro",
+  "tema_clave": "idea:naturaleza",
+  "area": "Borsuk-Ulam (1933): en todo momento hay dos puntos opuestos de la Tierra con la misma temperatura y la misma presión, si ambas varían de manera continua.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "geometria",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202612070350-14",
+  "frase_id": null,
+  "tema": "Borsuk-Ulam: dos puntos opuestos de la Tierra con igual temperatura y presión",
+  "titulo": "Ahora mismo, dos puntos **opuestos** de la Tierra sienten lo mismo",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17961635613277250",
+  "fb_id": "1382195514976052_122126426661500466",
+  "th_id": "17956660449048961"
  }
 ]
