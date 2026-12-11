@@ -8722,5 +8722,31 @@
   "ig_id": "17927191644223326",
   "fb_id": "1382195514976052_122126675223500466",
   "th_id": "18122326285807902"
+ },
+ {
+  "id": "20261211-0933-t2",
+  "ts": "2026-12-11T09:34:14+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "curva",
+  "hook": "pregunta",
+  "tema_clave": "curva:mariposa",
+  "area": "mariposa de Fay r = e^(sen θ) − 2cos 4θ + sen⁵((2θ − π)/24)",
+  "key": "ALGEBRA",
+  "nivel": "bach",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": "mariposa",
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "el último término de la mariposa de Fay separa sus vueltas",
+  "titulo": "¿Sabías que el último término **separa** las líneas de esta mariposa?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18123498940992599",
+  "fb_id": "1382195514976052_122126693223500466",
+  "th_id": "18114347584902671"
  }
 ]
