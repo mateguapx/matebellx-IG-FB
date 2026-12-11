@@ -8696,5 +8696,31 @@
   "ig_id": "18112729592365700",
   "fb_id": "1382195514976052_122126535021500466",
   "th_id": "18042914927890854"
+ },
+ {
+  "id": "20261211-0724-t1",
+  "ts": "2026-12-11T07:25:26+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "infinito",
+  "hook": "dato_preciso",
+  "tema_clave": "idea:infinito",
+  "area": "Paradoja de Banach-Tarski (1924): una esfera sólida se parte en un número finito de piezas que, solo moviéndolas, forman dos esferas iguales a la original (usando el axioma de elección).",
+  "key": null,
+  "nivel": "general",
+  "fondo": "lissajous",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202611230351-22",
+  "frase_id": null,
+  "tema": "Banach-Tarski: una bola en cinco piezas forma dos bolas iguales",
+  "titulo": "Una bola, **cinco** piezas y, al reacomodarlas, dos bolas iguales",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17927191644223326",
+  "fb_id": "1382195514976052_122126675223500466",
+  "th_id": "18122326285807902"
  }
 ]
