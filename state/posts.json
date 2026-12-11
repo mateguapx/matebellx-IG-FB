@@ -8774,5 +8774,31 @@
   "ig_id": "17927640009220434",
   "fb_id": "1382195514976052_122126741505500466",
   "th_id": "18139042744675114"
+ },
+ {
+  "id": "20261211-1740-t4",
+  "ts": "2026-12-11T17:41:12+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "historia",
+  "hook": "pregunta",
+  "tema_clave": "idea:historia",
+  "area": "Omar Jayam, el poeta de las Rubaiyat, resolvió hacia 1070 ecuaciones cúbicas cortando una parábola con un círculo.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202611230351-06",
+  "frase_id": null,
+  "tema": "Omar Jayam: cúbicas con una parábola y un círculo",
+  "titulo": "¿Sabías que un **poeta** resolvió cúbicas cruzando dos curvas?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18126359020936124",
+  "fb_id": "1382195514976052_122126774619500466",
+  "th_id": "17910605382599314"
  }
 ]
