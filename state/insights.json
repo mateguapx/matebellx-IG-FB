@@ -6,14 +6,14 @@
    "hook": "historia",
    "tema": "John Nash: tesis de 28 páginas (1950) y Nobel 1994",
    "fondo": "lissajous",
-   "score": 4.129,
+   "score": 4.146,
    "metricas": {
-    "reach": 95,
+    "reach": 96,
     "shares": 1,
     "saved": 1,
     "follows": 2,
     "profile_visits": 1,
-    "views": 169,
+    "views": 172,
     "likes": 1,
     "comments": 0
    }
@@ -24,14 +24,14 @@
    "hook": "metafora",
    "tema": "teorema del panal de Hales (1999): perímetros de celdas de área 1",
    "fondo": "geometria",
-   "score": 3.416,
+   "score": 3.518,
    "metricas": {
-    "reach": 134,
+    "reach": 142,
     "shares": 0,
     "saved": 2,
     "follows": 0,
     "profile_visits": 0,
-    "views": 237,
+    "views": 249,
     "likes": 13,
     "comments": 0
    }
@@ -42,7 +42,7 @@
    "hook": "asombro",
    "tema": "epitrocoide R = 7, r = 2, d = 4: siete lazos y los epiciclos",
    "fondo": "rejilla",
-   "score": 3.408,
+   "score": 3.416,
    "metricas": {
     "reach": 26,
     "shares": 0,
@@ -75,20 +75,20 @@
    }
   },
   {
-   "titulo": "Escalonar una matriz deja **huellas**, y esas huellas forman $L$",
-   "formato": "demostracion",
-   "hook": "metafora",
-   "tema": "eliminación gaussiana como factorización A = LU",
-   "fondo": "geometria",
-   "score": 0.327,
+   "titulo": "En 1683, Jakob Bernoulli compuso el interés **sin parar**",
+   "formato": "infinito",
+   "hook": "historia",
+   "tema": "Jakob Bernoulli (1683): interés compuesto continuo y el número e",
+   "fondo": "funciones",
+   "score": 0.332,
    "metricas": {
-    "reach": 16,
+    "reach": 18,
     "shares": 0,
     "saved": 0,
     "follows": 0,
-    "profile_visits": 1,
-    "views": 34,
-    "likes": 0,
+    "profile_visits": 0,
+    "views": 42,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -98,7 +98,7 @@
    "hook": "historia",
    "tema": "tercera ley de Kepler (1619): T² = a³ en años y UA",
    "fondo": "lissajous",
-   "score": 0.235,
+   "score": 0.239,
    "metricas": {
     "reach": 11,
     "shares": 0,
