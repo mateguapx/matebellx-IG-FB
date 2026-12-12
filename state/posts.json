@@ -8865,5 +8865,31 @@
   "ig_id": "18080881883749203",
   "fb_id": "1382195514976052_122126886417500466",
   "th_id": "18398311708235945"
+ },
+ {
+  "id": "20261212-0959-t2",
+  "ts": "2026-12-12T10:00:46+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "curva",
+  "hook": "asombro",
+  "tema_clave": "curva:cardioide",
+  "area": "cardioide r = 1 − cos θ (forma de corazón)",
+  "key": "PROBABILIDAD",
+  "nivel": "bach",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": "cardioide",
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "toda cuerda de la cardioide por su pico mide 2",
+  "titulo": "Toda cuerda que pasa por el pico de este corazón mide **2**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18090306050322172",
+  "fb_id": "1382195514976052_122126906493500466",
+  "th_id": "18046449932656761"
  }
 ]
