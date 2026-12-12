@@ -8839,5 +8839,31 @@
   "ig_id": "18126359020936124",
   "fb_id": "1382195514976052_122126774619500466",
   "th_id": "17910605382599314"
+ },
+ {
+  "id": "20261212-0720-t1",
+  "ts": "2026-12-12T07:21:21+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "infinito",
+  "hook": "historia",
+  "tema_clave": "idea:infinito",
+  "area": "La hipótesis del continuo no se puede probar ni refutar con los axiomas usuales: Gödel (1940) mostró que no se refuta y Paul Cohen (1963) que no se prueba.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "espiral",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202611230351-19",
+  "frase_id": null,
+  "tema": "hipótesis del continuo: indecidible con los axiomas usuales",
+  "titulo": "Cantor lo preguntó en 1878. En 1963 se supo que los axiomas **callan**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18080881883749203",
+  "fb_id": "1382195514976052_122126886417500466",
+  "th_id": "18398311708235945"
  }
 ]
