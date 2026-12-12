@@ -8891,5 +8891,31 @@
   "ig_id": "18090306050322172",
   "fb_id": "1382195514976052_122126906493500466",
   "th_id": "18046449932656761"
+ },
+ {
+  "id": "20261212-1410-t3",
+  "ts": "2026-12-12T14:11:38+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "metafora",
+  "tema_clave": "curva:hipotrocoide",
+  "area": "espirógrafo interior (hipotrocoide) con radios R, r y distancia d",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": "hipotrocoide",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "hipotrocoide R = 9, r = 5, d = 7: dos giros que se reencuentran tras cinco vueltas",
+  "titulo": "Dos giros a distinto ritmo se **reencuentran** tras cinco vueltas",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18123210382979137",
+  "fb_id": "1382195514976052_122126946183500466",
+  "th_id": "18186170701440501"
  }
 ]
