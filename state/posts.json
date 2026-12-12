@@ -8917,5 +8917,31 @@
   "ig_id": "18123210382979137",
   "fb_id": "1382195514976052_122126946183500466",
   "th_id": "18186170701440501"
+ },
+ {
+  "id": "20261212-1631-t4",
+  "ts": "2026-12-12T16:32:35+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "naturaleza",
+  "hook": "historia",
+  "tema_clave": "idea:naturaleza",
+  "area": "Zhu Zaiyu, príncipe de la dinastía Ming, calculó en 1584 la raíz doceava de 2 = 1.059463… para dividir la octava en 12 pasos iguales.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "funciones",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202612070350-29",
+  "frase_id": null,
+  "tema": "Zhu Zaiyu (1584) y la raíz doceava de 2 del temperamento igual",
+  "titulo": "En 1584, un **príncipe** Ming halló el número que hoy afina los pianos",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18367578655222603",
+  "fb_id": "1382195514976052_122126990751500466",
+  "th_id": "18096417662199424"
  }
 ]
