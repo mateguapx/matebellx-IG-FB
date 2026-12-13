@@ -9035,5 +9035,31 @@
   "ig_id": "18102215048407755",
   "fb_id": "1382195514976052_122127119301500466",
   "th_id": "18044929295838695"
+ },
+ {
+  "id": "20261213-1228-t3",
+  "ts": "2026-12-13T12:29:23+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "asombro",
+  "tema_clave": "curva:epitrocoide",
+  "area": "espirógrafo exterior (epitrocoide) con radios R, r y distancia d",
+  "key": null,
+  "nivel": "general",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": "epitrocoide",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "nefroide: la curva de luz en la taza de café",
+  "titulo": "La luz dibuja un pedazo de esta curva en tu taza de **café**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18103441421654317",
+  "fb_id": "1382195514976052_122127170931500466",
+  "th_id": "18004162203042229"
  }
 ]
