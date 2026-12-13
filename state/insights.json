@@ -6,14 +6,14 @@
    "hook": "historia",
    "tema": "John Nash: tesis de 28 páginas (1950) y Nobel 1994",
    "fondo": "lissajous",
-   "score": 4.075,
+   "score": 4.074,
    "metricas": {
-    "reach": 97,
+    "reach": 98,
     "shares": 1,
     "saved": 1,
     "follows": 2,
     "profile_visits": 1,
-    "views": 175,
+    "views": 176,
     "likes": 1,
     "comments": 0
    }
@@ -24,7 +24,7 @@
    "hook": "asombro",
    "tema": "la mariposa de Temple Fay (1989)",
    "fondo": "formulas",
-   "score": 3.483,
+   "score": 3.465,
    "metricas": {
     "reach": 32,
     "shares": 0,
@@ -42,14 +42,14 @@
    "hook": "asombro",
    "tema": "epitrocoide R = 7, r = 2, d = 4: siete lazos y los epiciclos",
    "fondo": "rejilla",
-   "score": 3.408,
+   "score": 3.422,
    "metricas": {
-    "reach": 27,
+    "reach": 29,
     "shares": 0,
     "saved": 2,
     "follows": 0,
     "profile_visits": 0,
-    "views": 45,
+    "views": 50,
     "likes": 1,
     "comments": 0
    }
@@ -57,37 +57,37 @@
  ],
  "bottom": [
   {
-   "titulo": "En 1807, Gauss supo que su corresponsal LeBlanc era **Sophie Germain**",
-   "formato": "historia",
-   "hook": "asombro",
-   "tema": "Gauss descubre en 1807 que LeBlanc era Sophie Germain; primos de Germain",
-   "fondo": "primos",
-   "score": 0.38,
-   "metricas": {
-    "reach": 24,
-    "shares": 0,
-    "saved": 0,
-    "follows": 0,
-    "profile_visits": 2,
-    "views": 60,
-    "likes": 0,
-    "comments": 0
-   }
-  },
-  {
    "titulo": "En 1683, Jakob Bernoulli compuso el interés **sin parar**",
    "formato": "infinito",
    "hook": "historia",
    "tema": "Jakob Bernoulli (1683): interés compuesto continuo y el número e",
    "fondo": "funciones",
-   "score": 0.348,
+   "score": 0.357,
    "metricas": {
-    "reach": 20,
+    "reach": 21,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 47,
+    "views": 51,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "titulo": "Con el factor justo, la ecuación entera se vuelve **una** derivada",
+   "formato": "demostracion",
+   "hook": "asombro",
+   "tema": "factor integrante: la ecuación lineal de primer orden se vuelve una derivada",
+   "fondo": "rejilla",
+   "score": 0.328,
+   "metricas": {
+    "reach": 13,
+    "shares": 0,
+    "saved": 0,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 32,
     "likes": 1,
     "comments": 0
    }
@@ -98,14 +98,14 @@
    "hook": "historia",
    "tema": "tercera ley de Kepler (1619): T² = a³ en años y UA",
    "fondo": "lissajous",
-   "score": 0.243,
+   "score": 0.241,
    "metricas": {
     "reach": 12,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 24,
+    "views": 27,
     "likes": 1,
     "comments": 0
    }
