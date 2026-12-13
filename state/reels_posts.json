@@ -1,0 +1,25 @@
+[
+ {
+  "fecha": "2026-12-13",
+  "horario": 2,
+  "figura": {
+   "tipo": "tabla",
+   "k": 2,
+   "n": 200
+  },
+  "arriba": [
+   "yo sólo multipliqué",
+   "por 2 😭"
+  ],
+  "cierre": [
+   "Y así queda esta bonita figura,",
+   "llamada **cardioide**"
+  ],
+  "musica": 0,
+  "semilla": 9,
+  "ig_id": "17924537190243668",
+  "fb_id": "1558457586115842",
+  "th_id": "18584999950079108",
+  "ts": "2026-12-13T21:39:14+00:00"
+ }
+]
