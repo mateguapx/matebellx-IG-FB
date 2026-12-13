@@ -267,20 +267,11 @@ def _ig_esperar_video(container_id: str) -> None:
 
 
 def publish_instagram_reel(ruta, video_url: str | None, caption: str) -> str:
-    """Reel en Instagram (también aparece en el feed). Primero subida reanudable con los bytes del archivo;
-    si Meta la rechaza, con video_url (rama media). Crear contenedores no publica nada: no hay riesgo de duplicar."""
+    """Reel en Instagram (también aparece en el feed) desde video_url (rama media-reels). La API con Instagram Login
+    no acepta la subida reanudable (pide video_url; probado el 13 dic 2026). Crear el contenedor no publica nada."""
     extra = {"caption": caption} if caption else {}
-    try:
-        c = _ig_post(f"{IG_ID()}/media", reintentar=True, media_type="REELS", upload_type="resumable",
-                     share_to_feed="true", **extra)
-        _rupload(c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{GRAPH_VERSION}/{c['id']}", IG_TOKEN(), ruta)
-        cid = c["id"]
-    except Exception as e:
-        if not video_url:
-            raise
-        print(f"::warning::IG no aceptó la subida reanudable; se usa video_url. {e}")
-        cid = _ig_post(f"{IG_ID()}/media", reintentar=True, media_type="REELS", video_url=video_url,
-                       share_to_feed="true", **extra)["id"]
+    cid = _ig_post(f"{IG_ID()}/media", reintentar=True, media_type="REELS", video_url=video_url,
+                   share_to_feed="true", **extra)["id"]
     _ig_esperar_video(cid)
     return _ig_publicar(cid)
 
