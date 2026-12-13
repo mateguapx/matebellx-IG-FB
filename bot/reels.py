@@ -159,7 +159,7 @@ def agregar(lista: list[dict]) -> tuple[int, list[str]]:
 
 
 def tomar(h: int) -> tuple[dict | None, Path | None]:
-    """El de hoy; si no hay, el atrasado más antiguo; si no, el siguiente. Los inválidos se descartan."""
+    """El de hoy; si no hay, el atrasado más antiguo. Los inválidos se descartan."""
     hoy = dia_del_horario().isoformat()
     validos = []
     for f in archivos(h):
@@ -168,19 +168,27 @@ def tomar(h: int) -> tuple[dict | None, Path | None]:
             print(f"::warning::Reel inválido en la cola, se descarta ({f.name}): {validar(item) if item else 'ilegible'}")
             f.unlink(); continue
         validos.append((item, f))
-    if not validos:
-        return None, None
     for item, f in validos:
         if item["fecha"] == hoy:
             return item, f
     atrasados = [(i, f) for i, f in validos if i["fecha"] < hoy]
-    return (atrasados or validos)[0]
+    return atrasados[0] if atrasados else (None, None)  # los de días futuros esperan su día (no se adelantan)
+
+
+def _skip():
+    if os.getenv("GITHUB_ENV"):
+        with open(os.environ["GITHUB_ENV"], "a") as f:
+            f.write("SKIP=1\n")
 
 
 def revisar(h: int) -> bool:
     if archivos(h):
-        print(f"Cola de reels del horario {h}: {len(archivos(h))}")
-        return True
+        hoy = dia_del_horario().isoformat()
+        if any((i or {}).get("fecha", "") <= hoy for i in map(_leer, archivos(h))):
+            print(f"Cola de reels del horario {h}: {len(archivos(h))}")
+            return True
+        print(f"::notice::El reel del horario {h} de hoy ya salió; los demás de la cola son de días siguientes.")
+        _skip(); return False
     print(f"::warning title=Cola vacía::No hay reels en la cola del horario {h}; no se publica.")
     if os.getenv("GITHUB_ENV"):
         with open(os.environ["GITHUB_ENV"], "a") as f:
