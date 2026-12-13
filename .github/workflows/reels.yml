@@ -12,7 +12,7 @@ on:
     inputs:
       horario: { description: "Horario 1-3", required: true, default: "1" }
       dry: { description: "true = solo renderizar (descarga el mp4 en Artifacts)", required: false, default: "false" }
-concurrency: bot
+concurrency: { group: reels, cancel-in-progress: false }  # grupo propio: un reel pendiente no debe cancelarse por las corridas de comments (cada 5 min)
 permissions: { contents: write }
 jobs:
   reel:
