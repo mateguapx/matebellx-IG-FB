@@ -9061,5 +9061,31 @@
   "ig_id": "18103441421654317",
   "fb_id": "1382195514976052_122127170931500466",
   "th_id": "18004162203042229"
+ },
+ {
+  "id": "20261213-1533-t4",
+  "ts": "2026-12-13T15:34:36+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "demostracion",
+  "hook": "pregunta",
+  "tema_clave": "idea:demostracion",
+  "area": "Regla del 9: un número y la suma de sus cifras dejan el mismo residuo al dividir entre 9, porque 10 ≡ 1 (mod 9) y entonces cada 10ᵏ ≡ 1; así 9 divide a 7 245 porque 7 + 2 + 4 + 5 = 18.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": "Domingo de demostraciones",
+  "idea_id": "202611090350-05",
+  "frase_id": null,
+  "tema": "criterio de divisibilidad entre 9 con 7245",
+  "titulo": "¿Sabías que las cifras de un número **delatan** si es múltiplo de 9?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18654631039003520",
+  "fb_id": "1382195514976052_122127205959500466",
+  "th_id": "17890623867691202"
  }
 ]

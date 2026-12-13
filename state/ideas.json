@@ -494,7 +494,7 @@
   "formato": "demostracion",
   "idea": "Regla del 9: un número y la suma de sus cifras dejan el mismo residuo al dividir entre 9, porque 10 ≡ 1 (mod 9) y entonces cada 10ᵏ ≡ 1; así 9 divide a 7 245 porque 7 + 2 + 4 + 5 = 18.",
   "creada": "20261109",
-  "usada": null
+  "usada": "2026-12-13T15:34:36+00:00"
  },
  {
   "id": "202611090350-06",
