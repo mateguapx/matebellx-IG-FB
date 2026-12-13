@@ -243,3 +243,67 @@ def publish_threads(image_url: str, text: str) -> str:
         time.sleep(7)
     return _th("POST", f"{TH_ID()}/threads_publish", creation_id=cont)["id"]
 
+
+
+# --- Reels (video) ---
+def _rupload(url: str, token: str, ruta) -> dict:
+    """Sube los bytes del video a rupload.facebook.com (subida reanudable de Meta): no hace falta alojarlo en público."""
+    datos = open(ruta, "rb").read()
+    r = requests.post(url, data=datos, timeout=300, headers={
+        "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(datos))})
+    return _check(r, f"rupload {url.split('/')[-1]}")
+
+
+def _ig_esperar_video(container_id: str) -> None:
+    """Los videos tardan en procesarse (hasta varios minutos)."""
+    for _ in range(90):
+        st = _ig_get(container_id, fields="status_code,status")
+        if st.get("status_code") == "FINISHED":
+            return
+        if st.get("status_code") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Reel {container_id} en estado {st.get('status_code')}: {st.get('status')}")
+        time.sleep(6)
+    raise TimeoutError(f"El reel {container_id} no terminó de procesarse a tiempo")
+
+
+def publish_instagram_reel(ruta, video_url: str | None, caption: str) -> str:
+    """Reel en Instagram (también aparece en el feed). Primero subida reanudable con los bytes del archivo;
+    si Meta la rechaza, con video_url (rama media). Crear contenedores no publica nada: no hay riesgo de duplicar."""
+    extra = {"caption": caption} if caption else {}
+    try:
+        c = _ig_post(f"{IG_ID()}/media", reintentar=True, media_type="REELS", upload_type="resumable",
+                     share_to_feed="true", **extra)
+        _rupload(c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{GRAPH_VERSION}/{c['id']}", IG_TOKEN(), ruta)
+        cid = c["id"]
+    except Exception as e:
+        if not video_url:
+            raise
+        print(f"::warning::IG no aceptó la subida reanudable; se usa video_url. {e}")
+        cid = _ig_post(f"{IG_ID()}/media", reintentar=True, media_type="REELS", video_url=video_url,
+                       share_to_feed="true", **extra)["id"]
+    _ig_esperar_video(cid)
+    return _ig_publicar(cid)
+
+
+def publish_facebook_reel(ruta, caption: str) -> str:
+    """Reel de la Página de Facebook: start -> subir bytes -> finish (publicado)."""
+    ini = _fb_post(f"{PAGE_ID()}/video_reels", upload_phase="start")
+    vid = ini["video_id"]
+    _rupload(ini.get("upload_url") or f"https://rupload.facebook.com/video-upload/{GRAPH_VERSION}/{vid}", PAGE_TOKEN(), ruta)
+    extra = {"description": caption} if caption else {}
+    _fb_post(f"{PAGE_ID()}/video_reels", upload_phase="finish", video_id=vid, video_state="PUBLISHED", **extra)
+    return vid
+
+
+def publish_threads_video(video_url: str, text: str) -> str:
+    extra = {"text": text} if text else {}
+    cont = _th("POST", f"{TH_ID()}/threads", reintentar=True, media_type="VIDEO", video_url=video_url, **extra)["id"]
+    time.sleep(20)
+    for _ in range(40):  # hasta ~5 min
+        st = _th("GET", cont, fields="status,error_message")
+        if st.get("status") == "FINISHED":
+            break
+        if st.get("status") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Video de Threads en estado {st.get('status')}: {st.get('error_message')}")
+        time.sleep(7)
+    return _th("POST", f"{TH_ID()}/threads_publish", creation_id=cont)["id"]

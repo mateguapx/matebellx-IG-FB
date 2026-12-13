@@ -1,0 +1,27 @@
+{
+ "fecha": "2026-12-17",
+ "horario": 1,
+ "figura": {
+  "tipo": "lissajous",
+  "a": 5,
+  "b": 4,
+  "fase": 0.5
+ },
+ "arriba": [
+  "parece tejido",
+  "pero es mate 🧶"
+ ],
+ "explicacion": [
+  "Una oscila 5 veces, otra 4",
+  "x = cos 5t,   y = sin 4t"
+ ],
+ "cierre": [
+  "Dos ritmos distintos tejen",
+  "una **curva de Lissajous**"
+ ],
+ "caption": "Nadie lo tejió: son dos ondas, una que va 5 veces y otra 4. 🧶\nSe llama curva de Lissajous.\nMándaselo a quien teje.\n\n#matematicas #matebellx #arte",
+ "threads": "Nadie lo tejió: es una onda que va 5 veces de lado a lado y otra que sube y baja 4. Juntas forman una curva de Lissajous.",
+ "musica": 9,
+ "fondo": "fractal",
+ "semilla": 8
+}

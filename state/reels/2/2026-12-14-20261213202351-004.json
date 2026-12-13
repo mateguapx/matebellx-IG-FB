@@ -1,0 +1,26 @@
+{
+ "fecha": "2026-12-14",
+ "horario": 2,
+ "figura": {
+  "tipo": "girasol",
+  "n": 700,
+  "angulo": 137.508
+ },
+ "arriba": [
+  "el girasol",
+  "sabe matemáticas 🌻"
+ ],
+ "explicacion": [
+  "Cada semilla gira 137.5° más",
+  "r = √n,   θ = n · 137.5°"
+ ],
+ "cierre": [
+  "El ángulo de oro las acomoda",
+  "en **espirales**"
+ ],
+ "caption": "Cada semilla gira 137.5° respecto a la anterior… y no queda ni un hueco. 🌻\nEse es el ángulo de oro.\nMándaselo a alguien que ame las plantas.\n\n#matematicas #matebellx #arte",
+ "threads": "Cada semilla gira 137.5° respecto a la anterior y no queda ni un hueco: es el ángulo de oro, el que usan los girasoles. 🌻",
+ "musica": 20,
+ "fondo": "fractal",
+ "semilla": 9
+}

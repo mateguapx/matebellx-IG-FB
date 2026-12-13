@@ -1,0 +1,26 @@
+{
+ "fecha": "2026-12-13",
+ "horario": 2,
+ "figura": {
+  "tipo": "tabla",
+  "k": 2,
+  "n": 200
+ },
+ "arriba": [
+  "yo sólo multipliqué",
+  "por 2 😭"
+ ],
+ "explicacion": [
+  "Cada punto se une con su doble",
+  "1 → 2,     2 → 4,     3 → 6…"
+ ],
+ "cierre": [
+  "Y así queda esta bonita figura,",
+  "llamada **cardioide**"
+ ],
+ "caption": "Une cada punto con su doble… y el círculo se enamora. 💛\nA esa figura se le llama cardioide.\nMándaselo a quien diga que las mates no tienen corazón.\n\n#matematicas #matebellx #arte",
+ "threads": "Une cada punto de un círculo con su doble (1 con 2, 2 con 4, 3 con 6…) y aparece un corazón: la cardioide. 💛 Mándaselo a quien diga que las mates no tienen corazón.",
+ "musica": 0,
+ "fondo": "fractal",
+ "semilla": 9
+}

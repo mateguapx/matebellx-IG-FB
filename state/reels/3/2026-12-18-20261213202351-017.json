@@ -1,0 +1,27 @@
+{
+ "fecha": "2026-12-18",
+ "horario": 3,
+ "figura": {
+  "tipo": "lissajous",
+  "a": 1,
+  "b": 2,
+  "fase": 0.5
+ },
+ "arriba": [
+  "el infinito",
+  "sale de dos ondas ♾️"
+ ],
+ "explicacion": [
+  "Una oscila 1 vez, otra 2",
+  "x = cos t,   y = sin 2t"
+ ],
+ "cierre": [
+  "Así se ve el ocho acostado:",
+  "una **curva de Lissajous**"
+ ],
+ "caption": "El símbolo del infinito sale de dos ondas: una va el doble de rápido que la otra. ♾️\nMándaselo a tu persona infinita.\n\n#matematicas #matebellx #arte",
+ "threads": "El ocho acostado sale de dos ondas: una sube y baja el doble de rápido que la otra. Curva de Lissajous 1:2. ♾️",
+ "musica": 29,
+ "fondo": "fractal",
+ "semilla": 8
+}

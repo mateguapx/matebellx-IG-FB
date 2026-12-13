@@ -1,0 +1,27 @@
+{
+ "fecha": "2026-12-20",
+ "horario": 1,
+ "figura": {
+  "tipo": "lissajous",
+  "a": 3,
+  "b": 4,
+  "fase": 0.5
+ },
+ "arriba": [
+  "matemáticas",
+  "que parecen arte 🖼️"
+ ],
+ "explicacion": [
+  "Una oscila 3 veces, otra 4",
+  "x = cos 3t,   y = sin 4t"
+ ],
+ "cierre": [
+  "Ritmos 3 y 4 entrelazados:",
+  "una **curva de Lissajous**"
+ ],
+ "caption": "¿Lo colgarías en tu pared? 🖼️\nSon dos ondas: una de 3 y otra de 4.\nGuárdalo como fondo de pantalla.\n\n#matematicas #matebellx #arte",
+ "threads": "¿Lo colgarías en tu pared? Son dos ondas, una que va 3 veces y otra 4: una curva de Lissajous. 🖼️",
+ "musica": 6,
+ "fondo": "fractal",
+ "semilla": 8
+}

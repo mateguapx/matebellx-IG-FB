@@ -1,0 +1,26 @@
+{
+ "fecha": "2026-12-17",
+ "horario": 3,
+ "figura": {
+  "tipo": "girasol",
+  "n": 600,
+  "angulo": 90.0
+ },
+ "arriba": [
+  "¿por qué 137.5°",
+  "y no 90°? 🤔"
+ ],
+ "explicacion": [
+  "Cada semilla gira 90° más",
+  "θ = n · 90°"
+ ],
+ "cierre": [
+  "Salen 4 rayos y huecos enormes:",
+  "por eso existe el **ángulo de oro**"
+ ],
+ "caption": "Con 90° las semillas se forman en 4 filas y desperdician casi todo el espacio. 🤔\nCon 137.5° (el ángulo de oro) caben todas.\nGuárdalo para tu próxima clase de biología.\n\n#matematicas #matebellx #arte",
+ "threads": "Con 90° las semillas se acomodan en 4 rayos y dejan huecos enormes; con 137.5°, el ángulo de oro, caben todas. Por eso el girasol lo usa.",
+ "musica": 24,
+ "fondo": "fractal",
+ "semilla": 9
+}

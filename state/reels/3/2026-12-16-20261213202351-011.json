@@ -1,0 +1,26 @@
+{
+ "fecha": "2026-12-16",
+ "horario": 3,
+ "figura": {
+  "tipo": "tabla",
+  "k": 5,
+  "n": 250
+ },
+ "arriba": [
+  "ya me piqué",
+  "con la del 5 🙃"
+ ],
+ "explicacion": [
+  "Cada punto va a su quíntuplo",
+  "1 → 5,     2 → 10,     3 → 15…"
+ ],
+ "cierre": [
+  "Ahora tiene cuatro picos:",
+  "una **epicicloide** de 4 cúspides"
+ ],
+ "caption": "No puedo parar de multiplicar. 🙃\nTabla del 5 = 4 picos. ¿Cuántos tendrá la del 7?\nRespóndelo en los comentarios.\n\n#matematicas #matebellx #arte",
+ "threads": "Tabla del 5 en un círculo: cada punto se une con su quíntuplo y salen 4 picos. ¿Cuántos tendrá la del 7?",
+ "musica": 28,
+ "fondo": "fractal",
+ "semilla": 12
+}

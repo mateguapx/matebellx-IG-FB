@@ -1,0 +1,26 @@
+{
+ "fecha": "2026-12-15",
+ "horario": 3,
+ "figura": {
+  "tipo": "rosa",
+  "p": 5,
+  "q": 1
+ },
+ "arriba": [
+  "cinco pétalos",
+  "sin dibujar ninguno 🌺"
+ ],
+ "explicacion": [
+  "La distancia al centro es cos(5θ)",
+  "r = cos(5θ)"
+ ],
+ "cierre": [
+  "Con número impar, n pétalos:",
+  "una **rosa de cinco pétalos**"
+ ],
+ "caption": "Con cos(4θ) salieron 8 pétalos. Con cos(5θ) salen 5. 🌺\nSi el número es impar, salen n; si es par, 2n.\nComparte esto con quien diga que las mates no son bonitas.\n\n#matematicas #matebellx #arte",
+ "threads": "Con cos(4θ) salen 8 pétalos y con cos(5θ) salen 5: si el número es impar salen n pétalos; si es par, el doble. 🌺",
+ "musica": 16,
+ "fondo": "fractal",
+ "semilla": 7
+}

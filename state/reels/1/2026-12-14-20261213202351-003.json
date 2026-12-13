@@ -1,0 +1,26 @@
+{
+ "fecha": "2026-12-14",
+ "horario": 1,
+ "figura": {
+  "tipo": "rosa",
+  "p": 4,
+  "q": 1
+ },
+ "arriba": [
+  "un coseno",
+  "hizo una flor 🌸"
+ ],
+ "explicacion": [
+  "La distancia al centro es cos(4θ)",
+  "r = cos(4θ)"
+ ],
+ "cierre": [
+  "Ocho pétalos exactos:",
+  "una **rosa polar**"
+ ],
+ "caption": "Ningún pétalo se dibujó a mano: solo r = cos(4θ). 🌸\nCon 4 salen 8 pétalos (el doble, porque 4 es par).\nGuárdalo y pruébalo con otro número.\n\n#matematicas #matebellx #arte",
+ "threads": "Ningún pétalo se dibujó a mano: solo r = cos(4θ). Con 4 salen 8 pétalos, el doble, porque 4 es par. Prueba con otro número y cuéntanos cuántos salen.",
+ "musica": 13,
+ "fondo": "fractal",
+ "semilla": 7
+}

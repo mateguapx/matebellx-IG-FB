@@ -1,0 +1,80 @@
+name: reels
+# 3 reels al día de la cola state/reels/<horario>/ (bot/reels.py). No usa la API de Claude: la cola la llena cada
+# domingo la tarea programada "Posts semanales @matebellx". Renderiza la animación con música original por código
+# (bot/reel.py, bot/musica.py) y la publica como Reel en IG y FB y como video en Threads.
+# Cola vacía = aviso "Cola vacía" y no publica.
+on:
+  schedule:
+    - cron: "30 17 * * *"   # 11:30 México -> horario 1
+    - cron: "30 22 * * *"   # 16:30 México -> horario 2
+    - cron: "30 3 * * *"    # 21:30 México -> horario 3
+  workflow_dispatch:
+    inputs:
+      horario: { description: "Horario 1-3", required: true, default: "1" }
+      dry: { description: "true = solo renderizar (descarga el mp4 en Artifacts)", required: false, default: "false" }
+concurrency: bot
+permissions: { contents: write }
+jobs:
+  reel:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+      THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      PAGE_HANDLE: ${{ vars.PAGE_HANDLE }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Elegir horario
+        run: |
+          case "${{ github.event.schedule }}" in
+            "30 17 * * *") H=1;; "30 22 * * *") H=2;; "30 3 * * *") H=3;;
+            *) H="${{ github.event.inputs.horario }}";;
+          esac
+          echo "H=$H" >> $GITHUB_ENV
+      - name: Revisar la cola
+        run: python3 -m bot.reels revisar $H
+      - uses: actions/setup-python@v6
+        if: ${{ env.SKIP != '1' }}
+        with: { python-version: "3.12", cache: pip, cache-dependency-path: requirements-reels.txt }
+      - name: Caché de Chromium
+        if: ${{ env.SKIP != '1' }}
+        uses: actions/cache@v5
+        with:
+          path: ~/.cache/ms-playwright
+          key: chromium-${{ runner.os }}-${{ hashFiles('requirements-reels.txt') }}
+      - name: Instalar
+        if: ${{ env.SKIP != '1' }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji fonts-dejavu-core libcairo2 >/dev/null
+          pip install -r requirements-reels.txt && playwright install --with-deps chromium
+      - name: Renderizar
+        if: ${{ env.SKIP != '1' }}
+        run: |
+          set -o pipefail
+          python -u -m bot.reels publicar $H ${{ github.event.inputs.dry == 'true' && '--dry' || '' }} 2>&1 | tee gen.txt
+          { echo '```'; cat gen.txt; echo '```'; } >> $GITHUB_STEP_SUMMARY
+      - name: Guardar el reel de prueba
+        if: ${{ github.event.inputs.dry == 'true' && env.SKIP != '1' }}
+        uses: actions/upload-artifact@v6
+        with: { name: reel-prueba, path: out/*.mp4 }
+      - name: Subir el video a la rama media-reels (URL pública para Threads)
+        if: ${{ github.event.inputs.dry != 'true' && env.SKIP != '1' }}
+        run: |
+          mkdir pub && cp out/reel-*.mp4 pub/ && cd pub && git init -q && git checkout -q -b media-reels
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add -A . && git commit -qm "media" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" media-reels
+          sleep 10
+      - name: Publicar en IG, FB y Threads
+        if: ${{ github.event.inputs.dry != 'true' && env.SKIP != '1' }}
+        run: python -m bot.reels publicar-paso
+        env: { GITHUB_REPOSITORY: "${{ github.repository }}" }
+      - name: Guardar estado
+        if: ${{ github.event.inputs.dry != 'true' && env.SKIP != '1' }}
+        run: |
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add -A state && git commit -qm "reel" || true
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

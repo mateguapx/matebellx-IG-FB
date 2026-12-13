@@ -1,0 +1,28 @@
+{
+ "fecha": "2026-12-19",
+ "horario": 2,
+ "figura": {
+  "tipo": "espirografo",
+  "R": 5,
+  "r": 1,
+  "d": 1,
+  "modo": "epi"
+ },
+ "arriba": [
+  "una rueda",
+  "girando por fuera 🎡"
+ ],
+ "explicacion": [
+  "Un círculo rueda por fuera de otro",
+  "R = 5,   r = 1"
+ ],
+ "cierre": [
+  "Un punto de su borde dibuja",
+  "una **epicicloide** de 5 cúspides"
+ ],
+ "caption": "Un círculo rueda por fuera de otro 5 veces más grande. 🎡\nUn punto de su borde dibuja una flor de 5 picos: una epicicloide.\nSíguenos para más curvas que salen rodando.\n\n#matematicas #matebellx #arte",
+ "threads": "Un círculo rueda por fuera de otro 5 veces más grande y un punto de su borde dibuja una epicicloide de 5 cúspides. 🎡",
+ "musica": 21,
+ "fondo": "fractal",
+ "semilla": 14
+}

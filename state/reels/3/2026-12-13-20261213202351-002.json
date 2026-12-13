@@ -1,0 +1,26 @@
+{
+ "fecha": "2026-12-13",
+ "horario": 3,
+ "figura": {
+  "tipo": "tabla",
+  "k": 3,
+  "n": 200
+ },
+ "arriba": [
+  "¿y si multiplico",
+  "por 3? 👀"
+ ],
+ "explicacion": [
+  "Cada punto se une con su triple",
+  "1 → 3,     2 → 6,     3 → 9…"
+ ],
+ "cierre": [
+  "Sale una figura con dos picos:",
+  "la **nefroide**"
+ ],
+ "caption": "Con el 2 salió un corazón. Con el 3 sale esto. 👀\nSe llama nefroide: «con forma de riñón» en griego.\nSíguenos para ver qué dibuja la tabla del 4.\n\n#matematicas #matebellx #arte",
+ "threads": "Con la tabla del 2 sale un corazón; con la del 3, una nefroide (forma de riñón en griego). Cada punto del círculo se une con su triple. Mañana: la tabla del 4.",
+ "musica": 7,
+ "fondo": "fractal",
+ "semilla": 12
+}

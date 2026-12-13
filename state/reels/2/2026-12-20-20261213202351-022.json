@@ -1,0 +1,28 @@
+{
+ "fecha": "2026-12-20",
+ "horario": 2,
+ "figura": {
+  "tipo": "espirografo",
+  "R": 8,
+  "r": 3,
+  "d": 3,
+  "modo": "hipo"
+ },
+ "arriba": [
+  "tres vueltas",
+  "y ocho picos ⭐"
+ ],
+ "explicacion": [
+  "Rueda dentro de otro: 3 dentro de 8",
+  "R = 8,   r = 3"
+ ],
+ "cierre": [
+  "La pluma en el borde dibuja",
+  "una **hipocicloide** de 8 picos"
+ ],
+ "caption": "Un círculo de radio 3 dentro de uno de radio 8: necesita 3 vueltas para cerrar la estrella. ⭐\nSíguenos para más estrellas matemáticas.\n\n#matematicas #matebellx #arte",
+ "threads": "Un círculo de radio 3 rueda dentro de uno de radio 8 y necesita 3 vueltas para cerrar una estrella de 8 picos: una hipocicloide. ⭐",
+ "musica": 27,
+ "fondo": "fractal",
+ "semilla": 14
+}
