@@ -8983,5 +8983,31 @@
   "ig_id": "18367578655222603",
   "fb_id": "1382195514976052_122126990751500466",
   "th_id": "18096417662199424"
+ },
+ {
+  "id": "20261213-0546-t1",
+  "ts": "2026-12-13T05:47:35+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "infinito",
+  "hook": "metafora",
+  "tema_clave": "idea:infinito",
+  "area": "Función de Weierstrass (1872): una curva continua en todas partes que no tiene recta tangente en ningún punto.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "lissajous",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202611230351-25",
+  "frase_id": null,
+  "tema": "función de Weierstrass (1872): continua sin derivada en ningún punto",
+  "titulo": "Una curva sin saltos que cambia de opinión en **cada** punto",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18123721160074507",
+  "fb_id": "1382195514976052_122127101625500466",
+  "th_id": "18158276851538622"
  }
 ]
