@@ -1,120 +1,115 @@
 # Informe de rendimiento
-Actualizado: 2026-12-13T05:22:38+00:00 · posts medidos: 40
+Actualizado: 2026-12-14T04:38:02+00:00 · posts medidos: 40
 
 
 ## Posts (puntaje 1.0 = normal para su tipo)
 
 | Puntaje | Tipo | Formato | Gancho | Título | Alcance | Compart. | Guard. | Seguid. | Coment. |
 |---|---|---|---|---|---|---|---|---|---|
-| 4.07 | 4 | historia | historia | Una tesis de 28 páginas en 1950 le dio a | 98 | 1 | 1 | 2 | 0 |
-| 3.46 | 3 | curva | asombro | Una **mariposa** entera cabe en una sola | 32 | 0 | 1 | 0 | 0 |
-| 3.42 | 3 | curva | asombro | Un círculo que rueda sobre otro deja est | 29 | 0 | 2 | 0 | 0 |
-| 3.35 | 1 | naturaleza | metafora | Un panal es el arte de compartir **pared | 147 | 0 | 2 | 0 | 0 |
-| 2.61 | 4 | demostracion | historia | Una prueba de dos líneas: $\log_2 3$ jam | 5137 | 4 | 38 | 6 | 0 |
-| 2.59 | 4 | infinito | historia | En 1919, Brun probó que esta suma es **f | 4957 | 6 | 30 | 9 | 0 |
-| 2.52 | 1 | identidad | historia | En 1737, Euler descubrió que los **primo | 36 | 0 | 0 | 1 | 0 |
-| 2.37 | 2 | curva | asombro | Con $k=\tfrac{5}{4}$, la rosa da **cuatr | 28 | 0 | 2 | 0 | 0 |
-| 2.35 | 3 | curva | pregunta | ¿Sabías que el cuerpo del conjunto de Ma | 38 | 0 | 0 | 0 | 0 |
-| 1.93 | 2 | demostracion | historia | Cauchy, 1829: si $A$ es simétrica, sus v | 53 | 0 | 0 | 0 | 0 |
-| 1.62 | 3 | curva | metafora | Un lazo donde alejarte de uno te **acerc | 29 | 0 | 0 | 0 | 0 |
-| 1.62 | 2 | identidad | asombro | La función $x^x$ toca fondo **exactament | 26 | 0 | 1 | 0 | 2 |
-| 1.44 | 4 | infinito | pregunta | ¿Sabías que esta lista, que crece y crec | 31 | 0 | 0 | 1 | 0 |
-| 1.24 | 1 | naturaleza | asombro | Ahora mismo, dos puntos **opuestos** de  | 30 | 0 | 1 | 0 | 0 |
-| 1.19 | 4 | demostracion | metafora | $\sqrt{2}$ es una **promesa** que ningun | 31 | 0 | 2 | 0 | 0 |
-| 1.18 | 1 | demostracion | historia | Arquímedes probó que un círculo mide lo  | 32 | 0 | 1 | 0 | 0 |
-| 1.16 | 2 | curva | metafora | En esta espiral, la distancia al centro  | 20 | 0 | 1 | 0 | 0 |
-| 1.16 | 4 | historia | pregunta | ¿Sabías que Gauss anotó **Eureka** en su | 36 | 0 | 2 | 0 | 0 |
-| 1.10 | 2 | identidad | asombro | En la hipérbola, la **diferencia** de di | 16 | 0 | 1 | 0 | 0 |
-| 1.04 | 1 | infinito | historia | Entre dos fracciones caben infinitas más | 34 | 0 | 1 | 0 | 0 |
-| 1.01 | 3 | curva | pregunta | ¿Sabías que una **quinta** musical, vist | 28 | 0 | 0 | 0 | 0 |
-| 0.95 | 1 | infinito | historia | En 1891, Cantor probó con una **diagonal | 27 | 0 | 1 | 0 | 0 |
-| 0.94 | 2 | identidad | asombro | Sin círculos a la vista, esta campana en | 36 | 0 | 0 | 0 | 1 |
-| 0.89 | 3 | curva | pregunta | ¿Sabías que en las mesetas de esta onda  | 20 | 0 | 0 | 0 | 0 |
-| 0.89 | 1 | demostracion | historia | Hacia el año 100, Nicómaco vio cada cubo | 29 | 0 | 1 | 0 | 0 |
-| 0.88 | 3 | curva | asombro | Parece una sola figura, pero está hecha  | 19 | 0 | 0 | 0 | 0 |
-| 0.86 | 3 | curva | asombro | Una escalera que **resbala** por la pare | 18 | 0 | 0 | 0 | 0 |
-| 0.85 | 4 | historia | asombro | En 1807, Gauss supo que su corresponsal  | 28 | 1 | 0 | 0 | 0 |
-| 0.82 | 4 | historia | historia | Se cuenta que Gauss, de niño, sumó del 1 | 29 | 0 | 1 | 0 | 0 |
-| 0.65 | 1 | infinito | historia | Hacia 1350, Oresme probó que esta suma n | 37 | 0 | 0 | 0 | 0 |
-| 0.62 | 2 | identidad | pregunta | ¿Sabías que la serie geométrica también  | 24 | 0 | 0 | 0 | 0 |
-| 0.55 | 2 | demostracion | asombro | Durante el primer año, el interés simple | 27 | 0 | 0 | 0 | 0 |
-| 0.45 | 3 | curva | pregunta | ¿Sabías que este **encaje** es una rueda | 27 | 0 | 0 | 0 | 0 |
-| 0.45 | 4 | naturaleza | pregunta | ¿Sabías que en la espuma las películas s | 30 | 0 | 0 | 0 | 0 |
-| 0.43 | 4 | historia | historia | Abel vivió 26 años y le bastaron para ce | 29 | 0 | 0 | 0 | 0 |
-| 0.40 | 3 | curva | metafora | Hay micrófonos que **escuchan** con form | 23 | 0 | 0 | 0 | 0 |
-| 0.36 | 2 | demostracion | metafora | Escalonar una matriz deja **huellas**, y | 19 | 0 | 0 | 0 | 0 |
-| 0.36 | 1 | infinito | historia | En 1683, Jakob Bernoulli compuso el inte | 21 | 0 | 0 | 0 | 0 |
-| 0.33 | 2 | demostracion | asombro | Con el factor justo, la ecuación entera  | 13 | 0 | 0 | 0 | 0 |
-| 0.24 | 1 | naturaleza | historia | En 1619, Kepler encontró la regla que ** | 12 | 0 | 0 | 0 | 0 |
+| 5.00 | 1 | historia | historia | La víspera de su duelo, a los 20 años, G | 150 | 0 | 1 | 0 | 0 |
+| 3.52 | 1 | identidad | historia | En 1737, Euler descubrió que los **primo | 36 | 0 | 0 | 1 | 0 |
+| 3.50 | 3 | curva | asombro | Una **mariposa** entera cabe en una sola | 32 | 0 | 1 | 0 | 0 |
+| 3.39 | 3 | curva | asombro | Sumas 25 senos y, junto al salto, **siem | 25 | 0 | 1 | 0 | 0 |
+| 3.35 | 3 | curva | asombro | El infinito se cruza consigo mismo en un | 22 | 0 | 0 | 1 | 0 |
+| 2.83 | 4 | demostracion | historia | Una prueba de dos líneas: $\log_2 3$ jam | 5137 | 4 | 38 | 6 | 0 |
+| 2.62 | 4 | historia | pregunta | ¿Sabías que **álgebra** y algoritmo vien | 4714 | 1 | 31 | 3 | 0 |
+| 2.62 | 1 | demostracion | historia | Arquímedes probó que un círculo mide lo  | 32 | 0 | 1 | 0 | 0 |
+| 2.62 | 4 | historia | historia | Hacia el año 400, Hipatia **explicaba**  | 4560 | 0 | 27 | 4 | 0 |
+| 2.40 | 3 | curva | pregunta | ¿Sabías que el cuerpo del conjunto de Ma | 38 | 0 | 0 | 0 | 0 |
+| 1.94 | 1 | historia | historia | En 1995, Mirzakhani sacó un puntaje **pe | 18 | 0 | 1 | 0 | 0 |
+| 1.83 | 4 | historia | historia | Una tesis de 28 páginas en 1950 le dio a | 99 | 0 | 1 | 0 | 0 |
+| 1.83 | 4 | infinito | historia | En 1761, Lambert probó que $\pi$ **nunca | 31 | 0 | 0 | 1 | 0 |
+| 1.52 | 2 | demostracion | historia | Cauchy, 1829: si $A$ es simétrica, sus v | 53 | 0 | 0 | 0 | 0 |
+| 1.36 | 2 | curva | pregunta | ¿Sabías que $r=\cos 7\theta$ tiene **sie | 24 | 0 | 2 | 0 | 0 |
+| 1.31 | 2 | curva | asombro | Esta **mariposa** necesita doce vueltas  | 35 | 0 | 1 | 0 | 1 |
+| 1.23 | 4 | demostracion | pregunta | ¿Sabías que una piedra que cae avanza en | 26 | 0 | 2 | 0 | 0 |
+| 1.10 | 3 | curva | asombro | Una rueda da **cuatro** vueltas por dent | 32 | 0 | 0 | 0 | 0 |
+| 1.07 | 1 | identidad | metafora | Las raíces de $z^n=1$, como **invitados* | 24 | 0 | 0 | 0 | 0 |
+| 1.06 | 2 | demostracion | asombro | Se puede **llenar** de pintura, pero no  | 29 | 0 | 1 | 0 | 0 |
+| 1.00 | 4 | historia | historia | Se cuenta que Gauss, de niño, sumó del 1 | 29 | 0 | 1 | 0 | 0 |
+| 0.98 | 2 | demostracion | metafora | Dos tasas son **equivalentes** si llegan | 24 | 0 | 1 | 0 | 0 |
+| 0.98 | 3 | curva | pregunta | ¿Sabías que en las mesetas de esta onda  | 24 | 0 | 0 | 0 | 0 |
+| 0.94 | 3 | curva | asombro | Una espiral cuyas vueltas guardan **siem | 22 | 0 | 0 | 0 | 0 |
+| 0.89 | 1 | identidad | historia | En 1706, John Machin calculó **100** dec | 28 | 0 | 0 | 0 | 0 |
+| 0.87 | 1 | infinito | dato_preciso | $0.999\ldots$ no se acerca a 1: **es** 1 | 27 | 0 | 0 | 0 | 0 |
+| 0.63 | 1 | infinito | dato_preciso | Una bola, **cinco** piezas y, al reacomo | 27 | 0 | 0 | 0 | 0 |
+| 0.53 | 2 | identidad | pregunta | ¿Sabías que la serie geométrica también  | 24 | 0 | 0 | 0 | 0 |
+| 0.53 | 1 | infinito | historia | Nadie sabe si los primos **gemelos** se  | 32 | 0 | 0 | 0 | 0 |
+| 0.51 | 2 | demostracion | asombro | Durante el primer año, el interés simple | 27 | 0 | 0 | 0 | 0 |
+| 0.50 | 2 | identidad | historia | En 1609, Kepler escribió que Marte recor | 17 | 0 | 0 | 0 | 0 |
+| 0.48 | 3 | curva | pregunta | ¿Sabías que este **encaje** es una rueda | 27 | 0 | 0 | 0 | 0 |
+| 0.47 | 2 | identidad | metafora | Cada incógnita es un cociente de dos **v | 25 | 0 | 0 | 0 | 0 |
+| 0.47 | 3 | curva | pregunta | ¿Sabías que este corazón es **simétrico* | 26 | 0 | 0 | 0 | 0 |
+| 0.46 | 4 | historia | historia | Abel vivió 26 años y le bastaron para ce | 29 | 0 | 0 | 0 | 0 |
+| 0.44 | 4 | demostracion | metafora | Como **dominós**, cada término tumba al  | 27 | 0 | 0 | 0 | 0 |
+| 0.44 | 4 | historia | historia | En 1736, Euler probó que nadie podía cru | 22 | 0 | 0 | 0 | 0 |
+| 0.42 | 3 | curva | pregunta | ¿Sabías que esta espiral da **infinitas* | 23 | 0 | 0 | 0 | 0 |
+| 0.41 | 1 | naturaleza | historia | En 1619, Kepler encontró la regla que ** | 12 | 0 | 0 | 0 | 0 |
+| 0.34 | 4 | infinito | historia | Reacomodas los mismos sumandos y la suma | 20 | 0 | 0 | 0 | 0 |
 
 ## Formatos (>1 = funciona mejor que el promedio)
 
-- curva: 1.49
-- historia: 1.33
-- identidad: 1.26
-- naturaleza: 1.21
-- infinito: 1.13
-- demostracion: 1.10
+- historia: 1.79
+- curva: 1.55
+- demostracion: 1.32
+- identidad: 1.12
+- infinito: 0.89
+- naturaleza: 0.81
 
 ## Ganchos (>1 = funciona mejor que el promedio)
 
-- asombro: 1.40
-- historia: 1.39
-- metafora: 1.26
-- pregunta: 1.04
+- asombro: 1.72
+- historia: 1.59
+- pregunta: 1.14
+- dato_preciso: 0.88
+- metafora: 0.83
 
 ## Temas (>1 = funciona mejor que el promedio)
 
-- curva:mariposa: 1.82
-- curva:epitrocoide: 1.81
-- idea:identidad: 1.51
-- curva:rosa: 1.46
-- idea:demostracion: 1.45
-- idea:historia: 1.42
-- idea:naturaleza: 1.21
-- curva:lemniscata: 1.21
-- libro:CALCULO: 1.21
-- curva:cardioide: 1.19
-- idea:infinito: 1.15
-- el área del círculo desenrollando anillos: 1.06
-- curva:espiral_arquimedes: 1.05
-- libro:GEOMETRIA: 1.03
-- curva:lissajous: 1.00
-- libro:LINEAL: 0.98
-- hay infinitos más grandes que otros (Cantor): 0.98
-- libro:PROBABILIDAD: 0.98
-- curva:fourier: 0.96
-- suma de cubos sin palabras: 0.96
-- curva:julia: 0.96
-- curva:astroide: 0.95
-- Carl Friedrich Gauss de niño: 0.94
-- libro:FINANCIERAS: 0.85
-- curva:hipotrocoide: 0.82
-- libro:EDO: 0.78
+- curva:lemniscata: 1.78
+- idea:historia: 1.76
+- curva:mariposa: 1.70
+- idea:identidad: 1.60
+- curva:fourier: 1.59
+- el área del círculo desenrollando anillos: 1.54
+- Hipatia de Alejandría: 1.54
+- curva:cardioide: 1.47
+- idea:demostracion: 1.32
+- Maryam Mirzakhani: 1.31
+- curva:rosa: 1.12
+- la suma de impares da un cuadrado: 1.07
+- la fórmula de De Moivre: 1.02
+- libro:CALCULO: 1.02
+- Carl Friedrich Gauss de niño: 1.00
+- curva:espiral_arquimedes: 0.98
+- libro:LINEAL: 0.91
+- curva:hipotrocoide: 0.90
+- idea:infinito: 0.89
+- libro:FINANCIERAS: 0.87
+- libro:GEOMETRIA: 0.83
+- curva:corazon: 0.82
+- curva:espiral_aurea: 0.81
+- idea:naturaleza: 0.81
 
 ## Fondos (>1 = funciona mejor que el promedio)
 
-- fractal: 1.66
-- formulas: 1.38
-- lissajous: 1.37
-- geometria: 1.36
-- rejilla: 1.25
-- espiral: 1.21
-- red: 0.99
-- probabilidad: 0.98
-- primos: 0.95
-- funciones: 0.84
+- fractal: 1.83
+- espiral: 1.54
+- geometria: 1.43
+- formulas: 1.33
+- funciones: 1.17
+- rejilla: 1.06
+- lissajous: 1.05
+- red: 1.00
 
 ## Curvas (>1 = funciona mejor que el promedio)
 
-- mariposa: 1.82
-- epitrocoide: 1.81
-- rosa: 1.46
-- lemniscata: 1.21
-- cardioide: 1.19
-- espiral_arquimedes: 1.05
-- lissajous: 1.00
-- fourier: 0.96
-- julia: 0.96
-- astroide: 0.95
-- hipotrocoide: 0.82
+- lemniscata: 1.78
+- mariposa: 1.70
+- fourier: 1.59
+- cardioide: 1.47
+- rosa: 1.12
+- espiral_arquimedes: 0.98
+- hipotrocoide: 0.90
+- corazon: 0.82
+- espiral_aurea: 0.81
