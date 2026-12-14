@@ -9214,5 +9214,31 @@
   "ig_id": "18103219898416198",
   "fb_id": "1382195514976052_122127407883500466",
   "th_id": "18140045006498053"
+ },
+ {
+  "id": "20261214-1653-t4",
+  "ts": "2026-12-14T16:54:28+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "infinito",
+  "hook": "dato_preciso",
+  "tema_clave": "hay infinitos más grandes que otros (Cantor)",
+  "area": "hay infinitos más grandes que otros (Cantor)",
+  "key": null,
+  "nivel": "general",
+  "fondo": "fractal",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "teorema de Cantor: el conjunto potencia siempre es mayor (escalera de infinitos)",
+  "titulo": "No existe un infinito más grande: siempre hay **otro** mayor",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18119554346276130",
+  "fb_id": "1382195514976052_122127455517500466",
+  "th_id": "18084128801411115"
  }
 ]
