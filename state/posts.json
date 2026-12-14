@@ -9188,5 +9188,31 @@
   "ig_id": "18089963789324750",
   "fb_id": "1382195514976052_122127363351500466",
   "th_id": "18292148740288623"
+ },
+ {
+  "id": "20261214-1312-t3",
+  "ts": "2026-12-14T13:13:54+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "asombro",
+  "tema_clave": "curva:lissajous",
+  "area": "curva de Lissajous x = sen(a t + δ), y = sen(b t)",
+  "key": null,
+  "nivel": "general",
+  "fondo": "rejilla",
+  "modo": "explotar",
+  "curva_tipo": "lissajous",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "curvas de Lissajous: Bowditch las estudió en 1815, Lissajous en 1857",
+  "titulo": "Lleva el nombre de Lissajous, pero Bowditch la estudió **antes**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18103219898416198",
+  "fb_id": "1382195514976052_122127407883500466",
+  "th_id": "18140045006498053"
  }
 ]
