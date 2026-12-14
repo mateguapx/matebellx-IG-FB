@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "naturaleza",
+ "hook": "dato_preciso",
+ "tema_clave": "idea:naturaleza",
+ "area": "Crecimiento logístico (Verhulst, 1838): una población con recursos limitados sigue una curva en S y crece más rápido justo al llegar a la mitad de su capacidad.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "formulas",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202612070350-18",
+ "frase_id": null,
+ "semilla": 47612,
+ "modo": "explorar",
+ "fecha": "2026-12-16",
+ "tema": "crecimiento logístico de Verhulst (1838): ritmo máximo en P = K/2",
+ "caption": "Una población crece más rápido justo cuando llega a la mitad de su límite.\nEn 1838, Pierre-François Verhulst propuso esta ecuación: al principio la población crece casi como interés compuesto, pero los recursos limitados la frenan cerca de K. El resultado es una curva en S.\nEl ritmo rP(1 − P/K) es máximo exactamente en P = K/2.\nMándaselo a quien estudia biología.\n#matebellx #mateguapo #biologia #ecuaciones",
+ "threads": "Las poblaciones con recursos limitados no crecen sin fin: siguen una curva en S 💛 Verhulst lo escribió en 1838: dP/dt = rP(1 − P/K). Y lo más bonito: el crecimiento es más rápido justo a la mitad del límite, en P = K/2. ¿Lo sabías?",
+ "slides": [
+  {
+   "title": "Una población crece más rápido **justo** a la mitad de su límite",
+   "text": "Verhulst, 1838: el ritmo $rP(1-P/K)$ es máximo cuando $P=K/2$; después frena.",
+   "display": "\\frac{dP}{dt}=rP\\left(1-\\frac{P}{K}\\right)",
+   "layout": "normal"
+  }
+ ]
+}

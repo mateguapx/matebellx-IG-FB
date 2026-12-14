@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "infinito",
+ "hook": "dato_preciso",
+ "tema_clave": "hay infinitos más grandes que otros (Cantor)",
+ "area": "hay infinitos más grandes que otros (Cantor)",
+ "key": null,
+ "nivel": "general",
+ "fondo": "fractal",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 731245,
+ "modo": "explotar",
+ "fecha": "2026-12-14",
+ "tema": "teorema de Cantor: el conjunto potencia siempre es mayor (escalera de infinitos)",
+ "caption": "No existe el infinito más grande.\nCon 3 objetos puedes formar 8 grupos distintos, contando el vacío y el completo: 2³ = 8. En 1891, Cantor probó que esto sigue valiendo para conjuntos infinitos: los subconjuntos de cualquier conjunto siempre son más que sus elementos.\nAsí que después de cada infinito hay otro mayor, y otro, sin final.\nMándaselo a quien dice que te quiere infinito.\n#matebellx #mateguapo #infinito #cantor",
+ "threads": "No hay un infinito que sea el más grande 💛 Cantor probó en 1891 que los subconjuntos de cualquier conjunto son siempre más que sus elementos. Con 3 objetos hay 8 grupos; con infinitos objetos, un infinito mayor. Y así sin fin. ¿Te da vértigo?",
+ "slides": [
+  {
+   "title": "No existe un infinito más grande: siempre hay **otro** mayor",
+   "text": "Cantor, 1891: los subconjuntos de un conjunto siempre son más que sus elementos. Con 3 elementos, 8.",
+   "display": "|\\mathcal{P}(A)|>|A|",
+   "layout": "normal"
+  }
+ ]
+}

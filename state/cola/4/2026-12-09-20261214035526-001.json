@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "historia",
+ "hook": "historia",
+ "tema_clave": "Maryam Mirzakhani",
+ "area": "Maryam Mirzakhani",
+ "key": null,
+ "nivel": "general",
+ "fondo": "lissajous",
+ "curva_tipo": null,
+ "serie": "Bellxs de la historia",
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 550228,
+ "modo": "explorar",
+ "fecha": "2026-12-09",
+ "tema": "Mirzakhani soñaba de niña con ser escritora; Medalla Fields 2014",
+ "caption": "Bellxs de la historia: Maryam Mirzakhani.\nDe niña, en Teherán, devoraba novelas y quería ser escritora. Las matemáticas la atraparon después.\nEstudió superficies de curvatura negativa: si la curvatura es −1, una cerrada con g ≥ 2 agujeros tiene área exactamente 4π(g − 1). En 2014 fue la primera mujer en recibir la Medalla Fields.\nMándaselo a alguien que todavía no sabe todo lo que puede llegar a ser.\n#matebellx #mateguapo #mujeresenlaciencia #mirzakhani",
+ "threads": "Maryam Mirzakhani quería ser escritora 💛 Leía todas las novelas que encontraba. Luego descubrió las matemáticas y en 2014 se convirtió en la primera mujer con la Medalla Fields, por su trabajo con superficies curvas. ¿Tú qué querías ser de niñx?",
+ "slides": [
+  {
+   "title": "De niña, Maryam Mirzakhani soñaba con ser **escritora**",
+   "text": "Terminó estudiando superficies curvas y en 2014 fue la primera mujer con la Medalla Fields.",
+   "display": "\\text{Área}=4\\pi\\,(g-1)",
+   "layout": "normal"
+  }
+ ]
+}

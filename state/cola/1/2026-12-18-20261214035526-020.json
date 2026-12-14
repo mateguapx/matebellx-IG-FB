@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "naturaleza",
+ "hook": "pregunta",
+ "tema_clave": "el ángulo áureo en las plantas",
+ "area": "el ángulo áureo en las plantas",
+ "key": null,
+ "nivel": "general",
+ "fondo": "trig",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 424451,
+ "modo": "explotar",
+ "fecha": "2026-12-18",
+ "tema": "el ángulo áureo 137.5° entre hojas sucesivas (filotaxis)",
+ "caption": "Mira una planta desde arriba: en muchas, cada hoja o brote nuevo sale girado unos 137.5° respecto al anterior.\nEse es el ángulo áureo, 360° · (1 − 1/φ). Como no es una fracción exacta de la vuelta, el patrón nunca se repite: ninguna hoja queda justo encima de otra y todas reciben luz.\nGuárdalo para tu próxima caminata entre plantas.\n#matebellx #mateguapo #naturaleza #numeroaureo",
+ "threads": "En muchas plantas, cada hoja nueva sale girada unos 137.5° respecto a la anterior 💛 Es el ángulo áureo, 360° · (1 − 1/φ). Como no es una fracción exacta de la vuelta, ninguna hoja cae justo encima de otra. ¿Te animas a buscarlo en una planta?",
+ "slides": [
+  {
+   "title": "¿Sabías que muchas plantas giran **137.5°** de una hoja a otra?",
+   "text": "Es el ángulo áureo: como es irracional respecto a la vuelta, ninguna hoja cae justo encima de otra.",
+   "display": "360^\\circ\\left(1-\\frac{1}{\\varphi}\\right)\\approx 137.5^\\circ",
+   "layout": "normal"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "historia",
+ "hook": "pregunta",
+ "tema_clave": "idea:historia",
+ "area": "Euler quedó casi ciego en 1771 y siguió trabajando dictando a sus ayudantes; en 1775 produjo en promedio un artículo por semana.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "fractal",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202611230351-02",
+ "frase_id": null,
+ "semilla": 488530,
+ "modo": "explotar",
+ "fecha": "2026-12-12",
+ "tema": "Euler y la notación: f(x) en 1734, e hacia 1728, i en 1777 ya ciego",
+ "caption": "Cada vez que escribes f(x), estás escribiendo como Euler.\nÉl usó la letra e para el número 2.71828… hacia 1728, escribió f(x) para una función en 1734, adoptó Σ para las sumas y, en 1777, ya ciego, propuso la letra i para √−1.\nNo inventó solo resultados: inventó buena parte del idioma en que los escribimos.\nMándaselo a quien escribe f(x) todos los días sin saberlo.\n#matebellx #mateguapo #euler #historiadelasmatematicas",
+ "threads": "Cada vez que escribes f(x), escribes como Euler 💛 Él usó la e para 2.71828… hacia 1728, la notación f(x) en 1734 y, en 1777, ya ciego, propuso la i para √−1. Buena parte del idioma de las matemáticas es suyo. ¿Qué símbolo te gusta más?",
+ "slides": [
+  {
+   "title": "¿Sabías que Euler eligió las letras $e$, $i$ y $f(x)$ que **usamos**?",
+   "text": "Escribió $f(x)$ en 1734 y usó $e$ hacia 1728; el símbolo $i$ lo propuso en 1777, ya ciego.",
+   "display": "f(x)\\quad e\\quad i\\quad \\Sigma",
+   "layout": "normal"
+  }
+ ]
+}

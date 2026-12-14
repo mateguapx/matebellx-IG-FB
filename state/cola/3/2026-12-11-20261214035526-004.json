@@ -1,0 +1,34 @@
+{
+ "tipo": 3,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "curva",
+ "hook": "asombro",
+ "tema_clave": "curva:espiral_aurea",
+ "area": "espiral logarítmica áurea r = φ^(2θ/π), la de los girasoles y los caracoles",
+ "key": null,
+ "nivel": "general",
+ "fondo": "formulas",
+ "curva_tipo": "espiral_aurea",
+ "serie": "Ecuación del día",
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 958964,
+ "modo": "explotar",
+ "fecha": "2026-12-11",
+ "tema": "los arcos de los cuadrados de Fibonacci imitan la espiral áurea, que crece φ cada cuarto de vuelta",
+ "caption": "Ecuación del día: la espiral áurea, r = φ^(2θ/π).\nLa espiral que se dibuja con cuartos de círculo dentro de cuadrados de Fibonacci es una imitación: está hecha de arcos de radios distintos pegados.\nLa verdadera crece de forma continua: cada cuarto de vuelta su radio se multiplica por φ ≈ 1.618, y cada vuelta completa por φ⁴ ≈ 6.854.\nGuárdalo para la próxima vez que veas la imitación.\n#matebellx #mateguapo #numeroaureo #espiral",
+ "threads": "La espiral de los cuadritos de Fibonacci es una imitación hecha de cuartos de círculo 💛 La espiral áurea real, r = φ^(2θ/π), crece sin saltos: su radio se multiplica por φ ≈ 1.618 cada cuarto de vuelta. ¿Sabías la diferencia?",
+ "slides": [
+  {
+   "title": "Los arcos en cuadrados de Fibonacci **imitan** esta espiral",
+   "text": "Esta es la exacta: su radio crece $\\varphi$ veces en cada cuarto de vuelta, de forma continua.",
+   "display": "r=\\varphi^{\\,2\\theta/\\pi}",
+   "curva": {
+    "tipo": "espiral_aurea",
+    "params": {}
+   },
+   "layout": "curva"
+  }
+ ]
+}

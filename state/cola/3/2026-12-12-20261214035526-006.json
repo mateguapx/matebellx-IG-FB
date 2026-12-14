@@ -1,0 +1,34 @@
+{
+ "tipo": 3,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "curva",
+ "hook": "metafora",
+ "tema_clave": "curva:mariposa",
+ "area": "mariposa de Fay r = e^(sen θ) − 2cos 4θ + sen⁵((2θ − π)/24)",
+ "key": null,
+ "nivel": "general",
+ "fondo": "formulas",
+ "curva_tipo": "mariposa",
+ "serie": "Ecuación del día",
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 306253,
+ "modo": "explotar",
+ "fecha": "2026-12-12",
+ "tema": "la mariposa de Fay como una rosa de 8 pétalos (−2cos 4θ) deformada por e^(sen θ)",
+ "caption": "Ecuación del día: la mariposa de Temple Fay.\nSi miras solo el término −2cos 4θ, tienes una rosa polar de ocho pétalos. El término e^(sen θ) crece hacia arriba y se encoge hacia abajo, así que estira los pétalos de un lado y los vuelve alas.\nEl último sumando, diminuto, separa las vueltas para que el dibujo no se encime.\nDedícale esta mariposa a quien tú sabes.\n#matebellx #mateguapo #curvas #ecuaciondeldia",
+ "threads": "Esta mariposa empezó siendo una flor 💛 El término −2cos 4θ dibuja una rosa de ocho pétalos, y e^(sen θ) la estira hasta convertirla en alas. Tres sumandos y una sola ecuación polar. ¿A quién se la mandarías?",
+ "slides": [
+  {
+   "title": "Esta mariposa es una **rosa** de ocho pétalos que aprendió a volar",
+   "text": "Su término $-2\\cos 4\\theta$ dibuja ocho pétalos; $e^{\\sin\\theta}$ los estira hasta volverlos alas.",
+   "display": "r=e^{\\sin\\theta}-2\\cos 4\\theta+\\sin^5\\!\\left(\\tfrac{2\\theta-\\pi}{24}\\right)",
+   "curva": {
+    "tipo": "mariposa",
+    "params": {}
+   },
+   "layout": "curva"
+  }
+ ]
+}

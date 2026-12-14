@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "demostracion",
+ "hook": "historia",
+ "tema_clave": "idea:demostracion",
+ "area": "Pitágoras por reacomodo: el cuadrado de lado a+b contiene cuatro triángulos y un cuadrado c²; (a+b)² = c² + 2ab da a² + b² = c².",
+ "key": null,
+ "nivel": "general",
+ "fondo": "geometria",
+ "curva_tipo": null,
+ "serie": "Domingo de demostraciones",
+ "idea_id": "202610190351-02",
+ "frase_id": null,
+ "semilla": 771550,
+ "modo": "explorar",
+ "fecha": "2026-12-13",
+ "tema": "Pitágoras por reacomodo y la tablilla babilónica Plimpton 322",
+ "caption": "Domingo de demostraciones.\nLa tablilla babilónica Plimpton 322, de hacia 1800 a. C., ya lista lados de triángulos rectángulos, como 119 y 169 (el otro cateto es 120). Pitágoras nació más de mil años después.\nLa prueba por reacomodo cabe en una línea: el cuadrado de lado a + b se llena con cuatro triángulos y c², o con esos triángulos, a² y b². Quitas los triángulos y queda a² + b² = c².\nGuárdalo para tu próximo examen.\n#matebellx #mateguapo #pitagoras #demostraciones",
+ "threads": "Los babilonios ya conocían triángulos como 119, 120, 169 más de mil años antes de Pitágoras 💛 Y la prueba cabe en un dibujo: un cuadrado de lado a + b se llena con cuatro triángulos y c², o con los mismos triángulos, a² y b². ¿La conocías?",
+ "slides": [
+  {
+   "title": "Mil años antes de Pitágoras, Babilonia ya conocía su **teorema**",
+   "text": "El cuadrado de lado $a+b$ se llena con cuatro triángulos y $c^2$, o con los mismos triángulos, $a^2$ y $b^2$.",
+   "display": "\\begin{aligned}(a+b)^2&=c^2+4\\cdot\\tfrac{ab}{2}\\\\ a^2+2ab+b^2&=c^2+2ab\\\\ a^2+b^2&=c^2\\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

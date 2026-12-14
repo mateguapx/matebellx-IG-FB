@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "infinito",
+ "hook": "dato_preciso",
+ "tema_clave": "la paradoja de Zenón",
+ "area": "la paradoja de Zenón",
+ "key": null,
+ "nivel": "general",
+ "fondo": "fractal",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 684264,
+ "modo": "explotar",
+ "fecha": "2026-12-17",
+ "tema": "la flecha de Zenón y la velocidad instantánea como límite",
+ "caption": "En cada instante, la flecha ocupa un lugar fijo. Entonces, ¿cuándo se mueve?\nZenón de Elea planteó esta paradoja hace unos 2 500 años. La respuesta llegó con el cálculo: la velocidad en un instante no se ve en una foto, es el límite de distancias entre tiempos cada vez más cortos.\nUn instante no tiene duración, pero sí tiene velocidad.\nMándaselo a quien le gustan las preguntas que parecen trampa.\n#matebellx #mateguapo #zenon #infinito",
+ "threads": "Zenón decía que una flecha en vuelo está quieta en cada instante, porque en cada instante ocupa un solo lugar 💛 El cálculo respondió más de dos mil años después: la velocidad en un instante es un límite. ¿Qué le habrías contestado tú?",
+ "slides": [
+  {
+   "title": "Zenón dijo que una flecha en vuelo está **quieta** en cada instante",
+   "text": "Más de dos mil años después, el cálculo respondió: la velocidad en un instante es un límite.",
+   "display": "v(t)=\\lim_{h\\to 0}\\frac{x(t+h)-x(t)}{h}",
+   "layout": "normal"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "curva",
+ "hook": "asombro",
+ "tema_clave": "curva:fourier",
+ "area": "sumas parciales de Fourier de la onda cuadrada con n términos",
+ "key": "PROBABILIDAD",
+ "nivel": "bach",
+ "fondo": "formulas",
+ "curva_tipo": "fourier",
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 538306,
+ "modo": "explotar",
+ "fecha": "2026-12-18",
+ "tema": "la onda cuadrada solo usa senos de frecuencia impar (n = 5)",
+ "caption": "Sumas de Fourier de la onda cuadrada.\nPara imitar un escalón que sube y baja, no hacen falta todas las frecuencias: solo las impares. Aquí van cinco senos, de frecuencias 1, 3, 5, 7 y 9, cada uno más bajito que el anterior.\nLas frecuencias pares se cancelan por la simetría de la onda. Con cada seno que agregas, el escalón se ve más recto.\nMándaselo a quien está aprendiendo trigonometría.\n#matebellx #mateguapo #fourier #trigonometria",
+ "threads": "Para dibujar un escalón con ondas, Fourier solo usa las frecuencias impares: 1, 3, 5, 7, 9… 💛 Cada seno es más bajito que el anterior (1, 1/3, 1/5…) y juntos se van pareciendo cada vez más a la onda cuadrada. ¿Lo esperabas?",
+ "slides": [
+  {
+   "title": "Para dibujar un escalón, Fourier solo necesita los senos **impares**",
+   "text": "Aquí van cinco: frecuencias 1, 3, 5, 7 y 9, con alturas que bajan como 1, 1/3, 1/5, 1/7 y 1/9.",
+   "display": "f(x)=\\frac{4}{\\pi}\\sum_{k=1}^{5}\\frac{\\sin\\big((2k-1)x\\big)}{2k-1}",
+   "curva": {
+    "tipo": "fourier",
+    "params": {
+     "n": 5
+    }
+   },
+   "layout": "curva"
+  }
+ ]
+}

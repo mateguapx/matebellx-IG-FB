@@ -1,0 +1,30 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "demostracion",
+ "hook": "historia",
+ "tema_clave": "libro:PROBABILIDAD",
+ "area": "variables aleatorias",
+ "key": "PROBABILIDAD",
+ "nivel": "bach",
+ "fondo": "probabilidad",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 216088,
+ "modo": "explorar",
+ "fecha": "2026-12-19",
+ "tema": "Huygens (1657) y el valor esperado: un dado promedia 3.5 y dos dados 7",
+ "caption": "En 1657, Christiaan Huygens publicó un pequeño tratado sobre juegos de azar y ahí calculó lo que hoy llamamos valor esperado.\nUn dado promedia (1 + 2 + … + 6)/6 = 3.5, aunque ninguna cara diga 3.5. Para dos dados no hace falta revisar las 36 combinaciones: las esperanzas se suman, y el promedio es 7.\nPor eso el 7 es el resultado más común… y también el promedio.\nMándaselo a quien juega dados contigo.\n#matebellx #mateguapo #probabilidad #estadistica",
+ "threads": "Un dado promedia 3.5, aunque nunca salga 3.5 💛 Y dos dados promedian 7 sin revisar las 36 combinaciones: las esperanzas simplemente se suman. Huygens ya hacía estas cuentas en 1657. ¿Con quién juegas dados?",
+ "slides": [
+  {
+   "title": "En 1657, Huygens calculó cuánto vale **esperar** en un juego de azar",
+   "text": "Un dado promedia 3.5 aunque nunca salga 3.5; dos dados, 7, porque las esperanzas se suman.",
+   "display": "\\begin{aligned}E[X]&=\\frac{21}{6}=3.5\\\\ E[X+Y]&=E[X]+E[Y]=7\\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

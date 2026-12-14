@@ -1,0 +1,38 @@
+{
+ "tipo": 3,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "curva",
+ "hook": "asombro",
+ "tema_clave": "curva:epitrocoide",
+ "area": "espirógrafo exterior (epitrocoide) con radios R, r y distancia d",
+ "key": null,
+ "nivel": "general",
+ "fondo": "rejilla",
+ "curva_tipo": "epitrocoide",
+ "serie": "Ecuación del día",
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 970093,
+ "modo": "explotar",
+ "fecha": "2026-12-13",
+ "tema": "caracol de Pascal como epitrocoide con R = r = 1, d = 2",
+ "caption": "Ecuación del día: el caracol de Pascal.\nHaz rodar un círculo alrededor de otro del mismo tamaño y sigue un punto fijo que esté más allá de su borde, al doble de su radio. Ese punto dibuja un caracol con un lazo dentro.\nLleva el nombre de Étienne Pascal, padre de Blaise, pero Alberto Durero ya lo había trazado en 1525.\nDedícale este caracol a quien avanza despacio pero seguro.\n#matebellx #mateguapo #curvas #espirografo",
+ "threads": "Un círculo rueda alrededor de otro igual y un punto, a dos radios de su centro, dibuja esto: el caracol de Pascal 💛 Se llama así por Étienne Pascal, el papá de Blaise, aunque Durero ya lo había dibujado en 1525. ¿Lo habías visto?",
+ "slides": [
+  {
+   "title": "Un círculo que rueda sobre otro igual deja este **caracol**",
+   "text": "Es el caracol de Pascal, por Étienne, padre de Blaise. Durero ya lo dibujaba en 1525.",
+   "display": "\\begin{aligned}x&=2\\cos t-2\\cos(2\\,t)\\\\ y&=2\\sin t-2\\sin(2\\,t)\\end{aligned}",
+   "curva": {
+    "tipo": "epitrocoide",
+    "params": {
+     "R": 1,
+     "r": 1,
+     "d": 2.0
+    }
+   },
+   "layout": "curva"
+  }
+ ]
+}

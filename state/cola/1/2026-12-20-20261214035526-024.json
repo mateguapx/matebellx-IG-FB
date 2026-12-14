@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "demostracion",
+ "hook": "asombro",
+ "tema_clave": "la suma de impares da un cuadrado",
+ "area": "la suma de impares da un cuadrado",
+ "key": null,
+ "nivel": "general",
+ "fondo": "formulas",
+ "curva_tipo": null,
+ "serie": "Domingo de demostraciones",
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 957079,
+ "modo": "explotar",
+ "fecha": "2026-12-20",
+ "tema": "cada impar es la diferencia de dos cuadrados seguidos: la suma telescópica da n²",
+ "caption": "Domingo de demostraciones.\n1 = 1 − 0, 3 = 4 − 1, 5 = 9 − 4, 7 = 16 − 9… Cada número impar es justo la distancia entre dos cuadrados seguidos, porque k² − (k − 1)² = 2k − 1.\nAl sumarlos, cada cuadrado aparece una vez sumando y otra restando, y solo sobrevive el último. Los primeros n impares suman n²: los primeros diez, 100.\nGuárdalo para cuando te pidan una demostración en una línea.\n#matebellx #mateguapo #demostraciones #algebra",
+ "threads": "1, 3, 5, 7… cada impar es la distancia entre dos cuadrados seguidos: 0, 1, 4, 9, 16 💛 Al sumarlos, todo se cancela y queda el último cuadrado. Por eso 1 + 3 + 5 + … + 19 = 100. ¿Lo habías visto así?",
+ "slides": [
+  {
+   "title": "Cada impar es la **distancia** entre dos cuadrados seguidos",
+   "text": "Al sumarlos, todo se cancela menos el último cuadrado: $1+3+5+\\cdots+19=100$.",
+   "display": "\\sum_{k=1}^{n}(2k-1)=\\sum_{k=1}^{n}\\big(k^2-(k-1)^2\\big)=n^2",
+   "layout": "normal"
+  }
+ ]
+}
