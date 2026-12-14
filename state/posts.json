@@ -9162,5 +9162,31 @@
   "ig_id": "17899890399654651",
   "fb_id": "1382195514976052_122127361857500466",
   "th_id": "18113830325356097"
+ },
+ {
+  "id": "20261214-0835-t1",
+  "ts": "2026-12-14T08:36:25+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "demostracion",
+  "hook": "dato_preciso",
+  "tema_clave": "idea:demostracion",
+  "area": "Hay infinitos primos de la forma 4k + 3: si fueran solo p₁, …, pₙ, el número N = 4p₁·…·pₙ − 1 deja residuo 3 al dividir entre 4, así que tiene un factor primo de esa forma que no está en la lista.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "fractal",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": "Domingo de demostraciones",
+  "idea_id": "202611090350-00",
+  "frase_id": null,
+  "tema": "hay infinitos primos de la forma 4k + 3",
+  "titulo": "3, 7, 11, 19, 23… Los primos $4k+3$ **nunca** se acaban",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18089963789324750",
+  "fb_id": "1382195514976052_122127363351500466",
+  "th_id": "18292148740288623"
  }
 ]

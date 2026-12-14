@@ -466,7 +466,7 @@
   "formato": "demostracion",
   "idea": "Hay infinitos primos de la forma 4k + 3: si fueran solo p₁, …, pₙ, el número N = 4p₁·…·pₙ − 1 deja residuo 3 al dividir entre 4, así que tiene un factor primo de esa forma que no está en la lista.",
   "creada": "20261109",
-  "usada": null
+  "usada": "2026-12-14T08:36:25+00:00"
  },
  {
   "id": "202611090350-01",
