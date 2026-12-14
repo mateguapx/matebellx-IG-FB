@@ -9136,5 +9136,31 @@
   "ig_id": "18654631039003520",
   "fb_id": "1382195514976052_122127205959500466",
   "th_id": "17890623867691202"
+ },
+ {
+  "id": "20261214-0825-t2",
+  "ts": "2026-12-14T08:26:52+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "demostracion",
+  "hook": "pregunta",
+  "tema_clave": "libro:TRIGONOMETRIA",
+  "area": "identidades trigonométricas",
+  "key": "TRIGONOMETRIA",
+  "nivel": "bach",
+  "fondo": "trig",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "cos 20° · cos 40° · cos 80° = 1/8 (ley de Morrie)",
+  "titulo": "¿Sabías que el producto de estos tres cosenos es **justo** $\\frac18$?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17899890399654651",
+  "fb_id": "1382195514976052_122127361857500466",
+  "th_id": "18113830325356097"
  }
 ]
