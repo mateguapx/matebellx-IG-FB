@@ -7553,7 +7553,7 @@
    "comments": 0
   },
   "medido": "2026-12-12T06:45:15+00:00",
-  "score": 1.0,
+  "score": 0.755,
   "final": true
  },
  {
@@ -7592,7 +7592,7 @@
    "comments": 0
   },
   "medido": "2026-12-13T05:22:10+00:00",
-  "score": 0.415,
+  "score": 0.275,
   "final": true
  },
  {
@@ -7631,7 +7631,7 @@
    "comments": 0
   },
   "medido": "2026-12-13T05:22:10+00:00",
-  "score": 0.534,
+  "score": 0.872,
   "final": true
  },
  {
@@ -7670,7 +7670,7 @@
    "comments": 0
   },
   "medido": "2026-12-13T05:22:10+00:00",
-  "score": 3.502,
+  "score": 3.492,
   "final": true
  },
  {
@@ -7709,7 +7709,7 @@
    "comments": 0
   },
   "medido": "2026-12-13T05:22:10+00:00",
-  "score": 0.46,
+  "score": 0.382,
   "final": true
  },
  {
@@ -7865,7 +7865,7 @@
    "comments": 0
   },
   "medido": "2026-12-14T04:35:09+00:00",
-  "score": 1.832,
+  "score": 1.437,
   "final": true
  },
  {
@@ -7894,17 +7894,18 @@
   "fb_id": "1382195514976052_122125176849500466",
   "th_id": "18024062585956223",
   "metricas": {
-   "reach": 0,
+   "reach": 151,
    "shares": 0,
    "saved": 2,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
+   "views": 260,
    "likes": 13,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 3.355
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 3.935,
+  "final": true
  },
  {
   "id": "20261205-0129-t2",
@@ -7932,17 +7933,18 @@
   "fb_id": "1382195514976052_122125208571500466",
   "th_id": "17971668447027445",
   "metricas": {
-   "reach": 0,
+   "reach": 17,
    "shares": 0,
    "saved": 1,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
+   "views": 39,
    "likes": 1,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 1.096
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 1.958,
+  "final": true
  },
  {
   "id": "20261205-0650-t3",
@@ -7970,17 +7972,18 @@
   "fb_id": "1382195514976052_122125248171500466",
   "th_id": "18186041698433618",
   "metricas": {
-   "reach": 0,
+   "reach": 31,
    "shares": 0,
    "saved": 2,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
+   "views": 53,
    "likes": 1,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 3.422
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 3.477,
+  "final": true
  },
  {
   "id": "20261205-1014-t4",
@@ -8008,17 +8011,18 @@
   "fb_id": "1382195514976052_122125274523500466",
   "th_id": "18140519377671602",
   "metricas": {
-   "reach": 0,
-   "shares": 0,
+   "reach": 5275,
+   "shares": 7,
    "saved": 31,
-   "follows": 0,
-   "profile_visits": 18,
-   "views": 0,
-   "likes": 179,
+   "follows": 11,
+   "profile_visits": 19,
+   "views": 14448,
+   "likes": 182,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 2.588
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 2.6,
+  "final": true
  },
  {
   "id": "20261205-2206-t1",
@@ -8046,17 +8050,17 @@
   "fb_id": "1382195514976052_122125397601500466",
   "th_id": "18113641907258762",
   "metricas": {
-   "reach": 0,
+   "reach": 37,
    "shares": 0,
    "saved": 1,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
+   "views": 67,
    "likes": 1,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 1.039
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 1.317
  },
  {
   "id": "20261206-0043-t2",
@@ -8084,17 +8088,17 @@
   "fb_id": "1382195514976052_122125411485500466",
   "th_id": "18109361756374213",
   "metricas": {
-   "reach": 0,
+   "reach": 20,
    "shares": 0,
    "saved": 0,
    "follows": 0,
-   "profile_visits": 0,
-   "views": 0,
+   "profile_visits": 1,
+   "views": 45,
    "likes": 0,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 0.364
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 0.387
  },
  {
   "id": "20261206-0637-t3",
@@ -8122,17 +8126,17 @@
   "fb_id": "1382195514976052_122125453689500466",
   "th_id": "18225261319353282",
   "metricas": {
-   "reach": 0,
+   "reach": 29,
    "shares": 0,
    "saved": 0,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
+   "views": 50,
    "likes": 1,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 1.007
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 1.046
  },
  {
   "id": "20261206-0955-t4",
@@ -8160,17 +8164,17 @@
   "fb_id": "1382195514976052_122125477779500466",
   "th_id": "18138283414864711",
   "metricas": {
-   "reach": 0,
+   "reach": 34,
    "shares": 0,
    "saved": 0,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
+   "views": 63,
    "likes": 1,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 0.447
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 0.438
  },
  {
   "id": "20261206-2211-t1",
@@ -8198,17 +8202,17 @@
   "fb_id": "1382195514976052_122125593171500466",
   "th_id": "18021746405966371",
   "metricas": {
-   "reach": 0,
+   "reach": 32,
    "shares": 0,
    "saved": 1,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
+   "views": 90,
    "likes": 0,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 0.888
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 1.133
  },
  {
   "id": "20261207-0051-t2",
@@ -8236,17 +8240,17 @@
   "fb_id": "1382195514976052_122125611411500466",
   "th_id": "18151009222601948",
   "metricas": {
-   "reach": 0,
+   "reach": 39,
    "shares": 0,
    "saved": 0,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
+   "views": 90,
    "likes": 3,
    "comments": 1
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 0.936
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 1.357
  },
  {
   "id": "20261207-0706-t3",
@@ -8274,17 +8278,17 @@
   "fb_id": "1382195514976052_122125661037500466",
   "th_id": "17961184965319677",
   "metricas": {
-   "reach": 0,
+   "reach": 20,
    "shares": 0,
    "saved": 0,
    "follows": 0,
    "profile_visits": 1,
-   "views": 0,
+   "views": 46,
    "likes": 1,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 0.862
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 0.908
  },
  {
   "id": "20261207-1100-t4",
@@ -8312,17 +8316,17 @@
   "fb_id": "1382195514976052_122125702365500466",
   "th_id": "18119591468625344",
   "metricas": {
-   "reach": 0,
+   "reach": 33,
    "shares": 0,
    "saved": 2,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
+   "views": 63,
    "likes": 4,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 1.189
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 1.136
  },
  {
   "id": "20261208-0354-t1",
@@ -8350,17 +8354,17 @@
   "fb_id": "1382195514976052_122125864353500466",
   "th_id": "18041141384897664",
   "metricas": {
-   "reach": 0,
+   "reach": 39,
    "shares": 0,
    "saved": 0,
    "follows": 0,
-   "profile_visits": 0,
-   "views": 0,
+   "profile_visits": 2,
+   "views": 91,
    "likes": 2,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 0.649
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 0.743
  },
  {
   "id": "20261208-0620-t2",
@@ -8388,17 +8392,17 @@
   "fb_id": "1382195514976052_122125881309500466",
   "th_id": "18139880887662926",
   "metricas": {
-   "reach": 0,
+   "reach": 24,
    "shares": 0,
    "saved": 1,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
+   "views": 59,
    "likes": 1,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 1.16
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 2.072
  },
  {
   "id": "20261208-1022-t3",
@@ -8426,17 +8430,17 @@
   "fb_id": "1382195514976052_122125915479500466",
   "th_id": "17917680033285183",
   "metricas": {
-   "reach": 0,
+   "reach": 25,
    "shares": 0,
    "saved": 0,
    "follows": 0,
-   "profile_visits": 0,
-   "views": 0,
+   "profile_visits": 1,
+   "views": 52,
    "likes": 0,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 0.395
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 0.445
  },
  {
   "id": "20261208-1250-t4",
@@ -8464,17 +8468,17 @@
   "fb_id": "1382195514976052_122125940787500466",
   "th_id": "18169831705441970",
   "metricas": {
-   "reach": 0,
+   "reach": 36,
    "shares": 0,
    "saved": 0,
-   "follows": 0,
+   "follows": 1,
    "profile_visits": 0,
-   "views": 0,
+   "views": 76,
    "likes": 1,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 1.435
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 1.41
  },
  {
   "id": "20261209-0105-t1",
@@ -8502,17 +8506,17 @@
   "fb_id": "1382195514976052_122126091933500466",
   "th_id": "18131385859904952",
   "metricas": {
-   "reach": 0,
+   "reach": 25,
    "shares": 0,
    "saved": 0,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
+   "views": 61,
    "likes": 1,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 0.357
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 0.443
  },
  {
   "id": "20261209-0358-t2",
@@ -8540,17 +8544,17 @@
   "fb_id": "1382195514976052_122126120097500466",
   "th_id": "18124344059282357",
   "metricas": {
-   "reach": 0,
+   "reach": 35,
    "shares": 0,
    "saved": 1,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
+   "views": 79,
    "likes": 4,
    "comments": 2
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 1.616
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 2.971
  },
  {
   "id": "20261209-1027-t3",
@@ -8578,17 +8582,17 @@
   "fb_id": "1382195514976052_122126181771500466",
   "th_id": "18161215726525336",
   "metricas": {
-   "reach": 24,
+   "reach": 26,
    "shares": 0,
    "saved": 0,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
+   "views": 56,
    "likes": 1,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 0.976
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 1.0
  },
  {
   "id": "20261209-1417-t4",
@@ -8616,17 +8620,17 @@
   "fb_id": "1382195514976052_122126244681500466",
   "th_id": "18113320112228960",
   "metricas": {
-   "reach": 0,
+   "reach": 37,
    "shares": 1,
    "saved": 1,
    "follows": 0,
-   "profile_visits": 0,
-   "views": 0,
-   "likes": 0,
+   "profile_visits": 2,
+   "views": 98,
+   "likes": 2,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 0.854
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 1.277
  },
  {
   "id": "20261210-0523-t1",
@@ -8654,17 +8658,17 @@
   "fb_id": "1382195514976052_122126426661500466",
   "th_id": "17956660449048961",
   "metricas": {
-   "reach": 0,
+   "reach": 38,
    "shares": 0,
    "saved": 1,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
-   "likes": 4,
+   "views": 83,
+   "likes": 5,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 1.244
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 1.81
  },
  {
   "id": "20261210-0801-t2",
@@ -8692,17 +8696,17 @@
   "fb_id": "1382195514976052_122126444661500466",
   "th_id": "18119813519026881",
   "metricas": {
-   "reach": 0,
+   "reach": 22,
    "shares": 0,
    "saved": 0,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
+   "views": 49,
    "likes": 1,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 0.328
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 0.599
  },
  {
   "id": "20261210-1346-t3",
@@ -8730,17 +8734,17 @@
   "fb_id": "1382195514976052_122126503983500466",
   "th_id": "17998252695026697",
   "metricas": {
-   "reach": 0,
+   "reach": 24,
    "shares": 0,
    "saved": 0,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
+   "views": 43,
    "likes": 1,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 0.876
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 0.969
  },
  {
   "id": "20261210-1623-t4",
@@ -8768,17 +8772,17 @@
   "fb_id": "1382195514976052_122126535021500466",
   "th_id": "18042914927890854",
   "metricas": {
-   "reach": 0,
+   "reach": 49,
    "shares": 0,
    "saved": 2,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
-   "likes": 2,
+   "views": 117,
+   "likes": 5,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 1.155
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 1.362
  },
  {
   "id": "20261211-0724-t1",
@@ -8806,17 +8810,17 @@
   "fb_id": "1382195514976052_122126675223500466",
   "th_id": "18122326285807902",
   "metricas": {
-   "reach": 27,
+   "reach": 30,
    "shares": 0,
    "saved": 0,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
+   "views": 79,
    "likes": 1,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00",
-  "score": 0.633
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 0.507
  },
  {
   "id": "20261211-0933-t2",
@@ -8844,16 +8848,17 @@
   "fb_id": "1382195514976052_122126693223500466",
   "th_id": "18114347584902671",
   "metricas": {
-   "reach": 0,
+   "reach": 26,
    "shares": 0,
    "saved": 0,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
+   "views": 52,
    "likes": 0,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00"
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 0.484
  },
  {
   "id": "20261211-1416-t3",
@@ -8881,16 +8886,17 @@
   "fb_id": "1382195514976052_122126741505500466",
   "th_id": "18139042744675114",
   "metricas": {
-   "reach": 0,
+   "reach": 36,
    "shares": 0,
    "saved": 0,
    "follows": 0,
    "profile_visits": 0,
-   "views": 0,
+   "views": 71,
    "likes": 3,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00"
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 2.354
  },
  {
   "id": "20261211-1740-t4",
@@ -8918,16 +8924,17 @@
   "fb_id": "1382195514976052_122126774619500466",
   "th_id": "17910605382599314",
   "metricas": {
-   "reach": 0,
+   "reach": 4374,
    "shares": 2,
-   "saved": 32,
+   "saved": 37,
    "follows": 0,
-   "profile_visits": 0,
-   "views": 0,
-   "likes": 154,
+   "profile_visits": 6,
+   "views": 12460,
+   "likes": 163,
    "comments": 0
   },
-  "medido": "2026-12-14T04:35:09+00:00"
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 2.445
  },
  {
   "id": "20261212-0720-t1",
@@ -8953,7 +8960,19 @@
   "puntaje_idea": null,
   "ig_id": "18080881883749203",
   "fb_id": "1382195514976052_122126886417500466",
-  "th_id": "18398311708235945"
+  "th_id": "18398311708235945",
+  "metricas": {
+   "reach": 25,
+   "shares": 0,
+   "saved": 0,
+   "follows": 0,
+   "profile_visits": 1,
+   "views": 61,
+   "likes": 4,
+   "comments": 0
+  },
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 0.803
  },
  {
   "id": "20261212-0959-t2",
@@ -8979,7 +8998,19 @@
   "puntaje_idea": null,
   "ig_id": "18090306050322172",
   "fb_id": "1382195514976052_122126906493500466",
-  "th_id": "18046449932656761"
+  "th_id": "18046449932656761",
+  "metricas": {
+   "reach": 25,
+   "shares": 0,
+   "saved": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "views": 54,
+   "likes": 0,
+   "comments": 0
+  },
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 0.468
  },
  {
   "id": "20261212-1410-t3",
@@ -9005,7 +9036,19 @@
   "puntaje_idea": null,
   "ig_id": "18123210382979137",
   "fb_id": "1382195514976052_122126946183500466",
-  "th_id": "18186170701440501"
+  "th_id": "18186170701440501",
+  "metricas": {
+   "reach": 24,
+   "shares": 0,
+   "saved": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "views": 49,
+   "likes": 1,
+   "comments": 0
+  },
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 0.969
  },
  {
   "id": "20261212-1631-t4",
@@ -9031,7 +9074,19 @@
   "puntaje_idea": null,
   "ig_id": "18367578655222603",
   "fb_id": "1382195514976052_122126990751500466",
-  "th_id": "18096417662199424"
+  "th_id": "18096417662199424",
+  "metricas": {
+   "reach": 25,
+   "shares": 0,
+   "saved": 0,
+   "follows": 1,
+   "profile_visits": 1,
+   "views": 61,
+   "likes": 2,
+   "comments": 0
+  },
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 1.336
  },
  {
   "id": "20261213-0546-t1",
@@ -9057,7 +9112,19 @@
   "puntaje_idea": null,
   "ig_id": "18123721160074507",
   "fb_id": "1382195514976052_122127101625500466",
-  "th_id": "18158276851538622"
+  "th_id": "18158276851538622",
+  "metricas": {
+   "reach": 26,
+   "shares": 2,
+   "saved": 0,
+   "follows": 0,
+   "profile_visits": 0,
+   "views": 63,
+   "likes": 3,
+   "comments": 0
+  },
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 3.095
  },
  {
   "id": "20261213-0750-t2",
@@ -9083,7 +9150,19 @@
   "puntaje_idea": null,
   "ig_id": "18102215048407755",
   "fb_id": "1382195514976052_122127119301500466",
-  "th_id": "18044929295838695"
+  "th_id": "18044929295838695",
+  "metricas": {
+   "reach": 36,
+   "shares": 0,
+   "saved": 1,
+   "follows": 0,
+   "profile_visits": 0,
+   "views": 73,
+   "likes": 3,
+   "comments": 0
+  },
+  "medido": "2026-12-15T10:58:39+00:00",
+  "score": 2.748
  },
  {
   "id": "20261213-1228-t3",
