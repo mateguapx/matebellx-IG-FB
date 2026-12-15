@@ -9319,5 +9319,31 @@
   "ig_id": "18119554346276130",
   "fb_id": "1382195514976052_122127455517500466",
   "th_id": "18084128801411115"
+ },
+ {
+  "id": "20261215-1147-t1",
+  "ts": "2026-12-15T11:48:02+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "historia",
+  "hook": "asombro",
+  "tema_clave": "idea:historia",
+  "area": "Karen Uhlenbeck fue en 2019 la primera mujer en recibir el Premio Abel, por su trabajo en ecuaciones diferenciales parciales geométricas y teoría gauge.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202611230351-11",
+  "frase_id": null,
+  "tema": "Karen Uhlenbeck, primera mujer en recibir el Premio Abel (2019)",
+  "titulo": "Karen Uhlenbeck fue la **primera** mujer en recibir el Premio Abel",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17996927550095668",
+  "fb_id": "1382195514976052_122127598749500466",
+  "th_id": "18192797890415052"
  }
 ]
