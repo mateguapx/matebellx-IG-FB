@@ -93,5 +93,28 @@
   "fb_id": "1921885915912323",
   "th_id": "18133730170846673",
   "ts": "2026-12-15T16:12:22+00:00"
+ },
+ {
+  "fecha": "2026-12-15",
+  "horario": 3,
+  "figura": {
+   "tipo": "rosa",
+   "p": 5,
+   "q": 1
+  },
+  "arriba": [
+   "cinco pétalos",
+   "sin dibujar ninguno 🌺"
+  ],
+  "cierre": [
+   "Con número impar, n pétalos:",
+   "una **rosa de cinco pétalos**"
+  ],
+  "musica": 16,
+  "semilla": 7,
+  "ig_id": "18040787954890874",
+  "fb_id": "1493733936279835",
+  "th_id": "18150696991596704",
+  "ts": "2026-12-15T23:38:07+00:00"
  }
 ]
