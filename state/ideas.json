@@ -319,7 +319,7 @@
   "formato": "demostracion",
   "idea": "Un polígono de n lados tiene n(n−3)/2 diagonales: cada vértice se une a n−3 vértices no vecinos y cada diagonal se cuenta dos veces (el decágono tiene 35).",
   "creada": "20261019",
-  "usada": null
+  "usada": "2026-12-15T21:14:39+00:00"
  },
  {
   "id": "202610190351-06",

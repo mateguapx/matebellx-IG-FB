@@ -9397,5 +9397,31 @@
   "ig_id": "18420383071090231",
   "fb_id": "1382195514976052_122127683253500466",
   "th_id": "17964040332268173"
+ },
+ {
+  "id": "20261215-2113-t4",
+  "ts": "2026-12-15T21:14:39+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "demostracion",
+  "hook": "historia",
+  "tema_clave": "idea:demostracion",
+  "area": "Un polígono de n lados tiene n(n−3)/2 diagonales: cada vértice se une a n−3 vértices no vecinos y cada diagonal se cuenta dos veces (el decágono tiene 35).",
+  "key": null,
+  "nivel": "general",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202610190351-05",
+  "frase_id": null,
+  "tema": "un polígono de n lados tiene n(n−3)/2 diagonales; el decágono, 35",
+  "titulo": "Un decágono esconde **35** diagonales",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18086377058341573",
+  "fb_id": "1382195514976052_122127701517500466",
+  "th_id": "18089032139563313"
  }
 ]
