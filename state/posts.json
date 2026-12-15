@@ -9345,5 +9345,31 @@
   "ig_id": "17996927550095668",
   "fb_id": "1382195514976052_122127598749500466",
   "th_id": "18192797890415052"
+ },
+ {
+  "id": "20261215-1431-t2",
+  "ts": "2026-12-15T14:32:46+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "identidad",
+  "hook": "pregunta",
+  "tema_clave": "libro:MULTIVARIABLE",
+  "area": "cambio de variables y jacobiano",
+  "key": "MULTIVARIABLE",
+  "nivel": "uni",
+  "fondo": "funciones",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "área de la elipse πab con el cambio de variables x = au, y = bv (jacobiano ab)",
+  "titulo": "¿Sabías que el área de la elipse sale de **estirar** un círculo?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18156315631560411",
+  "fb_id": "1382195514976052_122127637743500466",
+  "th_id": "18072694277790523"
  }
 ]
