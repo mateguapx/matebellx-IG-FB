@@ -162,5 +162,28 @@
   "fb_id": "2354927312015167",
   "th_id": "18139206997875024",
   "ts": "2026-12-16T09:59:54+00:00"
+ },
+ {
+  "fecha": "2026-12-16",
+  "horario": 3,
+  "figura": {
+   "tipo": "tabla",
+   "k": 5,
+   "n": 250
+  },
+  "arriba": [
+   "ya me piqué",
+   "con la del 5 🙃"
+  ],
+  "cierre": [
+   "Ahora tiene cuatro picos:",
+   "una **epicicloide** de 4 cúspides"
+  ],
+  "musica": 28,
+  "semilla": 12,
+  "ig_id": "18021980621955137",
+  "fb_id": "2312831559275482",
+  "th_id": "17906943609378668",
+  "ts": "2026-12-16T14:45:24+00:00"
  }
 ]
