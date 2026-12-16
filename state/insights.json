@@ -1,30 +1,12 @@
 {
  "top": [
   {
-   "titulo": "Un círculo que rueda sobre otro deja esta **flor** de siete lazos",
-   "formato": "curva",
-   "hook": "asombro",
-   "tema": "epitrocoide R = 7, r = 2, d = 4: siete lazos y los epiciclos",
-   "fondo": "rejilla",
-   "score": 3.443,
-   "metricas": {
-    "reach": 31,
-    "shares": 0,
-    "saved": 2,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 53,
-    "likes": 1,
-    "comments": 0
-   }
-  },
-  {
    "titulo": "Un panal es el arte de compartir **paredes** gastando lo mínimo",
    "formato": "naturaleza",
    "hook": "metafora",
    "tema": "teorema del panal de Hales (1999): perímetros de celdas de área 1",
    "fondo": "geometria",
-   "score": 3.249,
+   "score": 3.459,
    "metricas": {
     "reach": 151,
     "shares": 0,
@@ -37,21 +19,39 @@
    }
   },
   {
-   "titulo": "En 1919, Brun probó que esta suma es **finita**, se acaben o no",
-   "formato": "infinito",
-   "hook": "historia",
-   "tema": "constante de Brun (1919): la suma de inversos de primos gemelos converge",
-   "fondo": "fractal",
-   "score": 2.6,
+   "titulo": "Un círculo que rueda sobre otro deja esta **flor** de siete lazos",
+   "formato": "curva",
+   "hook": "asombro",
+   "tema": "epitrocoide R = 7, r = 2, d = 4: siete lazos y los epiciclos",
+   "fondo": "rejilla",
+   "score": 3.435,
    "metricas": {
-    "reach": 5275,
-    "shares": 7,
-    "saved": 31,
-    "follows": 11,
-    "profile_visits": 19,
-    "views": 14448,
-    "likes": 182,
+    "reach": 31,
+    "shares": 0,
+    "saved": 2,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 53,
+    "likes": 1,
     "comments": 0
+   }
+  },
+  {
+   "titulo": "No existe un infinito más grande: siempre hay **otro** mayor",
+   "formato": "infinito",
+   "hook": "dato_preciso",
+   "tema": "teorema de Cantor: el conjunto potencia siempre es mayor (escalera de infinitos)",
+   "fondo": "fractal",
+   "score": 2.956,
+   "metricas": {
+    "reach": 5786,
+    "shares": 59,
+    "saved": 50,
+    "follows": 17,
+    "profile_visits": 25,
+    "views": 14730,
+    "likes": 410,
+    "comments": 5
    }
   }
  ],
@@ -62,34 +62,34 @@
    "hook": "pregunta",
    "tema": "leyes de Plateau: películas de jabón de tres en tres a 120°",
    "fondo": "espiral",
-   "score": 0.439,
+   "score": 0.44,
    "metricas": {
-    "reach": 36,
+    "reach": 38,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 65,
+    "views": 71,
     "likes": 1,
     "comments": 0
    }
   },
   {
-   "titulo": "Abel vivió 26 años y le bastaron para cerrar un problema de **siglos**",
-   "formato": "historia",
-   "hook": "historia",
-   "tema": "Abel y la ecuación de quinto grado (1824)",
-   "fondo": "funciones",
-   "score": 0.365,
+   "titulo": "¿Sabías que el producto de estos tres cosenos es **justo** $\\frac18$?",
+   "formato": "demostracion",
+   "hook": "pregunta",
+   "tema": "cos 20° · cos 40° · cos 80° = 1/8 (ley de Morrie)",
+   "fondo": "trig",
+   "score": 0.438,
    "metricas": {
-    "reach": 29,
+    "reach": 19,
     "shares": 0,
     "saved": 0,
     "follows": 0,
-    "profile_visits": 0,
-    "views": 57,
-    "likes": 0,
-    "comments": 0
+    "profile_visits": 1,
+    "views": 45,
+    "likes": 1,
+    "comments": 1
    }
   },
   {
@@ -98,14 +98,14 @@
    "hook": "pregunta",
    "tema": "criterio de divisibilidad entre 9 con 7245",
    "fondo": "formulas",
-   "score": 0.349,
+   "score": 0.307,
    "metricas": {
     "reach": 24,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 49,
+    "views": 50,
     "likes": 2,
     "comments": 0
    }
