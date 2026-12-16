@@ -9476,5 +9476,31 @@
   "ig_id": "18019365686988109",
   "fb_id": "1382195514976052_122127764163500466",
   "th_id": "18020990888977796"
+ },
+ {
+  "id": "20261216-0853-t2",
+  "ts": "2026-12-16T08:54:03+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "curva",
+  "hook": "asombro",
+  "tema_clave": "curva:julia",
+  "area": "conjunto de Julia z → z² + c con c = c_re + i·c_im",
+  "key": "LINEAL",
+  "nivel": "uni",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": "julia",
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "conjunto de Julia c = 0.28 + 0.53i: conexo porque c está en Mandelbrot",
+  "titulo": "Si $c$ está en Mandelbrot, este fractal es de **una** sola pieza",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18122732554797980",
+  "fb_id": "1382195514976052_122127774675500466",
+  "th_id": "17969267925231775"
  }
 ]
