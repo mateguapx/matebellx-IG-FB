@@ -9450,5 +9450,31 @@
   "ig_id": "18086377058341573",
   "fb_id": "1382195514976052_122127701517500466",
   "th_id": "18089032139563313"
+ },
+ {
+  "id": "20261216-0715-t1",
+  "ts": "2026-12-16T07:16:05+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "frase",
+  "hook": "asombro",
+  "tema_clave": "frase:Gottfried Leibniz",
+  "area": "La música es un ejercicio oculto de aritmética del alma, que no sabe que está contando.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "ondas",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": "leibniz-musica",
+  "tema": "frase de Gottfried Leibniz",
+  "titulo": "La música es un ejercicio oculto de aritmética del alma, que no sabe que está contando.",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18019365686988109",
+  "fb_id": "1382195514976052_122127764163500466",
+  "th_id": "18020990888977796"
  }
 ]
