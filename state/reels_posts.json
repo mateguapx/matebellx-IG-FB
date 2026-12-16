@@ -139,5 +139,28 @@
   "fb_id": "1019627270708507",
   "th_id": "18117587609062372",
   "ts": "2026-12-16T08:10:43+00:00"
+ },
+ {
+  "fecha": "2026-12-14",
+  "horario": 2,
+  "figura": {
+   "tipo": "girasol",
+   "n": 700,
+   "angulo": 137.508
+  },
+  "arriba": [
+   "el girasol",
+   "sabe matemáticas 🌻"
+  ],
+  "cierre": [
+   "El ángulo de oro las acomoda",
+   "en **espirales**"
+  ],
+  "musica": 20,
+  "semilla": 9,
+  "ig_id": "18136432321771544",
+  "fb_id": "2354927312015167",
+  "th_id": "18139206997875024",
+  "ts": "2026-12-16T09:59:54+00:00"
  }
 ]
