@@ -9603,5 +9603,31 @@
   "ig_id": "17998277550118867",
   "fb_id": "1382195514976052_122127813825500466",
   "th_id": "18153531874568049"
+ },
+ {
+  "id": "20261216-2227-t1",
+  "ts": "2026-12-16T22:28:06+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "naturaleza",
+  "hook": "dato_preciso",
+  "tema_clave": "idea:naturaleza",
+  "area": "Crecimiento logístico (Verhulst, 1838): una población con recursos limitados sigue una curva en S y crece más rápido justo al llegar a la mitad de su capacidad.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202612070350-18",
+  "frase_id": null,
+  "tema": "crecimiento logístico de Verhulst (1838): ritmo máximo en P = K/2",
+  "titulo": "Una población crece más rápido **justo** a la mitad de su límite",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18123047908791270",
+  "fb_id": "1382195514976052_122127896571500466",
+  "th_id": "17983862715153517"
  }
 ]
