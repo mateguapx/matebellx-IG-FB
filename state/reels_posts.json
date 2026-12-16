@@ -185,5 +185,28 @@
   "fb_id": "2312831559275482",
   "th_id": "17906943609378668",
   "ts": "2026-12-16T14:45:24+00:00"
+ },
+ {
+  "fecha": "2026-12-16",
+  "horario": 1,
+  "figura": {
+   "tipo": "girasol",
+   "n": 700,
+   "angulo": 137.0
+  },
+  "arriba": [
+   "si mueves el ángulo",
+   "medio grado… 😬"
+  ],
+  "cierre": [
+   "Se pierde el acomodo perfecto:",
+   "el **ángulo de oro** es único"
+  ],
+  "musica": 22,
+  "semilla": 9,
+  "ig_id": "18142903525635609",
+  "fb_id": "1848132223154714",
+  "th_id": "18028577654865035",
+  "ts": "2026-12-16T23:33:07+00:00"
  }
 ]
