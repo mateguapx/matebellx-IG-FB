@@ -9528,5 +9528,31 @@
   "ig_id": "18124325524975446",
   "fb_id": "1382195514976052_122127796041500466",
   "th_id": "18165235057459115"
+ },
+ {
+  "id": "20261216-1312-t4",
+  "ts": "2026-12-16T13:13:18+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "demostracion",
+  "hook": "asombro",
+  "tema_clave": "los ángulos de un triángulo suman 180°",
+  "area": "los ángulos de un triángulo suman 180°",
+  "key": null,
+  "nivel": "general",
+  "fondo": "espiral",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "los ángulos de un triángulo suman 180° con una paralela (Euclides I.32)",
+  "titulo": "Una sola paralela basta para que todo triángulo sume **180°**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17998277550118867",
+  "fb_id": "1382195514976052_122127813825500466",
+  "th_id": "18153531874568049"
  }
 ]
