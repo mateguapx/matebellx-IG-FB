@@ -1,12 +1,30 @@
 {
  "top": [
   {
+   "titulo": "Un círculo que rueda sobre otro deja esta **flor** de siete lazos",
+   "formato": "curva",
+   "hook": "asombro",
+   "tema": "epitrocoide R = 7, r = 2, d = 4: siete lazos y los epiciclos",
+   "fondo": "rejilla",
+   "score": 3.443,
+   "metricas": {
+    "reach": 31,
+    "shares": 0,
+    "saved": 2,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 53,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
    "titulo": "Un panal es el arte de compartir **paredes** gastando lo mínimo",
    "formato": "naturaleza",
    "hook": "metafora",
    "tema": "teorema del panal de Hales (1999): perímetros de celdas de área 1",
    "fondo": "geometria",
-   "score": 3.935,
+   "score": 3.249,
    "metricas": {
     "reach": 151,
     "shares": 0,
@@ -19,58 +37,40 @@
    }
   },
   {
-   "titulo": "Una **mariposa** entera cabe en una sola ecuación polar",
-   "formato": "curva",
-   "hook": "asombro",
-   "tema": "la mariposa de Temple Fay (1989)",
-   "fondo": "formulas",
-   "score": 3.492,
+   "titulo": "En 1919, Brun probó que esta suma es **finita**, se acaben o no",
+   "formato": "infinito",
+   "hook": "historia",
+   "tema": "constante de Brun (1919): la suma de inversos de primos gemelos converge",
+   "fondo": "fractal",
+   "score": 2.6,
    "metricas": {
-    "reach": 32,
-    "shares": 0,
-    "saved": 1,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 70,
-    "likes": 1,
-    "comments": 0
-   }
-  },
-  {
-   "titulo": "Un círculo que rueda sobre otro deja esta **flor** de siete lazos",
-   "formato": "curva",
-   "hook": "asombro",
-   "tema": "epitrocoide R = 7, r = 2, d = 4: siete lazos y los epiciclos",
-   "fondo": "rejilla",
-   "score": 3.477,
-   "metricas": {
-    "reach": 31,
-    "shares": 0,
-    "saved": 2,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 53,
-    "likes": 1,
+    "reach": 5275,
+    "shares": 7,
+    "saved": 31,
+    "follows": 11,
+    "profile_visits": 19,
+    "views": 14448,
+    "likes": 182,
     "comments": 0
    }
   }
  ],
  "bottom": [
   {
-   "titulo": "Escalonar una matriz deja **huellas**, y esas huellas forman $L$",
-   "formato": "demostracion",
-   "hook": "metafora",
-   "tema": "eliminación gaussiana como factorización A = LU",
-   "fondo": "geometria",
-   "score": 0.387,
+   "titulo": "¿Sabías que en la espuma las películas se unen de **tres** en tres?",
+   "formato": "naturaleza",
+   "hook": "pregunta",
+   "tema": "leyes de Plateau: películas de jabón de tres en tres a 120°",
+   "fondo": "espiral",
+   "score": 0.439,
    "metricas": {
-    "reach": 20,
+    "reach": 36,
     "shares": 0,
     "saved": 0,
     "follows": 0,
-    "profile_visits": 1,
-    "views": 45,
-    "likes": 0,
+    "profile_visits": 0,
+    "views": 65,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -80,7 +80,7 @@
    "hook": "historia",
    "tema": "Abel y la ecuación de quinto grado (1824)",
    "fondo": "funciones",
-   "score": 0.382,
+   "score": 0.365,
    "metricas": {
     "reach": 29,
     "shares": 0,
@@ -93,20 +93,20 @@
    }
   },
   {
-   "titulo": "En 1619, Kepler encontró la regla que **todos** los planetas obedecen",
-   "formato": "naturaleza",
-   "hook": "historia",
-   "tema": "tercera ley de Kepler (1619): T² = a³ en años y UA",
-   "fondo": "lissajous",
-   "score": 0.275,
+   "titulo": "¿Sabías que las cifras de un número **delatan** si es múltiplo de 9?",
+   "formato": "demostracion",
+   "hook": "pregunta",
+   "tema": "criterio de divisibilidad entre 9 con 7245",
+   "fondo": "formulas",
+   "score": 0.349,
    "metricas": {
-    "reach": 12,
+    "reach": 24,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 27,
-    "likes": 1,
+    "views": 49,
+    "likes": 2,
     "comments": 0
    }
   }
