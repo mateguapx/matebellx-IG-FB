@@ -9502,5 +9502,31 @@
   "ig_id": "18122732554797980",
   "fb_id": "1382195514976052_122127774675500466",
   "th_id": "17969267925231775"
+ },
+ {
+  "id": "20261216-1124-t3",
+  "ts": "2026-12-16T11:25:49+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "pregunta",
+  "tema_clave": "curva:campana",
+  "area": "campana de Gauss (distribución normal)",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explorar",
+  "curva_tipo": "campana",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "regla 68-95-99.7 de la campana de Gauss",
+  "titulo": "¿Sabías que entre −2 y 2 queda el **95.45 %** de esta campana?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18124325524975446",
+  "fb_id": "1382195514976052_122127796041500466",
+  "th_id": "18165235057459115"
  }
 ]
