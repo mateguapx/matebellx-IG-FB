@@ -9761,5 +9761,31 @@
   "ig_id": "18137167654705603",
   "fb_id": "1382195514976052_122128124127500466",
   "th_id": "17907136188376629"
+ },
+ {
+  "id": "20261217-2238-t2",
+  "ts": "2026-12-17T22:39:15+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "curva",
+  "hook": "pregunta",
+  "tema_clave": "curva:mariposa",
+  "area": "mariposa de Fay r = e^(sen θ) − 2cos 4θ + sen⁵((2θ − π)/24)",
+  "key": "ALGEBRA",
+  "nivel": "bach",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": "mariposa",
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "e^(sen θ) hace más grandes las alas de arriba de la mariposa de Fay",
+  "titulo": "¿Sabías que $e^{\\sin\\theta}$ hace más **grandes** las alas de arriba?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18044500136836308",
+  "fb_id": "1382195514976052_122128150761500466",
+  "th_id": "17917828710487809"
  }
 ]
