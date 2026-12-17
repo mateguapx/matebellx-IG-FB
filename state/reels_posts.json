@@ -208,5 +208,30 @@
   "fb_id": "1848132223154714",
   "th_id": "18028577654865035",
   "ts": "2026-12-16T23:33:07+00:00"
+ },
+ {
+  "fecha": "2026-12-16",
+  "horario": 2,
+  "figura": {
+   "tipo": "espirografo",
+   "R": 4,
+   "r": 1,
+   "d": 1,
+   "modo": "hipo"
+  },
+  "arriba": [
+   "una moneda rodando",
+   "dentro de otra 🪙"
+  ],
+  "cierre": [
+   "Un punto del borde dibuja",
+   "una **astroide**"
+  ],
+  "musica": 5,
+  "semilla": 14,
+  "ig_id": "18105474305430758",
+  "fb_id": "1196628822692031",
+  "th_id": "18138767518678609",
+  "ts": "2026-12-17T02:42:57+00:00"
  }
 ]
