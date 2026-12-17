@@ -1,21 +1,21 @@
 {
  "top": [
   {
-   "titulo": "Un panal es el arte de compartir **paredes** gastando lo mínimo",
-   "formato": "naturaleza",
-   "hook": "metafora",
-   "tema": "teorema del panal de Hales (1999): perímetros de celdas de área 1",
-   "fondo": "geometria",
+   "titulo": "La función $x^x$ toca fondo **exactamente** en $x=1/e$",
+   "formato": "identidad",
+   "hook": "asombro",
+   "tema": "mínimo de x^x en x = 1/e con la regla de la cadena",
+   "fondo": "funciones",
    "score": 3.459,
    "metricas": {
-    "reach": 151,
+    "reach": 42,
     "shares": 0,
-    "saved": 2,
+    "saved": 1,
     "follows": 0,
     "profile_visits": 0,
-    "views": 260,
-    "likes": 13,
-    "comments": 0
+    "views": 93,
+    "likes": 6,
+    "comments": 3
    }
   },
   {
@@ -37,32 +37,50 @@
    }
   },
   {
-   "titulo": "No existe un infinito más grande: siempre hay **otro** mayor",
+   "titulo": "Una curva sin saltos que cambia de opinión en **cada** punto",
    "formato": "infinito",
-   "hook": "dato_preciso",
-   "tema": "teorema de Cantor: el conjunto potencia siempre es mayor (escalera de infinitos)",
-   "fondo": "fractal",
-   "score": 2.956,
+   "hook": "metafora",
+   "tema": "función de Weierstrass (1872): continua sin derivada en ningún punto",
+   "fondo": "lissajous",
+   "score": 3.356,
    "metricas": {
-    "reach": 5786,
-    "shares": 59,
-    "saved": 50,
-    "follows": 17,
-    "profile_visits": 25,
-    "views": 14730,
-    "likes": 410,
-    "comments": 5
+    "reach": 28,
+    "shares": 2,
+    "saved": 0,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 68,
+    "likes": 4,
+    "comments": 0
    }
   }
  ],
  "bottom": [
+  {
+   "titulo": "¿Sabías que el último término **separa** las líneas de esta mariposa?",
+   "formato": "curva",
+   "hook": "pregunta",
+   "tema": "el último término de la mariposa de Fay separa sus vueltas",
+   "fondo": "geometria",
+   "score": 0.446,
+   "metricas": {
+    "reach": 28,
+    "shares": 0,
+    "saved": 0,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 59,
+    "likes": 0,
+    "comments": 0
+   }
+  },
   {
    "titulo": "¿Sabías que en la espuma las películas se unen de **tres** en tres?",
    "formato": "naturaleza",
    "hook": "pregunta",
    "tema": "leyes de Plateau: películas de jabón de tres en tres a 120°",
    "fondo": "espiral",
-   "score": 0.44,
+   "score": 0.431,
    "metricas": {
     "reach": 38,
     "shares": 0,
@@ -75,30 +93,12 @@
    }
   },
   {
-   "titulo": "¿Sabías que el producto de estos tres cosenos es **justo** $\\frac18$?",
-   "formato": "demostracion",
-   "hook": "pregunta",
-   "tema": "cos 20° · cos 40° · cos 80° = 1/8 (ley de Morrie)",
-   "fondo": "trig",
-   "score": 0.438,
-   "metricas": {
-    "reach": 19,
-    "shares": 0,
-    "saved": 0,
-    "follows": 0,
-    "profile_visits": 1,
-    "views": 45,
-    "likes": 1,
-    "comments": 1
-   }
-  },
-  {
    "titulo": "¿Sabías que las cifras de un número **delatan** si es múltiplo de 9?",
    "formato": "demostracion",
    "hook": "pregunta",
    "tema": "criterio de divisibilidad entre 9 con 7245",
    "fondo": "formulas",
-   "score": 0.307,
+   "score": 0.301,
    "metricas": {
     "reach": 24,
     "shares": 0,
