@@ -9735,5 +9735,31 @@
   "ig_id": "18150504259595923",
   "fb_id": "1382195514976052_122128011783500466",
   "th_id": "17985857115149358"
+ },
+ {
+  "id": "20261217-1928-t1",
+  "ts": "2026-12-17T19:29:49+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "infinito",
+  "hook": "dato_preciso",
+  "tema_clave": "la paradoja de Zenón",
+  "area": "la paradoja de Zenón",
+  "key": null,
+  "nivel": "general",
+  "fondo": "fractal",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "la flecha de Zenón y la velocidad instantánea como límite",
+  "titulo": "Zenón dijo que una flecha en vuelo está **quieta** en cada instante",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18137167654705603",
+  "fb_id": "1382195514976052_122128124127500466",
+  "th_id": "17907136188376629"
  }
 ]
