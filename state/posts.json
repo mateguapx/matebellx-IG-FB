@@ -9681,5 +9681,31 @@
   "ig_id": "18100315892679136",
   "fb_id": "1382195514976052_122127992739500466",
   "th_id": "18067325489801896"
+ },
+ {
+  "id": "20261217-0804-t4",
+  "ts": "2026-12-17T08:05:40+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "frase",
+  "hook": "asombro",
+  "tema_clave": "frase:Bertrand Russell",
+  "area": "Las matemáticas, vistas correctamente, poseen no solo verdad, sino belleza suprema: una belleza fría y austera, como la de una escultura.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "geometria",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": "russell-belleza",
+  "tema": "frase de Bertrand Russell",
+  "titulo": "Las matemáticas, vistas correctamente, poseen no solo verdad, sino belleza suprema: una belleza fría y austera, como la de una escultura.",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18150504259595923",
+  "fb_id": "1382195514976052_122128011783500466",
+  "th_id": "17985857115149358"
  }
 ]
