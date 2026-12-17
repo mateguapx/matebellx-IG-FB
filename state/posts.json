@@ -9629,5 +9629,31 @@
   "ig_id": "18123047908791270",
   "fb_id": "1382195514976052_122127896571500466",
   "th_id": "17983862715153517"
+ },
+ {
+  "id": "20261217-0043-t2",
+  "ts": "2026-12-17T00:43:58+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "demostracion",
+  "hook": "metafora",
+  "tema_clave": "libro:CALCULO",
+  "area": "épsilon-delta",
+  "key": "CALCULO",
+  "nivel": "uni",
+  "fondo": "funciones",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "épsilon-delta como desafío: lím (3x + 1) = 7 en x = 2 con δ = ε/3",
+  "titulo": "Un límite es un **desafío**: tú das el error, yo respondo con $\\delta$",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18112340120202197",
+  "fb_id": "1382195514976052_122127910323500466",
+  "th_id": "18152646616584232"
  }
 ]
