@@ -9655,5 +9655,31 @@
   "ig_id": "18112340120202197",
   "fb_id": "1382195514976052_122127910323500466",
   "th_id": "18152646616584232"
+ },
+ {
+  "id": "20261217-0510-t3",
+  "ts": "2026-12-17T05:12:07+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "pregunta",
+  "tema_clave": "curva:rosa",
+  "area": "rosa polar r = cos(kθ); k entero da k pétalos si es impar y 2k si es par; k fraccionario da rosas entrelazadas",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": "rosa",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "Guido Grandi bautizó las rosas polares como rodoneas (1728); r = cos 3θ",
+  "titulo": "¿Sabías que un monje llamó a estas curvas **rodoneas**, por las rosas?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18100315892679136",
+  "fb_id": "1382195514976052_122127992739500466",
+  "th_id": "18067325489801896"
  }
 ]
