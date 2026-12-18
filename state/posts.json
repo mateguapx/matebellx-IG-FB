@@ -9787,5 +9787,31 @@
   "ig_id": "18044500136836308",
   "fb_id": "1382195514976052_122128150761500466",
   "th_id": "17917828710487809"
+ },
+ {
+  "id": "20261218-0438-t3",
+  "ts": "2026-12-18T04:39:26+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "asombro",
+  "tema_clave": "curva:campana",
+  "area": "campana de Gauss (distribución normal)",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": "campana",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "puntos de inflexión de la campana de Gauss en x = ±1",
+  "titulo": "La campana cambia de curvatura **justo** a una desviación del centro",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18114360173213034",
+  "fb_id": "1382195514976052_122128184805500466",
+  "th_id": "18152456593493919"
  }
 ]
