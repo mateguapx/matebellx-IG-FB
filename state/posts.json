@@ -9813,5 +9813,31 @@
   "ig_id": "18114360173213034",
   "fb_id": "1382195514976052_122128184805500466",
   "th_id": "18152456593493919"
+ },
+ {
+  "id": "20261218-0745-t4",
+  "ts": "2026-12-18T07:46:16+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "historia",
+  "hook": "historia",
+  "tema_clave": "Maryam Mirzakhani",
+  "area": "Maryam Mirzakhani",
+  "key": null,
+  "nivel": "general",
+  "fondo": "lissajous",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": "Bellxs de la historia",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "Mirzakhani soñaba de niña con ser escritora; Medalla Fields 2014",
+  "titulo": "De niña, Maryam Mirzakhani soñaba con ser **escritora**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18140468656755506",
+  "fb_id": "1382195514976052_122128203237500466",
+  "th_id": "18113448380308329"
  }
 ]
