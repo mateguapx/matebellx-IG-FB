@@ -1,38 +1,20 @@
 {
  "top": [
   {
-   "titulo": "La función $x^x$ toca fondo **exactamente** en $x=1/e$",
-   "formato": "identidad",
+   "titulo": "Ahora mismo, dos puntos **opuestos** de la Tierra sienten lo mismo",
+   "formato": "naturaleza",
    "hook": "asombro",
-   "tema": "mínimo de x^x en x = 1/e con la regla de la cadena",
-   "fondo": "funciones",
-   "score": 3.459,
+   "tema": "Borsuk-Ulam: dos puntos opuestos de la Tierra con igual temperatura y presión",
+   "fondo": "geometria",
+   "score": 3.613,
    "metricas": {
-    "reach": 42,
+    "reach": 46,
     "shares": 0,
     "saved": 1,
     "follows": 0,
     "profile_visits": 0,
-    "views": 93,
+    "views": 96,
     "likes": 6,
-    "comments": 3
-   }
-  },
-  {
-   "titulo": "Un círculo que rueda sobre otro deja esta **flor** de siete lazos",
-   "formato": "curva",
-   "hook": "asombro",
-   "tema": "epitrocoide R = 7, r = 2, d = 4: siete lazos y los epiciclos",
-   "fondo": "rejilla",
-   "score": 3.435,
-   "metricas": {
-    "reach": 31,
-    "shares": 0,
-    "saved": 2,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 53,
-    "likes": 1,
     "comments": 0
    }
   },
@@ -42,7 +24,7 @@
    "hook": "metafora",
    "tema": "función de Weierstrass (1872): continua sin derivada en ningún punto",
    "fondo": "lissajous",
-   "score": 3.356,
+   "score": 3.373,
    "metricas": {
     "reach": 28,
     "shares": 2,
@@ -53,52 +35,34 @@
     "likes": 4,
     "comments": 0
    }
+  },
+  {
+   "titulo": "No existe un infinito más grande: siempre hay **otro** mayor",
+   "formato": "infinito",
+   "hook": "dato_preciso",
+   "tema": "teorema de Cantor: el conjunto potencia siempre es mayor (escalera de infinitos)",
+   "fondo": "fractal",
+   "score": 2.915,
+   "metricas": {
+    "reach": 6491,
+    "shares": 60,
+    "saved": 56,
+    "follows": 18,
+    "profile_visits": 29,
+    "views": 16947,
+    "likes": 465,
+    "comments": 5
+   }
   }
  ],
  "bottom": [
-  {
-   "titulo": "¿Sabías que el último término **separa** las líneas de esta mariposa?",
-   "formato": "curva",
-   "hook": "pregunta",
-   "tema": "el último término de la mariposa de Fay separa sus vueltas",
-   "fondo": "geometria",
-   "score": 0.446,
-   "metricas": {
-    "reach": 28,
-    "shares": 0,
-    "saved": 0,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 59,
-    "likes": 0,
-    "comments": 0
-   }
-  },
-  {
-   "titulo": "¿Sabías que en la espuma las películas se unen de **tres** en tres?",
-   "formato": "naturaleza",
-   "hook": "pregunta",
-   "tema": "leyes de Plateau: películas de jabón de tres en tres a 120°",
-   "fondo": "espiral",
-   "score": 0.431,
-   "metricas": {
-    "reach": 38,
-    "shares": 0,
-    "saved": 0,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 71,
-    "likes": 1,
-    "comments": 0
-   }
-  },
   {
    "titulo": "¿Sabías que las cifras de un número **delatan** si es múltiplo de 9?",
    "formato": "demostracion",
    "hook": "pregunta",
    "tema": "criterio de divisibilidad entre 9 con 7245",
    "fondo": "formulas",
-   "score": 0.301,
+   "score": 0.313,
    "metricas": {
     "reach": 24,
     "shares": 0,
@@ -107,6 +71,42 @@
     "profile_visits": 0,
     "views": 50,
     "likes": 2,
+    "comments": 0
+   }
+  },
+  {
+   "titulo": "Un decágono esconde **35** diagonales",
+   "formato": "demostracion",
+   "hook": "historia",
+   "tema": "un polígono de n lados tiene n(n−3)/2 diagonales; el decágono, 35",
+   "fondo": "geometria",
+   "score": 0.286,
+   "metricas": {
+    "reach": 22,
+    "shares": 0,
+    "saved": 0,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 52,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "titulo": "Esta espiral es una **traductora**: convierte girar en avanzar",
+   "formato": "curva",
+   "hook": "metafora",
+   "tema": "la espiral de Arquímedes convierte giro uniforme en avance uniforme: la leva de corazón",
+   "fondo": "geometria",
+   "score": 0.208,
+   "metricas": {
+    "reach": 10,
+    "shares": 0,
+    "saved": 0,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 19,
+    "likes": 0,
     "comments": 0
    }
   }
