@@ -303,5 +303,28 @@
   "fb_id": "3768694196615559",
   "th_id": "18660932299018063",
   "ts": "2026-12-18T01:42:09+00:00"
+ },
+ {
+  "fecha": "2026-12-17",
+  "horario": 3,
+  "figura": {
+   "tipo": "girasol",
+   "n": 600,
+   "angulo": 90.0
+  },
+  "arriba": [
+   "¿por qué 137.5°",
+   "y no 90°? 🤔"
+  ],
+  "cierre": [
+   "Salen 4 rayos y huecos enormes:",
+   "por eso existe el **ángulo de oro**"
+  ],
+  "musica": 24,
+  "semilla": 9,
+  "ig_id": "18138248683811200",
+  "fb_id": "1186927403914051",
+  "th_id": "17918477580287387",
+  "ts": "2026-12-18T09:59:48+00:00"
  }
 ]
