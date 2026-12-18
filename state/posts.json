@@ -9915,5 +9915,31 @@
   "ig_id": "18140468656755506",
   "fb_id": "1382195514976052_122128203237500466",
   "th_id": "18113448380308329"
+ },
+ {
+  "id": "20261218-1923-t1",
+  "ts": "2026-12-18T19:24:27+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "naturaleza",
+  "hook": "pregunta",
+  "tema_clave": "el ángulo áureo en las plantas",
+  "area": "el ángulo áureo en las plantas",
+  "key": null,
+  "nivel": "general",
+  "fondo": "trig",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "el ángulo áureo 137.5° entre hojas sucesivas (filotaxis)",
+  "titulo": "¿Sabías que muchas plantas giran **137.5°** de una hoja a otra?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18006810708009768",
+  "fb_id": "1382195514976052_122128325463500466",
+  "th_id": "17972022417233931"
  }
 ]
