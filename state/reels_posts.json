@@ -326,5 +326,30 @@
   "fb_id": "1186927403914051",
   "th_id": "17918477580287387",
   "ts": "2026-12-18T09:59:48+00:00"
+ },
+ {
+  "fecha": "2026-12-18",
+  "horario": 1,
+  "figura": {
+   "tipo": "espirografo",
+   "R": 7,
+   "r": 4,
+   "d": 6,
+   "modo": "hipo"
+  },
+  "arriba": [
+   "un espirógrafo",
+   "sin espirógrafo 🎨"
+  ],
+  "cierre": [
+   "Su trazo tiene nombre:",
+   "**hipotrocoide**"
+  ],
+  "musica": 2,
+  "semilla": 14,
+  "ig_id": "17961769164286072",
+  "fb_id": "1818086645914095",
+  "th_id": "17970829613985309",
+  "ts": "2026-12-18T21:18:49+00:00"
  }
 ]
