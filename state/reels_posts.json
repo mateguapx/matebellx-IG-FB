@@ -280,5 +280,28 @@
   "fb_id": "1190195157089993",
   "th_id": "18126554252055812",
   "ts": "2026-12-17T21:28:03+00:00"
+ },
+ {
+  "fecha": "2026-12-17",
+  "horario": 2,
+  "figura": {
+   "tipo": "rosa",
+   "p": 7,
+   "q": 2
+  },
+  "arriba": [
+   "una flor",
+   "con 14 pétalos 🌼"
+  ],
+  "cierre": [
+   "Tarda dos vueltas en cerrarse:",
+   "una **rosa de 14 pétalos**"
+  ],
+  "musica": 18,
+  "semilla": 7,
+  "ig_id": "18032966276869036",
+  "fb_id": "3768694196615559",
+  "th_id": "18660932299018063",
+  "ts": "2026-12-18T01:42:09+00:00"
  }
 ]
