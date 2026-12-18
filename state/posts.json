@@ -9941,5 +9941,31 @@
   "ig_id": "18006810708009768",
   "fb_id": "1382195514976052_122128325463500466",
   "th_id": "17972022417233931"
+ },
+ {
+  "id": "20261218-2234-t2",
+  "ts": "2026-12-18T22:35:53+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "curva",
+  "hook": "asombro",
+  "tema_clave": "curva:fourier",
+  "area": "sumas parciales de Fourier de la onda cuadrada con n términos",
+  "key": "PROBABILIDAD",
+  "nivel": "bach",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": "fourier",
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "la onda cuadrada solo usa senos de frecuencia impar (n = 5)",
+  "titulo": "Para dibujar un escalón, Fourier solo necesita los senos **impares**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18084084086407438",
+  "fb_id": "1382195514976052_122128347501500466",
+  "th_id": "18580657939077159"
  }
 ]
