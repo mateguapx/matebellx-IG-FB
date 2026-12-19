@@ -374,5 +374,29 @@
   "fb_id": "4680842835520520",
   "th_id": "18066893495717223",
   "ts": "2026-12-19T01:32:04+00:00"
+ },
+ {
+  "fecha": "2026-12-18",
+  "horario": 3,
+  "figura": {
+   "tipo": "lissajous",
+   "a": 1,
+   "b": 2,
+   "fase": 0.5
+  },
+  "arriba": [
+   "el infinito",
+   "sale de dos ondas ♾️"
+  ],
+  "cierre": [
+   "Así se ve el ocho acostado:",
+   "una **curva de Lissajous**"
+  ],
+  "musica": 29,
+  "semilla": 8,
+  "ig_id": "18130573667052533",
+  "fb_id": "1796996188028152",
+  "th_id": "18094310807261633",
+  "ts": "2026-12-19T09:35:04+00:00"
  }
 ]
