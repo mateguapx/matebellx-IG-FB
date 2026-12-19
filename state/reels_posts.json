@@ -398,5 +398,28 @@
   "fb_id": "1796996188028152",
   "th_id": "18094310807261633",
   "ts": "2026-12-19T09:35:04+00:00"
+ },
+ {
+  "fecha": "2026-12-19",
+  "horario": 1,
+  "figura": {
+   "tipo": "rosa",
+   "p": 3,
+   "q": 1
+  },
+  "arriba": [
+   "un trébol",
+   "hecho con un coseno ☘️"
+  ],
+  "cierre": [
+   "Tres pétalos exactos:",
+   "la **rosa de tres pétalos**"
+  ],
+  "musica": 1,
+  "semilla": 7,
+  "ig_id": "18143954185734279",
+  "fb_id": "1749534303561696",
+  "th_id": "18129918577934396",
+  "ts": "2026-12-19T20:28:20+00:00"
  }
 ]
