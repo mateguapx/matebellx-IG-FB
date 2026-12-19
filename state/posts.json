@@ -9993,5 +9993,31 @@
   "ig_id": "18127154368944500",
   "fb_id": "1382195514976052_122128398177500466",
   "th_id": "18116450081126193"
+ },
+ {
+  "id": "20261219-0729-t4",
+  "ts": "2026-12-19T07:30:11+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "naturaleza",
+  "hook": "dato_preciso",
+  "tema_clave": "idea:naturaleza",
+  "area": "Ley del inverso del cuadrado: al duplicar la distancia a una vela, su luz se reparte en una esfera 4 veces mayor (4πr²) y llega 4 veces más débil.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202612070350-16",
+  "frase_id": null,
+  "tema": "ley del inverso del cuadrado: a doble distancia, un cuarto de luz",
+  "titulo": "A doble distancia, una vela no brilla la mitad: brilla **un cuarto**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18122497990826157",
+  "fb_id": "1382195514976052_122128418547500466",
+  "th_id": "18145948177625783"
  }
 ]
