@@ -10071,5 +10071,31 @@
   "ig_id": "18122497990826157",
   "fb_id": "1382195514976052_122128418547500466",
   "th_id": "18145948177625783"
+ },
+ {
+  "id": "20261219-1858-t1",
+  "ts": "2026-12-19T18:59:19+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "naturaleza",
+  "hook": "historia",
+  "tema_clave": "ondas, sonido y series de Fourier",
+  "area": "ondas, sonido y series de Fourier",
+  "key": null,
+  "nivel": "general",
+  "fondo": "espiral",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "Fourier descubrió sus series estudiando el calor (1807), no el sonido",
+  "titulo": "Fourier estudiaba el **calor**, no la música, cuando halló estas sumas",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17998259718076041",
+  "fb_id": "1382195514976052_122128530411500466",
+  "th_id": "18124294504758187"
  }
 ]
