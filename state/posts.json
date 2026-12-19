@@ -10097,5 +10097,31 @@
   "ig_id": "17998259718076041",
   "fb_id": "1382195514976052_122128530411500466",
   "th_id": "18124294504758187"
+ },
+ {
+  "id": "20261219-2149-t2",
+  "ts": "2026-12-19T21:50:31+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "demostracion",
+  "hook": "historia",
+  "tema_clave": "libro:PROBABILIDAD",
+  "area": "variables aleatorias",
+  "key": "PROBABILIDAD",
+  "nivel": "bach",
+  "fondo": "probabilidad",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "Huygens (1657) y el valor esperado: un dado promedia 3.5 y dos dados 7",
+  "titulo": "En 1657, Huygens calculó cuánto vale **esperar** en un juego de azar",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18145762249633695",
+  "fb_id": "1382195514976052_122128551081500466",
+  "th_id": "17961205938300365"
  }
 ]
