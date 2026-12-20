@@ -1,0 +1,27 @@
+{
+ "fecha": "2026-12-21",
+ "horario": 3,
+ "figura": {
+  "tipo": "lissajous",
+  "a": 5,
+  "b": 3,
+  "fase": 0.5
+ },
+ "arriba": [
+  "dos ondas",
+  "hicieron este nudo 🪢"
+ ],
+ "explicacion": [
+  "Una oscila 5 veces, otra 3",
+  "x = cos 5t,   y = sin 3t"
+ ],
+ "cierre": [
+  "Un solo trazo que se cruza:",
+  "una **curva de Lissajous**"
+ ],
+ "caption": "Parece un nudo, pero es un solo trazo que regresa a donde empezó. 🪢\nMándaselo a quien siempre enreda los audífonos.\n\n#matematicas #matebellx #arte",
+ "threads": "Parece un nudo, pero es un solo trazo: una onda va 5 veces y la otra 3, y al final regresa justo a donde empezó. Curva de Lissajous. 🪢",
+ "musica": 25,
+ "fondo": "fractal",
+ "semilla": 8
+}

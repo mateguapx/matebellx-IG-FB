@@ -1,0 +1,26 @@
+{
+ "fecha": "2026-12-21",
+ "horario": 2,
+ "figura": {
+  "tipo": "girasol",
+  "n": 700,
+  "angulo": 99.502
+ },
+ "arriba": [
+  "el primo raro",
+  "del girasol 🌻"
+ ],
+ "explicacion": [
+  "Cada semilla gira 99.5°",
+  "29,   47,   76… espirales"
+ ],
+ "cierre": [
+  "Ya no salen números de Fibonacci:",
+  "salen los **números de Lucas**"
+ ],
+ "caption": "Con 137.5° cuentas espirales de Fibonacci. Con 99.5° salen las de Lucas: 29, 47, 76… 🌻\n¿Ya conocías al primo de Fibonacci? Cuéntanos en los comentarios.\n\n#matematicas #matebellx #arte",
+ "threads": "Con un giro de 137.5° las espirales del girasol dan números de Fibonacci. Cambia el giro a 99.5° y salen los de Lucas: 29, 47, 76… Misma regla de sumar los dos anteriores, otro comienzo. 🌻",
+ "musica": 17,
+ "fondo": "fractal",
+ "semilla": 12
+}
