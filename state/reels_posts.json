@@ -421,5 +421,30 @@
   "fb_id": "1749534303561696",
   "th_id": "18129918577934396",
   "ts": "2026-12-19T20:28:20+00:00"
+ },
+ {
+  "fecha": "2026-12-19",
+  "horario": 2,
+  "figura": {
+   "tipo": "espirografo",
+   "R": 5,
+   "r": 1,
+   "d": 1,
+   "modo": "epi"
+  },
+  "arriba": [
+   "una rueda",
+   "girando por fuera 🎡"
+  ],
+  "cierre": [
+   "Un punto de su borde dibuja",
+   "una **epicicloide** de 5 cúspides"
+  ],
+  "musica": 21,
+  "semilla": 14,
+  "ig_id": "18108733943550856",
+  "fb_id": "1794564388311734",
+  "th_id": "18148495366719635",
+  "ts": "2026-12-20T01:21:06+00:00"
  }
 ]
