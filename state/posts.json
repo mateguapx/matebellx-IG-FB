@@ -10253,5 +10253,31 @@
   "ig_id": "18017150678795557",
   "fb_id": "1382195514976052_122128723107500466",
   "th_id": "17886240558630954"
+ },
+ {
+  "id": "20261220-2203-t2",
+  "ts": "2026-12-20T22:04:52+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "demostracion",
+  "hook": "metafora",
+  "tema_clave": "libro:LINEAL",
+  "area": "determinantes",
+  "key": "LINEAL",
+  "nivel": "uni",
+  "fondo": "rejilla",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "determinante cero: la matriz de filas (1, 2) y (2, 4) aplasta el plano en la recta y = 2x",
+  "titulo": "Un determinante cero es una **sombra**: el plano cae en una recta",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18091965407513084",
+  "fb_id": "1382195514976052_122128748733500466",
+  "th_id": "18082174739460301"
  }
 ]
