@@ -10227,5 +10227,31 @@
   "ig_id": "18050294372835400",
   "fb_id": "1382195514976052_122128616661500466",
   "th_id": "18113951552310472"
+ },
+ {
+  "id": "20261220-1858-t1",
+  "ts": "2026-12-20T18:59:31+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "demostracion",
+  "hook": "asombro",
+  "tema_clave": "la suma de impares da un cuadrado",
+  "area": "la suma de impares da un cuadrado",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": "Domingo de demostraciones",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "cada impar es la diferencia de dos cuadrados seguidos: la suma telescópica da n²",
+  "titulo": "Cada impar es la **distancia** entre dos cuadrados seguidos",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18017150678795557",
+  "fb_id": "1382195514976052_122128723107500466",
+  "th_id": "17886240558630954"
  }
 ]
