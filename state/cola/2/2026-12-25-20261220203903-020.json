@@ -1,0 +1,30 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "identidad",
+ "hook": "metafora",
+ "tema_clave": "libro:FINANCIERAS",
+ "area": "amortización de créditos",
+ "key": "FINANCIERAS",
+ "nivel": "bach",
+ "fondo": "lissajous",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 104852,
+ "modo": "explotar",
+ "fecha": "2026-12-25",
+ "tema": "amortización: pago fijo cuya parte de interés baja y la de capital sube",
+ "caption": "En un crédito con pagos fijos, la mensualidad A = P · i / (1 − (1 + i)^(−n)) nunca cambia, pero lo que lleva adentro sí.\nCada mes, una parte paga el interés sobre lo que todavía debes y el resto reduce la deuda. Como la deuda baja, el interés también baja, y cada vez más de tu pago se va al capital.\nGuárdalo para cuando pidas tu primer crédito.\n#matebellx #mateguapo #finanzas #matematicas",
+ "threads": "En un crédito con mensualidades fijas, el pago nunca cambia, pero por dentro sí 💛 Cada mes una parte cubre el interés de lo que debes y el resto baja la deuda. Como la deuda baja, el interés también, y cada vez más de tu pago es capital. ¿Te lo habían explicado así?",
+ "slides": [
+  {
+   "title": "Cada pago es igual, pero por **dentro** cambia mes a mes",
+   "text": "Con cada pago, la parte de interés baja y la de capital sube.",
+   "display": "A=P\\,\\frac{i}{1-(1+i)^{-n}}",
+   "layout": "normal"
+  }
+ ]
+}

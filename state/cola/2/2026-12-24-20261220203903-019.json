@@ -1,0 +1,30 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "identidad",
+ "hook": "pregunta",
+ "tema_clave": "libro:EDP",
+ "area": "ecuación del calor",
+ "key": "EDP",
+ "nivel": "uni",
+ "fondo": "formulas",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 493043,
+ "modo": "explotar",
+ "fecha": "2026-12-24",
+ "tema": "ecuación del calor: la temperatura cambia según la curvatura",
+ "caption": "La ecuación del calor dice algo muy sencillo: la temperatura cambia según qué tan curvada está.\nSi en un punto la gráfica de la temperatura hace un pico, la segunda derivada es negativa y ese punto se enfría; si hace un valle, se calienta. Por eso los contrastes se suavizan con el tiempo, hasta que todo queda parejo si nada entra ni sale.\nMándaselo a quien siempre calma los ánimos.\n#matebellx #mateguapo #calor #ecuacionesdiferenciales",
+ "threads": "La ecuación del calor, ∂u/∂t = k ∂²u/∂x², dice algo muy humano 💛 Donde la temperatura hace un pico, baja; donde hace un valle, sube. Con el tiempo, todo se empareja. ¿Conoces a alguien que haga eso con las discusiones?",
+ "slides": [
+  {
+   "title": "¿Sabías que el calor se **suaviza** según la curvatura?",
+   "text": "Donde la temperatura hace un pico, $u_{xx}<0$ y baja; donde hay un valle, sube.",
+   "display": "\\frac{\\partial u}{\\partial t}=k\\,\\frac{\\partial^2 u}{\\partial x^2}",
+   "layout": "normal"
+  }
+ ]
+}

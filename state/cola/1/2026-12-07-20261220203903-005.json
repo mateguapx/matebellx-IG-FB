@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "identidad",
+ "hook": "pregunta",
+ "tema_clave": "el producto de Wallis",
+ "area": "el producto de Wallis",
+ "key": null,
+ "nivel": "general",
+ "fondo": "espiral",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 420941,
+ "modo": "explotar",
+ "fecha": "2026-12-07",
+ "tema": "producto de Wallis π/2 = 2/1 · 2/3 · 4/3 · 4/5 · …",
+ "caption": "Solo números pares e impares, multiplicados para siempre, y al final aparece π.\nCada par de fracciones, 2/1 · 2/3, 4/3 · 4/5, 6/5 · 6/7…, ajusta el producto un poquito, y el resultado se acerca a π/2 = 1.5707…\nJohn Wallis lo publicó en 1656, unos años antes del cálculo de Newton y Leibniz.\nMándaselo a alguien que te hace sentir infinito.\n#matebellx #mateguapo #pi #wallis",
+ "threads": "Multiplica 2/1 · 2/3 · 4/3 · 4/5 · 6/5 · 6/7 · … sin parar 💛 El resultado se acerca a π/2. Solo pares e impares, ni un círculo en la fórmula, y aun así sale π. Lo publicó John Wallis en 1656. ¿Cuál es tu fórmula favorita con π?",
+ "slides": [
+  {
+   "title": "¿Sabías que $\\pi$ se esconde en un producto de **fracciones**?",
+   "text": "John Wallis lo publicó en 1656, en su Arithmetica Infinitorum.",
+   "display": "\\frac{\\pi}{2}=\\frac{2}{1}\\cdot\\frac{2}{3}\\cdot\\frac{4}{3}\\cdot\\frac{4}{5}\\cdot\\frac{6}{5}\\cdot\\frac{6}{7}\\cdots",
+   "layout": "normal"
+  }
+ ]
+}

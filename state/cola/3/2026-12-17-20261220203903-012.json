@@ -1,0 +1,34 @@
+{
+ "tipo": 3,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "curva",
+ "hook": "metafora",
+ "tema_clave": "curva:espiral_arquimedes",
+ "area": "espiral de Arquímedes r = θ",
+ "key": null,
+ "nivel": "general",
+ "fondo": "formulas",
+ "curva_tipo": "espiral_arquimedes",
+ "serie": "Ecuación del día",
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 124479,
+ "modo": "explotar",
+ "fecha": "2026-12-17",
+ "tema": "espiral de Arquímedes como cuerda enrollada: vueltas separadas siempre 2π",
+ "caption": "Ecuación del día: la espiral de Arquímedes.\nEn r = θ, el radio crece al mismo ritmo que el ángulo. Por eso la distancia entre una vuelta y la siguiente siempre es la misma, 2π, como una cuerda de grosor parejo enrollada sobre sí misma.\nArquímedes la estudió hacia el 225 a. C. en su tratado Sobre las espirales.\nDedícale esta espiral a quien siempre regresa.\n#matebellx #mateguapo #arquimedes #ecuaciondeldia",
+ "threads": "Si enrollas una cuerda en el suelo, vuelta tras vuelta, dibujas la espiral de Arquímedes 💛 En r = θ cada vuelta queda a la misma distancia de la anterior: siempre 2π. ¿Qué otra cosa se enrolla así?",
+ "slides": [
+  {
+   "title": "Una cuerda enrollada en el suelo dibuja esta **espiral**",
+   "text": "En $r=\\theta$, cada vuelta queda a la misma distancia de la anterior: $2\\pi$.",
+   "display": "r=\\theta",
+   "curva": {
+    "tipo": "espiral_arquimedes",
+    "params": {}
+   },
+   "layout": "curva"
+  }
+ ]
+}

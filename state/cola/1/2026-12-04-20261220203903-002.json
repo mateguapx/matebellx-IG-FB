@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "infinito",
+ "hook": "dato_preciso",
+ "tema_clave": "idea:infinito",
+ "area": "El símbolo ∞ lo introdujo John Wallis en 1655, en su tratado De sectionibus conicis.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "formulas",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202611230351-23",
+ "frase_id": null,
+ "semilla": 540242,
+ "modo": "explotar",
+ "fecha": "2026-12-04",
+ "tema": "0.999… = 1 con 10x − x = 9",
+ "caption": "0.999… y 1 son el mismo número escrito de dos maneras.\nSi x = 0.999…, entonces 10x = 9.999…, y al restar queda 9x = 9, así que x = 1. Otra forma de verlo: 1/3 = 0.333…, y tres veces eso es 0.999… = 3/3.\nEl infinito no deja un hueco entre ellos: no hay ningún número en medio.\nMándaselo a quien jura que le falta un poquito.\n#matebellx #mateguapo #infinito #numeros",
+ "threads": "0.999… con nueves infinitos no es casi 1: es exactamente 1 💛 Si x = 0.999…, entonces 10x − x = 9, o sea 9x = 9 y x = 1. ¿Te convence o todavía sientes que le falta algo?",
+ "slides": [
+  {
+   "title": "$0.999\\ldots$ no se acerca a 1: **es** 1",
+   "text": "Entre los dos no cabe ningún número; si fueran distintos, habría uno en medio.",
+   "display": "\\begin{aligned}x&=0.999\\ldots\\\\ 10x-x&=9\\\\ x&=1\\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

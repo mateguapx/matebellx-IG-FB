@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "naturaleza",
+ "hook": "asombro",
+ "tema_clave": "idea:naturaleza",
+ "area": "Teselado de Penrose (1974): dos piezas cubren el plano sin repetirse nunca; en 1982 Shechtman halló cuasicristales con esa simetría (Nobel de Química 2011).",
+ "key": null,
+ "nivel": "general",
+ "fondo": "lissajous",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202610190351-29",
+ "frase_id": null,
+ "semilla": 944393,
+ "modo": "explotar",
+ "fecha": "2026-12-17",
+ "tema": "teselado de Penrose (1974) y los cuasicristales de Shechtman (1982, Nobel 2011)",
+ "caption": "Hay mosaicos que nunca se repiten, por más que los extiendas.\nEn 1974, Roger Penrose encontró piezas que cubren todo el plano sin huecos y sin un patrón que se repita. En su versión con dos rombos, la proporción entre gruesos y delgados tiende al número áureo.\nEn 1982, Dan Shechtman vio esa simetría en una aleación de aluminio y manganeso; recibió el Nobel de Química en 2011.\nMándaselo a quien es imposible de copiar.\n#matebellx #mateguapo #penrose #geometria",
+ "threads": "En 1974 Roger Penrose encontró piezas que cubren el plano entero sin repetir nunca el patrón 💛 Parecía pura geometría, hasta que en 1982 Dan Shechtman vio esa simetría en un cristal real. Recibió el Nobel de Química en 2011. ¿Te gustaría un piso así?",
+ "slides": [
+  {
+   "title": "Dos piezas cubren el plano **sin** repetirse jamás",
+   "text": "Penrose las halló en 1974; en 1982 Shechtman vio esa simetría en un cristal real (Nobel 2011).",
+   "display": "\\frac{\\text{rombos gruesos}}{\\text{rombos delgados}}\\longrightarrow\\varphi=\\frac{1+\\sqrt5}{2}",
+   "layout": "normal"
+  }
+ ]
+}

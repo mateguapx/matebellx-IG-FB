@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "naturaleza",
+ "hook": "metafora",
+ "tema_clave": "idea:naturaleza",
+ "area": "Tautócrona (Huygens, 1659): en una cicloide invertida, una cuenta que resbala sin fricción tarda lo mismo en llegar al fondo desde cualquier altura: π√(r/g).",
+ "key": null,
+ "nivel": "general",
+ "fondo": "fractal",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202612070350-02",
+ "frase_id": null,
+ "semilla": 226696,
+ "modo": "explotar",
+ "fecha": "2026-12-18",
+ "tema": "tautócrona de Huygens (1659): descenso de π√(r/g) desde cualquier altura",
+ "caption": "Suelta dos canicas en una cicloide invertida, una muy arriba y otra cerca del fondo, y llegan juntas.\nLa de arriba baja por la parte más empinada y gana velocidad, lo justo para compensar la distancia extra. Sin fricción, el viaje siempre dura π√(r/g).\nChristiaan Huygens lo descubrió en 1659 buscando relojes de péndulo más precisos.\nMándaselo a quien siempre te espera.\n#matebellx #mateguapo #cicloide #fisica",
+ "threads": "Suelta dos canicas en una cicloide invertida, una muy arriba y otra cerca del fondo 💛 Sin fricción, llegan juntas: la de arriba baja por la parte más empinada y compensa justo la distancia extra. Huygens lo descubrió en 1659. ¿A quién esperarías tú así?",
+ "slides": [
+  {
+   "title": "En esta curva, **todos** llegan al fondo al mismo tiempo",
+   "text": "Huygens, 1659: desde cualquier altura de la cicloide, el descenso tarda $\\pi\\sqrt{r/g}$.",
+   "display": "\\begin{aligned}x&=r(t-\\sin t)\\\\ y&=r(1-\\cos t)\\\\ T&=\\pi\\sqrt{r/g}\\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

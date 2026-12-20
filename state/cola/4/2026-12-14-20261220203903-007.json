@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "historia",
+ "hook": "historia",
+ "tema_clave": "idea:historia",
+ "area": "Brahmagupta, en su Brahmasphutasiddhanta (628), dio reglas para operar con el cero como número: a − a = 0 y a · 0 = 0.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "fractal",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202610260350-08",
+ "frase_id": null,
+ "semilla": 659151,
+ "modo": "explotar",
+ "fecha": "2026-12-14",
+ "tema": "Brahmagupta (628) y las reglas del cero: a − a = 0, a · 0 = 0",
+ "caption": "Antes de él, el cero era sobre todo un lugar vacío en la escritura de los números.\nEn 628, el astrónomo indio Brahmagupta escribió reglas para sumar, restar y multiplicar con el cero como con cualquier otro número: lo que queda al restar un número de sí mismo es cero, y cualquier número por cero da cero.\nMándaselo a alguien que convierte la nada en algo.\n#matebellx #mateguapo #historia #cero",
+ "threads": "En el año 628, el astrónomo indio Brahmagupta hizo algo que hoy parece obvio 💛 Trató al cero como un número de verdad, con reglas: a − a = 0, a · 0 = 0, a + 0 = a. La nada se volvió algo con qué calcular. ¿Te imaginas las matemáticas sin cero?",
+ "slides": [
+  {
+   "title": "En el año 628, Brahmagupta trató al cero como un **número**",
+   "text": "En su Brahmasphutasiddhanta dio reglas para operar con él: a − a = 0 y a · 0 = 0.",
+   "display": "\\begin{aligned}a-a&=0\\\\ a\\cdot 0&=0\\\\ a+0&=a\\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

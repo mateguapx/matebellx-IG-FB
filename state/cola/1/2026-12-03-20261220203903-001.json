@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "naturaleza",
+ "hook": "pregunta",
+ "tema_clave": "el ángulo áureo en las plantas",
+ "area": "el ángulo áureo en las plantas",
+ "key": null,
+ "nivel": "general",
+ "fondo": "lissajous",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 409612,
+ "modo": "explotar",
+ "fecha": "2026-12-03",
+ "tema": "las espirales del girasol: 34 y 55, dos Fibonacci seguidos",
+ "caption": "Las semillas de un girasol se ordenan en espirales que puedes contar.\nEn muchas flores salen 34 en un sentido y 55 en el otro, o 55 y 89: dos números de Fibonacci seguidos, donde cada uno es la suma de los dos anteriores.\nNo todos los girasoles lo cumplen, pero sí la mayoría de los que se han contado.\nGuárdalo para tu próxima visita a un jardín.\n#matebellx #mateguapo #fibonacci #naturaleza",
+ "threads": "Si cuentas las espirales de un girasol, muchas veces salen 34 hacia un lado y 55 hacia el otro 💛 Son dos números de Fibonacci seguidos: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55… ¿Alguna vez lo intentaste con uno de verdad?",
+ "slides": [
+  {
+   "title": "¿Sabías que las espirales de un girasol se cuentan con **Fibonacci**?",
+   "text": "En muchos girasoles hay 34 espirales en un sentido y 55 en el otro: dos Fibonacci seguidos.",
+   "display": "\\begin{aligned}F_{n+1}&=F_n+F_{n-1}\\\\ &21,\\ 34,\\ 55,\\ 89\\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

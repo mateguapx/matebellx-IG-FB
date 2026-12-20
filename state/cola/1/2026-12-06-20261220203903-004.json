@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "demostracion",
+ "hook": "pregunta",
+ "tema_clave": "idea:demostracion",
+ "area": "Suma de cuadrados de Fibonacci: 1² + 1² + 2² + 3² + 5² + 8² = 8·13 = 104; los cuadrados de lado Fₖ se acomodan en un rectángulo de Fₙ por Fₙ₊₁.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "trig",
+ "curva_tipo": null,
+ "serie": "Domingo de demostraciones",
+ "idea_id": "202611090350-04",
+ "frase_id": null,
+ "semilla": 501232,
+ "modo": "explotar",
+ "fecha": "2026-12-06",
+ "tema": "suma de cuadrados de Fibonacci: 1² + 1² + 2² + 3² + 5² + 8² = 8 · 13",
+ "caption": "Domingo de demostraciones: suma los cuadrados de Fibonacci.\n1² + 1² + 2² + 3² + 5² + 8² = 104 = 8 · 13. La prueba es un dibujo: pega cuadrados de lado 1, 1, 2, 3, 5 y 8, cada uno junto al rectángulo anterior, y llenan sin huecos uno de 8 por 13.\nEn general, la suma de los cuadrados hasta Fₙ es Fₙ · Fₙ₊₁.\nGuárdalo para cuando olvides por qué amas las matemáticas.\n#matebellx #mateguapo #fibonacci #demostraciones",
+ "threads": "Suma 1² + 1² + 2² + 3² + 5² + 8² y te da 104, que es 8 × 13 💛 No es casualidad: esos cuadrados, pegados uno junto al otro, llenan exactamente un rectángulo de 8 por 13. Y pasa siempre con Fibonacci. ¿Lo dibujas?",
+ "slides": [
+  {
+   "title": "¿Sabías que los cuadrados de Fibonacci **llenan** un rectángulo?",
+   "text": "Cuadrados de lados 1, 1, 2, 3, 5 y 8 cubren sin huecos un rectángulo de 8 por 13.",
+   "display": "\\begin{aligned}1^2+1^2+2^2+3^2+5^2+8^2&=104\\\\&=8\\cdot 13\\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

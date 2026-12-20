@@ -1,0 +1,30 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "demostracion",
+ "hook": "asombro",
+ "tema_clave": "libro:MULTIVARIABLE",
+ "area": "multiplicadores de Lagrange",
+ "key": "MULTIVARIABLE",
+ "nivel": "uni",
+ "fondo": "funciones",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 775135,
+ "modo": "explorar",
+ "fecha": "2026-12-23",
+ "tema": "multiplicadores de Lagrange: en el óptimo ∇f es paralelo a ∇g",
+ "caption": "Para maximizar f sobre la curva g = c, la idea de Lagrange cabe en una línea.\nSi en un punto el gradiente de f tuviera una componente a lo largo de la curva, podrías moverte un poco sobre ella y hacer crecer f. En el óptimo esa componente es cero, así que ∇f es perpendicular a la curva, igual que ∇g (cuando ∇g ≠ 0): son paralelos, ∇f = λ∇g.\nGuárdalo para tu próximo examen.\n#matebellx #mateguapo #calculo #lagrange",
+ "threads": "Quieres el máximo de f sobre la curva g = c 💛 Si el gradiente de f apuntara un poquito a lo largo de la curva, podrías seguir subiendo. Así que en el óptimo ∇f es perpendicular a la curva, como ∇g: ∇f = λ∇g. Esa es toda la idea de Lagrange. ¿Te la habían explicado así?",
+ "slides": [
+  {
+   "title": "En el punto óptimo, dos gradientes se vuelven **paralelos**",
+   "text": "Si $f$ pudiera crecer a lo largo de $g=c$, ese punto no sería el máximo.",
+   "display": "\\begin{aligned}\\nabla f&=\\lambda\\,\\nabla g\\\\ g(x,y)&=c\\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

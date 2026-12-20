@@ -1,0 +1,32 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "frase",
+ "hook": "asombro",
+ "tema_clave": "frase:Maryam Mirzakhani",
+ "area": "La belleza de las matemáticas solo se muestra a sus seguidores más pacientes.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "fractal",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": "mirzakhani-paciencia",
+ "semilla": 788631,
+ "modo": "explotar",
+ "fecha": "2026-12-15",
+ "tema": "frase de Maryam Mirzakhani",
+ "caption": "«La belleza de las matemáticas solo se muestra a sus seguidores más pacientes.»\n— Maryam Mirzakhani, entrevista con el Clay Mathematics Institute, 2008\n\nGuárdala para cuando necesites recordar por qué amas las matemáticas.\n#matebellx #mateguapo #frasescelebres",
+ "threads": "«La belleza de las matemáticas solo se muestra a sus seguidores más pacientes.»\n— Maryam Mirzakhani, entrevista con el Clay Mathematics Institute, 2008 💛",
+ "slides": [
+  {
+   "layout": "frase",
+   "title": "La belleza de las matemáticas solo se muestra a sus seguidores más pacientes.",
+   "text": "",
+   "display": "",
+   "autor": "Maryam Mirzakhani",
+   "fuente": "entrevista con el Clay Mathematics Institute, 2008"
+  }
+ ]
+}
