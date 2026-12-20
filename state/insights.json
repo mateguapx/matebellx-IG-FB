@@ -6,88 +6,88 @@
    "hook": "asombro",
    "tema": "Borsuk-Ulam: dos puntos opuestos de la Tierra con igual temperatura y presión",
    "fondo": "geometria",
-   "score": 3.651,
+   "score": 3.692,
    "metricas": {
-    "reach": 48,
+    "reach": 51,
     "shares": 0,
     "saved": 2,
     "follows": 0,
     "profile_visits": 0,
-    "views": 98,
+    "views": 105,
     "likes": 7,
     "comments": 0
    }
   },
   {
-   "titulo": "La función $x^x$ toca fondo **exactamente** en $x=1/e$",
-   "formato": "identidad",
-   "hook": "asombro",
-   "tema": "mínimo de x^x en x = 1/e con la regla de la cadena",
-   "fondo": "funciones",
-   "score": 3.491,
+   "titulo": "No existe un infinito más grande: siempre hay **otro** mayor",
+   "formato": "infinito",
+   "hook": "dato_preciso",
+   "tema": "teorema de Cantor: el conjunto potencia siempre es mayor (escalera de infinitos)",
+   "fondo": "fractal",
+   "score": 3.607,
    "metricas": {
-    "reach": 42,
+    "reach": 7105,
+    "shares": 62,
+    "saved": 67,
+    "follows": 24,
+    "profile_visits": 33,
+    "views": 18433,
+    "likes": 493,
+    "comments": 5
+   }
+  },
+  {
+   "titulo": "El símbolo $\\nabla$ se llama nabla por un **arpa** antigua",
+   "formato": "identidad",
+   "hook": "historia",
+   "tema": "nabla, el arpa, y la derivada direccional como producto punto",
+   "fondo": "funciones",
+   "score": 3.604,
+   "metricas": {
+    "reach": 43,
     "shares": 0,
     "saved": 1,
     "follows": 0,
     "profile_visits": 0,
-    "views": 94,
-    "likes": 6,
-    "comments": 3
-   }
-  },
-  {
-   "titulo": "Una curva sin saltos que cambia de opinión en **cada** punto",
-   "formato": "infinito",
-   "hook": "metafora",
-   "tema": "función de Weierstrass (1872): continua sin derivada en ningún punto",
-   "fondo": "lissajous",
-   "score": 3.38,
-   "metricas": {
-    "reach": 28,
-    "shares": 2,
-    "saved": 0,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 68,
+    "views": 95,
     "likes": 4,
-    "comments": 0
+    "comments": 1
    }
   }
  ],
  "bottom": [
-  {
-   "titulo": "¿Sabías que las cifras de un número **delatan** si es múltiplo de 9?",
-   "formato": "demostracion",
-   "hook": "pregunta",
-   "tema": "criterio de divisibilidad entre 9 con 7245",
-   "fondo": "formulas",
-   "score": 0.328,
-   "metricas": {
-    "reach": 25,
-    "shares": 0,
-    "saved": 0,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 51,
-    "likes": 2,
-    "comments": 0
-   }
-  },
   {
    "titulo": "Un decágono esconde **35** diagonales",
    "formato": "demostracion",
    "hook": "historia",
    "tema": "un polígono de n lados tiene n(n−3)/2 diagonales; el decágono, 35",
    "fondo": "geometria",
-   "score": 0.303,
+   "score": 0.327,
    "metricas": {
-    "reach": 24,
+    "reach": 27,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 56,
+    "views": 62,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "titulo": "De niña, Maryam Mirzakhani soñaba con ser **escritora**",
+   "formato": "historia",
+   "hook": "historia",
+   "tema": "Mirzakhani soñaba de niña con ser escritora; Medalla Fields 2014",
+   "fondo": "lissajous",
+   "score": 0.277,
+   "metricas": {
+    "reach": 22,
+    "shares": 0,
+    "saved": 0,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 63,
     "likes": 1,
     "comments": 0
    }
@@ -98,14 +98,14 @@
    "hook": "metafora",
    "tema": "la espiral de Arquímedes convierte giro uniforme en avance uniforme: la leva de corazón",
    "fondo": "geometria",
-   "score": 0.2,
+   "score": 0.214,
    "metricas": {
-    "reach": 10,
+    "reach": 11,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 19,
+    "views": 23,
     "likes": 0,
     "comments": 0
    }
