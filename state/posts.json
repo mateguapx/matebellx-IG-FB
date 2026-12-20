@@ -10149,5 +10149,31 @@
   "ig_id": "17922267723264082",
   "fb_id": "1382195514976052_122128595103500466",
   "th_id": "18132778783911077"
+ },
+ {
+  "id": "20261220-0737-t4",
+  "ts": "2026-12-20T07:38:43+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "demostracion",
+  "hook": "dato_preciso",
+  "tema_clave": "el teorema de Pitágoras sin palabras",
+  "area": "el teorema de Pitágoras sin palabras",
+  "key": null,
+  "nivel": "general",
+  "fondo": "geometria",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "Pitágoras sin palabras: cuatro triángulos y un cuadrito de lado b − a dentro de c²",
+  "titulo": "Cuatro triángulos y un **hueco**: Pitágoras sin una palabra",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18050294372835400",
+  "fb_id": "1382195514976052_122128616661500466",
+  "th_id": "18113951552310472"
  }
 ]
