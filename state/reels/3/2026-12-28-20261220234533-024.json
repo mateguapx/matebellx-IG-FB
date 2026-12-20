@@ -1,0 +1,26 @@
+{
+ "fecha": "2026-12-28",
+ "horario": 3,
+ "figura": {
+  "tipo": "benford",
+  "potencias": 1000,
+  "base": 2
+ },
+ "arriba": [
+  "el 1 sale muchísimo",
+  "más que el 9 🤔"
+ ],
+ "explicacion": [
+  "Primer dígito de 2, 4, 8, 16, 32…",
+  "el 1 sale el 30 % de las veces"
+ ],
+ "cierre": [
+  "Le pasa a muchísimos datos reales:",
+  "la **ley de Benford**"
+ ],
+ "caption": "Mira el primer dígito de las potencias de 2: 2, 4, 8, 16, 32, 64, 128… En las primeras 1000, el 1 aparece 301 veces y el 9 solo 45. La ley de Benford dice que el dígito d sale con probabilidad log₁₀(1 + 1/d): 30.1 % para el 1 y 4.6 % para el 9.\nSe usa hasta para detectar fraudes en contabilidad.\nSíguenos para más números con secretos.\n#matematicas #matebellx #estadistica",
+ "threads": "Mira el primer dígito de las potencias de 2: 2, 4, 8, 16, 32, 64, 128… En las primeras 1000, el 1 aparece 301 veces y el 9 solo 45. La ley de Benford dice que el dígito d sale con probabilidad log₁₀(1 + 1/d): 30.1 % para el 1 y 4.6 % para el 9.\nSe usa hasta para detectar fraudes en contabilidad.\nSíguenos para más números con secretos.",
+ "musica": 14,
+ "fondo": "fractal",
+ "semilla": 12
+}

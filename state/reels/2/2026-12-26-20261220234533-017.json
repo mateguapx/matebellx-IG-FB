@@ -1,0 +1,26 @@
+{
+ "fecha": "2026-12-26",
+ "horario": 2,
+ "figura": {
+  "tipo": "buffon",
+  "agujas": 900,
+  "semilla": 3
+ },
+ "arriba": [
+  "tiré agujas al piso",
+  "y apareció π 🪡"
+ ],
+ "explicacion": [
+  "Agujas del largo de la separación",
+  "π ≈ 2 × agujas ÷ cruces"
+ ],
+ "cierre": [
+  "Así se calcula π con azar:",
+  "las **agujas de Buffon**"
+ ],
+ "caption": "Si las agujas miden lo mismo que la separación entre las líneas, la probabilidad de que una cruce una línea es 2/π. Cuenta cuántas cruzan y despeja: π ≈ 2 × agujas ÷ cruces. Aquí, con 900 agujas, salió 3.18.\nEl conde de Buffon planteó este problema en el siglo XVIII.\nGuárdalo y pruébalo con palillos en tu casa.\n#matematicas #matebellx #pi",
+ "threads": "Si las agujas miden lo mismo que la separación entre las líneas, la probabilidad de que una cruce una línea es 2/π. Cuenta cuántas cruzan y despeja: π ≈ 2 × agujas ÷ cruces. Aquí, con 900 agujas, salió 3.18.\nEl conde de Buffon planteó este problema en el siglo XVIII.\nGuárdalo y pruébalo con palillos en tu casa.",
+ "musica": 25,
+ "fondo": "fractal",
+ "semilla": 8
+}

@@ -1,0 +1,24 @@
+{
+ "fecha": "2026-12-21",
+ "horario": 1,
+ "figura": {
+  "tipo": "teseracto"
+ },
+ "arriba": [
+  "así se ve un cubo",
+  "en 4 dimensiones 🤯"
+ ],
+ "explicacion": [
+  "Punto → línea → cuadrado → cubo",
+  "vértices: 1 → 2 → 4 → 8 → 16"
+ ],
+ "cierre": [
+  "Su sombra en 3D gira así:",
+  "el **teseracto**"
+ ],
+ "caption": "Un cubo tiene 8 vértices; el cubo de 4 dimensiones tiene 16 vértices, 32 aristas y 8 cubos como caras.\nLo que ves es su sombra en 3D, igual que la sombra de un cubo en el piso es un dibujo en 2D.\nSíguenos para ver más geometría imposible.\n#matematicas #matebellx #geometria #4D",
+ "threads": "Un cubo tiene 8 vértices; el cubo de 4 dimensiones tiene 16 vértices, 32 aristas y 8 cubos como caras.\nLo que ves es su sombra en 3D, igual que la sombra de un cubo en el piso es un dibujo en 2D.\nSíguenos para ver más geometría imposible.",
+ "musica": 3,
+ "fondo": "fractal",
+ "semilla": 7
+}

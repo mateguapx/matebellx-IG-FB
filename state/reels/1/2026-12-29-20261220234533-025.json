@@ -1,0 +1,24 @@
+{
+ "fecha": "2026-12-29",
+ "horario": 1,
+ "figura": {
+  "tipo": "mobius"
+ },
+ "arriba": [
+  "esta cinta tiene",
+  "una sola cara 🐜"
+ ],
+ "explicacion": [
+  "La hormiga da 2 vueltas y regresa",
+  "sin cruzar nunca el borde"
+ ],
+ "cierre": [
+  "Una superficie de un solo lado:",
+  "la **cinta de Möbius**"
+ ],
+ "caption": "Toma una tira de papel, dale media vuelta y pega las puntas. Si una hormiga camina por el centro, después de una vuelta está del otro lado del papel, y después de dos vuelve a donde empezó sin pasar por la orilla: solo hay una cara.\nAugust Möbius y Johann Listing la describieron, cada uno por su lado, en 1858.\nGuárdalo y hazla con una hoja.\n#matematicas #matebellx #topologia",
+ "threads": "Toma una tira de papel, dale media vuelta y pega las puntas. Si una hormiga camina por el centro, después de una vuelta está del otro lado del papel, y después de dos vuelve a donde empezó sin pasar por la orilla: solo hay una cara.\nAugust Möbius y Johann Listing la describieron, cada uno por su lado, en 1858.\nGuárdalo y hazla con una hoja.",
+ "musica": 21,
+ "fondo": "fractal",
+ "semilla": 14
+}

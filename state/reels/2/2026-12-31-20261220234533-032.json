@@ -1,0 +1,24 @@
+{
+ "fecha": "2026-12-31",
+ "horario": 2,
+ "figura": {
+  "tipo": "fibo_phi"
+ },
+ "arriba": [
+  "divide un Fibonacci",
+  "entre el anterior 🌀"
+ ],
+ "explicacion": [
+  "Cada cociente se acerca más",
+  "8 ÷ 5 = 1.6,   13 ÷ 8 = 1.625"
+ ],
+ "cierre": [
+  "Todos se acercan al",
+  "**número áureo**: 1.618…"
+ ],
+ "caption": "1, 1, 2, 3, 5, 8, 13, 21… Divide cada número entre el anterior: 2, 1.5, 1.667, 1.6, 1.625… Los cocientes saltan arriba y abajo, cada vez más cerca de φ = (1 + √5)/2 = 1.6180…\nGuárdalo para cuando alguien te hable del número áureo.\n#matematicas #matebellx #fibonacci",
+ "threads": "1, 1, 2, 3, 5, 8, 13, 21… Divide cada número entre el anterior: 2, 1.5, 1.667, 1.6, 1.625… Los cocientes saltan arriba y abajo, cada vez más cerca de φ = (1 + √5)/2 = 1.6180…\nGuárdalo para cuando alguien te hable del número áureo.",
+ "musica": 10,
+ "fondo": "fractal",
+ "semilla": 8
+}

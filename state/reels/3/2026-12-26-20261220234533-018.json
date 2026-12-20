@@ -1,0 +1,25 @@
+{
+ "fecha": "2026-12-26",
+ "horario": 3,
+ "figura": {
+  "tipo": "catenaria",
+  "a": 150
+ },
+ "arriba": [
+  "una cadena colgando",
+  "es un arco perfecto 🌉"
+ ],
+ "explicacion": [
+  "Voltea la curva de la cadena",
+  "y = a · cosh(x ÷ a)"
+ ],
+ "cierre": [
+  "Volteada, se sostiene sola:",
+  "la **catenaria**"
+ ],
+ "caption": "Una cadena que cuelga forma una curva llamada catenaria, y = a·cosh(x/a). Se parece a una parábola, pero no lo es. Si la volteas, obtienes el arco que sostiene su propio peso solo con compresión, sin doblarse.\nAntoni Gaudí diseñaba sus arcos colgando cadenas y mirando el modelo al revés.\nMándaselo a alguien que estudie arquitectura.\n#matematicas #matebellx #arquitectura",
+ "threads": "Una cadena que cuelga forma una curva llamada catenaria, y = a·cosh(x/a). Se parece a una parábola, pero no lo es. Si la volteas, obtienes el arco que sostiene su propio peso solo con compresión, sin doblarse.\nAntoni Gaudí diseñaba sus arcos colgando cadenas y mirando el modelo al revés.\nMándaselo a alguien que estudie arquitectura.",
+ "musica": 2,
+ "fondo": "fractal",
+ "semilla": 9
+}

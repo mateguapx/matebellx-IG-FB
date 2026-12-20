@@ -1,0 +1,24 @@
+{
+ "fecha": "2026-12-26",
+ "horario": 1,
+ "figura": {
+  "tipo": "hotel_hilbert"
+ },
+ "arriba": [
+  "el hotel está lleno",
+  "y caben infinitos 🏨"
+ ],
+ "explicacion": [
+  "Cada huésped se pasa al doble",
+  "1 → 2,   2 → 4,   3 → 6…"
+ ],
+ "cierre": [
+  "Quedan libres todos los impares:",
+  "el **hotel de Hilbert**"
+ ],
+ "caption": "Un hotel con infinitos cuartos, todos ocupados. Si cada huésped se cambia del cuarto n al 2n, nadie se queda sin cuarto y se liberan todos los impares: infinitos lugares nuevos.\nDavid Hilbert usaba este ejemplo en los años 20 para mostrar lo raro que es el infinito.\nSíguenos para más paradojas del infinito.\n#matematicas #matebellx #infinito",
+ "threads": "Un hotel con infinitos cuartos, todos ocupados. Si cada huésped se cambia del cuarto n al 2n, nadie se queda sin cuarto y se liberan todos los impares: infinitos lugares nuevos.\nDavid Hilbert usaba este ejemplo en los años 20 para mostrar lo raro que es el infinito.\nSíguenos para más paradojas del infinito.",
+ "musica": 18,
+ "fondo": "fractal",
+ "semilla": 7
+}

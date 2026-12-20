@@ -36,7 +36,12 @@ STATE = ROOT / "state"
 COLA = STATE / "reels"
 OUT = ROOT / "out"
 HORARIOS = (1, 2, 3)
-FIGURAS = {"tabla", "rosa", "espirografo", "lissajous", "girasol"}
+VIEJAS = {"tabla", "rosa", "espirografo", "lissajous", "girasol"}   # retiradas (dic 2026): eran todas la misma idea
+
+
+def _figuras() -> set:
+    from .escenas import ESCENAS
+    return VIEJAS | set(ESCENAS)
 MAX_CAPTION, MAX_THREADS = 1200, 480
 SEMILLAS_FRACTAL = (7, 8, 9, 12, 14)  # fondos de fractal revisados: llenan bien el formato vertical
 
@@ -46,7 +51,14 @@ Formato fijo (no lo cambies): animación de 13 s con el estilo aprobado por Arty
 Arriba, fijo todo el video, el GANCHO; en medio se dibuja la figura; al terminar, abajo, la EXPLICACIÓN y el CIERRE.
 Música original por código (campo "musica", 0-29: varíalo para que no se repita en el mismo día ni en días seguidos).
 
-1. Una sola idea por reel: una figura matemática bella que sale de una regla sencilla. Sin subtítulos ni textos extra.
+1. UN CONCEPTO DISTINTO POR REEL (decisión de Arty, 20 dic 2026). Distinto quiere decir otra idea, no otra ecuación
+   ni otros parámetros de la misma idea: nada de "otra curva paramétrica" u "otra tabla en el círculo". Cada concepto
+   (tipo de escena de bot/escenas.py) se publica UNA sola vez. Mira los ya usados con python -m bot.reels usados.
+   Las figuras viejas (tabla, rosa, espirografo, lissajous, girasol) están retiradas: no las uses.
+   Cuando ya no quede ningún tipo de escena sin usar, inventa una lista nueva de 30 conceptos totalmente distintos entre
+   sí y de todo lo publicado (azar, física, demostraciones visuales, números, geometría 3D, topología, mapas, juegos,
+   paradojas…), programa la escena de cada uno en bot/escenas.py (misma interfaz y estilo; pruébala con vista) y úsalos.
+   Si un concepto puede ligarse a un simulador de mateguapo.com que esté en línea, la CTA del caption invita a probarlo.
 2. "arriba" (1 o 2 líneas, ≤ 22 caracteres cada una): gancho corto, en minúsculas, voz mexicana natural, con
    sorpresa o humor ligero; la 2a línea (dorada, cursiva) remata y puede llevar UN emoji.
    Modelo aprobado: ["yo sólo multipliqué", "por 2 😭"].
@@ -62,19 +74,11 @@ Música original por código (campo "musica", 0-29: varíalo para que no se repi
 6. "threads": el mismo mensaje en ≤ 480 caracteres, sin hashtags.
 7. Rigor: la figura y su nombre deben ser correctos. Comprueba con Python cada dato (que la regla produzca de verdad
    esa figura, conteos de pétalos, ángulos, etc.). Nada de datos históricos dudosos.
-8. Figuras disponibles (campo "figura") y nombres correctos:
-   - {"tipo":"tabla","k":K,"n":N}: une i con K·i mod N en N puntos de un círculo. K=2 cardioide (cúspide arriba,
-     parece corazón), K=3 nefroide, K=4 epicicloide de 3 cúspides, en general epicicloide de K−1 cúspides.
-     N entre 120 y 300. Opcional "rot" (grados) para girarla.
-   - {"tipo":"rosa","p":P,"q":Q}: r = cos(P/Q·θ). P/Q entero impar → P pétalos; entero par → 2P pétalos;
-     fracción → se cierra tras varias vueltas (verifica cuántos pétalos con Python antes de decirlo).
-   - {"tipo":"espirografo","R":A,"r":B,"d":D,"modo":"hipo"|"epi"}: hipotrocoide / epitrocoide (el juguete espirógrafo).
-     d = r da hipocicloide / epicicloide. Enteros pequeños (R ≤ 12).
-   - {"tipo":"lissajous","a":A,"b":B,"fase":F}: x = sin(A·t + F·π), y = sin(B·t). Curva de Lissajous (osciloscopios).
-   - {"tipo":"girasol","n":N,"angulo":G}: filotaxis; con G = 137.508 (ángulo de oro) sale el patrón del girasol
-     (espiral de Fermat). Otros ángulos (p. ej. 137, 138, 90) dan rayos: buen gancho de "¿y si cambias un poquito?".
-9. Variedad: no repitas una figura con los mismos parámetros que ya salió o está en cola (python -m bot.reels usados).
-   Reparte los tipos de figura en la semana y no pongas dos reels seguidos del mismo tipo.
+8. Escenas disponibles (campo "figura": {"tipo": ..., parámetros opcionales}): ver la lista y los parámetros en
+   bot/escenas.py (ESCENAS). Cada escena trae sus propios contadores y etiquetas; el texto debe coincidir con lo que se ve
+   (números de la simulación, conteos, fechas): verifícalo con Python leyendo los mismos parámetros.
+9. Variedad: no repitas un tipo de escena que ya salió o está en cola (python -m bot.reels usados) y alterna
+   temas (azar, física, números, geometría…) para que dos reels seguidos no se parezcan.
 10. Antes de agregar: python -m bot.reels vista reels.json /tmp/vista_reels y MIRA las hojas (figura centrada,
     textos legibles, nada fuera de la zona segura). Corrige cualquier AVISO.
 """
@@ -109,7 +113,7 @@ def validar(item: dict) -> list[str]:
         return e
     if item["horario"] not in HORARIOS:
         e.append("horario debe ser 1, 2 o 3")
-    if item["figura"].get("tipo") not in FIGURAS:
+    if item["figura"].get("tipo") not in _figuras():
         e.append(f"figura.tipo inválido: {item['figura'].get('tipo')}")
     for k, mx in (("arriba", 2), ("explicacion", 2), ("cierre", 2)):
         if not isinstance(item[k], list) or not 1 <= len(item[k]) <= mx:

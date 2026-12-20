@@ -1,0 +1,24 @@
+{
+ "fecha": "2026-12-30",
+ "horario": 3,
+ "figura": {
+  "tipo": "panal"
+ },
+ "arriba": [
+  "las abejas sabían",
+  "más mate que tú 🐝"
+ ],
+ "explicacion": [
+  "Parte el plano en áreas iguales",
+  "con el menor perímetro"
+ ],
+ "cierre": [
+  "Lo demostró Thomas Hales en 1999:",
+  "la **conjetura del panal**"
+ ],
+ "caption": "Si quieres dividir un plano en celdas de la misma área usando la menor cantidad de borde posible, la mejor forma es con hexágonos regulares. Por eso a las abejas les conviene: menos cera para el mismo espacio.\nSe sospechaba desde la antigüedad y Thomas Hales lo demostró en 1999.\nMándaselo a alguien que ame la naturaleza.\n#matematicas #matebellx #geometria",
+ "threads": "Si quieres dividir un plano en celdas de la misma área usando la menor cantidad de borde posible, la mejor forma es con hexágonos regulares. Por eso a las abejas les conviene: menos cera para el mismo espacio.\nSe sospechaba desde la antigüedad y Thomas Hales lo demostró en 1999.\nMándaselo a alguien que ame la naturaleza.",
+ "musica": 26,
+ "fondo": "fractal",
+ "semilla": 14
+}

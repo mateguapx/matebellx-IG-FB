@@ -1,0 +1,24 @@
+{
+ "fecha": "2026-12-30",
+ "horario": 1,
+ "figura": {
+  "tipo": "braquistocrona"
+ },
+ "arriba": [
+  "¿cuál llega primero?",
+  "la recta o la curva 🏁"
+ ],
+ "explicacion": [
+  "La curva es más larga, pero baja",
+  "rápido y gana velocidad"
+ ],
+ "cierre": [
+  "El camino más rápido es la",
+  "**braquistócrona**"
+ ],
+ "caption": "Dos canicas sin fricción bajan del mismo punto al mismo punto. La de la recta recorre menos distancia, pero la de la curva cae casi en picada al inicio, toma velocidad y llega primero. Esa curva más rápida es una cicloide.\nJohann Bernoulli planteó este reto en 1696 y lo resolvieron él, Newton, Leibniz y otros.\nComenta cuál creías que ganaba.\n#matematicas #matebellx #fisica",
+ "threads": "Dos canicas sin fricción bajan del mismo punto al mismo punto. La de la recta recorre menos distancia, pero la de la curva cae casi en picada al inicio, toma velocidad y llega primero. Esa curva más rápida es una cicloide.\nJohann Bernoulli planteó este reto en 1696 y lo resolvieron él, Newton, Leibniz y otros.\nComenta cuál creías que ganaba.",
+ "musica": 12,
+ "fondo": "fractal",
+ "semilla": 9
+}

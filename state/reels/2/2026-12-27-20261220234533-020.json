@@ -1,0 +1,26 @@
+{
+ "fecha": "2026-12-27",
+ "horario": 2,
+ "figura": {
+  "tipo": "caminata",
+  "caminantes": 260,
+  "semilla": 5
+ },
+ "arriba": [
+  "260 borrachitos",
+  "salen de fiesta 🍻"
+ ],
+ "explicacion": [
+  "Cada paso va en dirección al azar",
+  "se alejan como √pasos"
+ ],
+ "cierre": [
+  "Así se reparte el humo en el aire:",
+  "la **caminata aleatoria**"
+ ],
+ "caption": "Cada punto da pasos del mismo tamaño en direcciones al azar. No van a ningún lado en particular, pero se alejan: después de n pasos, su distancia típica al inicio (la raíz del promedio de las distancias al cuadrado) es √n pasos.\nCon este modelo se describe cómo se reparte el humo o un perfume en un cuarto.\nSíguenos para más azar con orden.\n#matematicas #matebellx #probabilidad",
+ "threads": "Cada punto da pasos del mismo tamaño en direcciones al azar. No van a ningún lado en particular, pero se alejan: después de n pasos, su distancia típica al inicio (la raíz del promedio de las distancias al cuadrado) es √n pasos.\nCon este modelo se describe cómo se reparte el humo o un perfume en un cuarto.\nSíguenos para más azar con orden.",
+ "musica": 16,
+ "fondo": "fractal",
+ "semilla": 14
+}

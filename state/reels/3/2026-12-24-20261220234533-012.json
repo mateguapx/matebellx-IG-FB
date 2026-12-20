@@ -1,0 +1,25 @@
+{
+ "fecha": "2026-12-24",
+ "horario": 3,
+ "figura": {
+  "tipo": "circulo_rectangulo",
+  "rebanadas": 20
+ },
+ "arriba": [
+  "corté un círculo",
+  "como pizza 🍕"
+ ],
+ "explicacion": [
+  "Las rebanadas forman un rectángulo",
+  "π·r × r = π·r²"
+ ],
+ "cierre": [
+  "Así se ve de dónde sale",
+  "el **área del círculo**"
+ ],
+ "caption": "Corta un círculo en muchas rebanadas y acomódalas alternando: forman casi un rectángulo. Su base es media circunferencia, π·r, y su altura es el radio, r. Entre más rebanadas, más se parece, y su área es π·r².\nGuárdalo para tu próximo examen.\n#matematicas #matebellx #geometria",
+ "threads": "Corta un círculo en muchas rebanadas y acomódalas alternando: forman casi un rectángulo. Su base es media circunferencia, π·r, y su altura es el radio, r. Entre más rebanadas, más se parece, y su área es π·r².\nGuárdalo para tu próximo examen.",
+ "musica": 20,
+ "fondo": "fractal",
+ "semilla": 8
+}

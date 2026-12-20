@@ -1,0 +1,25 @@
+{
+ "fecha": "2026-12-27",
+ "horario": 1,
+ "figura": {
+  "tipo": "sierpinski",
+  "niveles": 6
+ },
+ "arriba": [
+  "quité el centro",
+  "una y otra vez 🔺"
+ ],
+ "explicacion": [
+  "Quita el triángulo de en medio",
+  "y repite en cada pedazo"
+ ],
+ "cierre": [
+  "Un fractal que nunca se termina:",
+  "el **triángulo de Sierpinski**"
+ ],
+ "caption": "En cada paso, cada triángulo se parte en 4 y se quita el de en medio: quedan 3 veces más triángulos. Después de 6 pasos hay 729. Si sigues para siempre, el área que queda tiende a cero, pero la figura sigue ahí.\nWacław Sierpiński lo describió en 1915.\nSíguenos para más fractales.\n#matematicas #matebellx #fractales",
+ "threads": "En cada paso, cada triángulo se parte en 4 y se quita el de en medio: quedan 3 veces más triángulos. Después de 6 pasos hay 729. Si sigues para siempre, el área que queda tiende a cero, pero la figura sigue ahí.\nWacław Sierpiński lo describió en 1915.\nSíguenos para más fractales.",
+ "musica": 9,
+ "fondo": "fractal",
+ "semilla": 12
+}

@@ -1,0 +1,25 @@
+{
+ "fecha": "2026-12-31",
+ "horario": 1,
+ "figura": {
+  "tipo": "pi_camino",
+  "digitos": 2400
+ },
+ "arriba": [
+  "le di a π",
+  "un lápiz ✏️"
+ ],
+ "explicacion": [
+  "Cada dígito es una dirección",
+  "3 → 108°,  1 → 36°,  4 → 144°"
+ ],
+ "cierre": [
+  "Un camino que nunca se repite:",
+  "los **dígitos de π**"
+ ],
+ "caption": "Cada dígito de π dice hacia dónde dar un paso: el 0 hacia arriba y cada dígito gira 36° más. Con los primeros 2400 dígitos sale este camino. Como π es irracional, sus dígitos nunca se repiten en un ciclo.\nSíguenos para empezar el año con más matemáticas.\n#matematicas #matebellx #pi",
+ "threads": "Cada dígito de π dice hacia dónde dar un paso: el 0 hacia arriba y cada dígito gira 36° más. Con los primeros 2400 dígitos sale este camino. Como π es irracional, sus dígitos nunca se repiten en un ciclo.\nSíguenos para empezar el año con más matemáticas.",
+ "musica": 3,
+ "fondo": "fractal",
+ "semilla": 7
+}

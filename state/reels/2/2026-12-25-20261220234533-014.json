@@ -1,0 +1,27 @@
+{
+ "fecha": "2026-12-25",
+ "horario": 2,
+ "figura": {
+  "tipo": "onda_pendulos",
+  "pendulos": 15,
+  "base": 10,
+  "ciclo": 12
+ },
+ "arriba": [
+  "15 péndulos",
+  "bailando juntos 🐍"
+ ],
+ "explicacion": [
+  "Cada uno da una oscilación más",
+  "que el anterior en 12 segundos"
+ ],
+ "cierre": [
+  "Y al final se vuelven a alinear:",
+  "la **onda de péndulos**"
+ ],
+ "caption": "El más largo da 10 oscilaciones en 12 segundos, el siguiente 11, luego 12… hasta 24. Como sus ritmos son distintos, se desfasan y forman serpientes, ondas y zigzags, y a los 12 segundos vuelven a quedar alineados.\nEl largo de cada uno se elige para que su periodo sea justo ese: el periodo crece con la raíz del largo.\nSíguenos para más física bonita.\n#matematicas #matebellx #fisica",
+ "threads": "El más largo da 10 oscilaciones en 12 segundos, el siguiente 11, luego 12… hasta 24. Como sus ritmos son distintos, se desfasan y forman serpientes, ondas y zigzags, y a los 12 segundos vuelven a quedar alineados.\nEl largo de cada uno se elige para que su periodo sea justo ese: el periodo crece con la raíz del largo.\nSíguenos para más física bonita.",
+ "musica": 4,
+ "fondo": "fractal",
+ "semilla": 12
+}

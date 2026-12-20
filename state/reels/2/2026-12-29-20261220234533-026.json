@@ -1,0 +1,27 @@
+{
+ "fecha": "2026-12-29",
+ "horario": 2,
+ "figura": {
+  "tipo": "rumor",
+  "nodos": 130,
+  "contagio": 0.22,
+  "semilla": 4
+ },
+ "arriba": [
+  "así se vuelve viral",
+  "una canción 🎵"
+ ],
+ "explicacion": [
+  "Cada oyente se la pasa a amigos",
+  "lento, explota y se llena"
+ ],
+ "cierre": [
+  "Este crecimiento dibuja una",
+  "**curva en S**"
+ ],
+ "caption": "Al principio pocos la conocen y crece lento. Cuando muchos la comparten, explota. Al final casi todos ya la escucharon y se frena. Esa forma de S aparece en canciones, rumores y epidemias.\nPruébalo tú en el simulador de difusión de rumores de mateguapo.com, en Modelaje Matemático.\n#matematicas #matebellx #modelaje",
+ "threads": "Al principio pocos la conocen y crece lento. Cuando muchos la comparten, explota. Al final casi todos ya la escucharon y se frena. Esa forma de S aparece en canciones, rumores y epidemias.\nPruébalo tú en el simulador de difusión de rumores de mateguapo.com, en Modelaje Matemático.",
+ "musica": 28,
+ "fondo": "fractal",
+ "semilla": 7
+}

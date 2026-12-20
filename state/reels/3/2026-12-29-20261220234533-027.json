@@ -1,0 +1,24 @@
+{
+ "fecha": "2026-12-29",
+ "horario": 3,
+ "figura": {
+  "tipo": "serie_geometrica"
+ },
+ "arriba": [
+  "me comí la mitad",
+  "y luego otra mitad… 🍰"
+ ],
+ "explicacion": [
+  "½ + ¼ + ⅛ + … nunca se pasa",
+  "y llena exactamente 1"
+ ],
+ "cierre": [
+  "Una suma infinita que da 1:",
+  "la **serie geométrica**"
+ ],
+ "caption": "Comes la mitad de un pastel, luego la mitad de lo que queda, luego la mitad de lo que queda… Nunca te lo acabas en un número finito de mordidas, pero la suma infinita ½ + ¼ + ⅛ + … es exactamente 1.\nMándaselo a quien siempre deja el último pedazo.\n#matematicas #matebellx #infinito",
+ "threads": "Comes la mitad de un pastel, luego la mitad de lo que queda, luego la mitad de lo que queda… Nunca te lo acabas en un número finito de mordidas, pero la suma infinita ½ + ¼ + ⅛ + … es exactamente 1.\nMándaselo a quien siempre deja el último pedazo.",
+ "musica": 5,
+ "fondo": "fractal",
+ "semilla": 8
+}

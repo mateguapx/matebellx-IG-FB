@@ -1,0 +1,24 @@
+{
+ "fecha": "2026-12-30",
+ "horario": 2,
+ "figura": {
+  "tipo": "pascal_fibonacci"
+ },
+ "arriba": [
+  "el triángulo de Pascal",
+  "esconde a Fibonacci 🤫"
+ ],
+ "explicacion": [
+  "Suma cada diagonal inclinada",
+  "1, 1, 2, 3, 5, 8, 13, 21…"
+ ],
+ "cierre": [
+  "Aparecen, uno tras otro, los",
+  "números de **Fibonacci**"
+ ],
+ "caption": "En el triángulo de Pascal cada número es la suma de los dos de arriba. Si sumas sus diagonales poco inclinadas, salen 1, 1, 2, 3, 5, 8, 13, 21, 34, 55: la sucesión de Fibonacci.\nGuárdalo para tu próxima clase de combinatoria.\n#matematicas #matebellx #fibonacci",
+ "threads": "En el triángulo de Pascal cada número es la suma de los dos de arriba. Si sumas sus diagonales poco inclinadas, salen 1, 1, 2, 3, 5, 8, 13, 21, 34, 55: la sucesión de Fibonacci.\nGuárdalo para tu próxima clase de combinatoria.",
+ "musica": 19,
+ "fondo": "fractal",
+ "semilla": 12
+}

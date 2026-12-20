@@ -1,0 +1,24 @@
+{
+ "fecha": "2026-12-22",
+ "horario": 1,
+ "figura": {
+  "tipo": "pitagoras_agua"
+ },
+ "arriba": [
+  "Pitágoras con agua",
+  "y sin fórmulas 💧"
+ ],
+ "explicacion": [
+  "El agua de los dos cuadritos",
+  "llena el grande: a² + b² = c²"
+ ],
+ "cierre": [
+  "Así se ve, sin palabras, el",
+  "**teorema de Pitágoras**"
+ ],
+ "caption": "En un triángulo rectángulo, el cuadrado sobre el lado más largo tiene la misma área que los otros dos juntos.\nAquí con un triángulo de lados 3, 4 y 5: 9 + 16 = 25.\nGuárdalo para explicárselo a alguien sin escribir una fórmula.\n#matematicas #matebellx #geometria #pitagoras",
+ "threads": "En un triángulo rectángulo, el cuadrado sobre el lado más largo tiene la misma área que los otros dos juntos.\nAquí con un triángulo de lados 3, 4 y 5: 9 + 16 = 25.\nGuárdalo para explicárselo a alguien sin escribir una fórmula.",
+ "musica": 24,
+ "fondo": "fractal",
+ "semilla": 12
+}

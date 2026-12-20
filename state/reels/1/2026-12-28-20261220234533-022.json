@@ -1,0 +1,24 @@
+{
+ "fecha": "2026-12-28",
+ "horario": 1,
+ "figura": {
+  "tipo": "cubo_desarrollo"
+ },
+ "arriba": [
+  "así se ve un dado",
+  "desarmado 🎲"
+ ],
+ "explicacion": [
+  "Un cubo se abre en 6 cuadrados",
+  "y hay 11 formas de hacerlo"
+ ],
+ "cierre": [
+  "Esta figura de cruz es un",
+  "**desarrollo** del cubo"
+ ],
+ "caption": "Si cortas un cubo por algunas aristas y lo aplanas, obtienes 6 cuadrados unidos: un desarrollo plano. La cruz es el más famoso, pero hay exactamente 11 desarrollos distintos del cubo, sin contar giros ni reflejos.\n¿Puedes dibujar los 11? Te retamos en los comentarios.\n#matematicas #matebellx #geometria",
+ "threads": "Si cortas un cubo por algunas aristas y lo aplanas, obtienes 6 cuadrados unidos: un desarrollo plano. La cruz es el más famoso, pero hay exactamente 11 desarrollos distintos del cubo, sin contar giros ni reflejos.\n¿Puedes dibujar los 11? Te retamos en los comentarios.",
+ "musica": 0,
+ "fondo": "fractal",
+ "semilla": 8
+}

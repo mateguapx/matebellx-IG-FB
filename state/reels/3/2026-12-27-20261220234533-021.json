@@ -1,0 +1,24 @@
+{
+ "fecha": "2026-12-27",
+ "horario": 3,
+ "figura": {
+  "tipo": "angulos_triangulo"
+ },
+ "arriba": [
+  "corté las esquinas",
+  "de un triángulo ✂️"
+ ],
+ "explicacion": [
+  "Juntas forman una línea recta:",
+  "α + β + γ = 180°"
+ ],
+ "cierre": [
+  "En todo triángulo, la suma de",
+  "sus **ángulos** es 180°"
+ ],
+ "caption": "Recorta las tres esquinas de cualquier triángulo de papel y júntalas: siempre forman media vuelta, 180°. Funciona con triángulos de cualquier forma, siempre que estén en un plano.\nGuárdalo y pruébalo con una hoja.\n#matematicas #matebellx #geometria",
+ "threads": "Recorta las tres esquinas de cualquier triángulo de papel y júntalas: siempre forman media vuelta, 180°. Funciona con triángulos de cualquier forma, siempre que estén en un plano.\nGuárdalo y pruébalo con una hoja.",
+ "musica": 23,
+ "fondo": "fractal",
+ "semilla": 7
+}

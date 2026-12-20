@@ -9,7 +9,8 @@ Playfair + Cormorant. Guion de cada reel:
   hasta 13 s todo se queda fijo, sin efectos de salida.
 Todo dentro de la zona segura de Reels (nada bajo la barra de arriba, los botones de la derecha ni el copy de abajo).
 
-Figuras (campo "figura" del reel):
+Figuras (campo "figura" del reel): desde el 20 dic 2026 cada reel es un CONCEPTO distinto, con su escena en
+bot/escenas.py (teseracto, tablero de Galton, Monty Hall, péndulo doble…). Las de abajo son las figuras viejas (retiradas):
   {"tipo": "tabla", "k": 2, "n": 200}                 cada punto i se une con k·i mod n (k=2 cardioide, k=3 nefroide…)
   {"tipo": "rosa", "p": 5, "q": 2}                    r = cos(p/q·θ)
   {"tipo": "espirografo", "R": 5, "r": 3, "d": 5, "modo": "hipo"|"epi"}   hipotrocoide / epitrocoide
@@ -313,6 +314,9 @@ class Girasol:
 
 
 def figura(f):
+    from .escenas import ESCENAS
+    if f["tipo"] in ESCENAS:
+        return ESCENAS[f["tipo"]](f)
     return {"tabla": Tabla, "girasol": Girasol}.get(f["tipo"], Curva)(f)
 
 
@@ -330,7 +334,8 @@ class Reel:
         self._fija = None
 
     def _figura(self, t):
-        if t >= T1 + 1.0 and self._fija is not None:
+        fin = getattr(self.fig, "fin", T1 + 1.0)
+        if t >= fin and self._fija is not None:
             return self._fija.copy()
         L = self.fig.lineas(t)
         glow = cv2.GaussianBlur(L, (0, 0), 14) * 1.6 + cv2.GaussianBlur(L, (0, 0), 40) * 1.2
@@ -339,7 +344,7 @@ class Reel:
         self.fig.puntos(t, c)
         a = np.ndarray((H, W, 4), np.uint8, s.get_data()).astype(np.float32)
         img = img * (1 - a[:, :, 3:] / 255) + a[:, :, :3]
-        if t >= T1 + 1.0: self._fija = img.copy()
+        if t >= fin: self._fija = img.copy()
         return img
 
     @staticmethod

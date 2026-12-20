@@ -1,0 +1,25 @@
+{
+ "fecha": "2026-12-25",
+ "horario": 3,
+ "figura": {
+  "tipo": "impares",
+  "n": 8
+ },
+ "arriba": [
+  "suma los impares",
+  "y mira qué sale ✨"
+ ],
+ "explicacion": [
+  "Cada impar es una L alrededor",
+  "1 + 3 + 5 + … + 15 = 8²"
+ ],
+ "cierre": [
+  "Los impares siempre suman un",
+  "**cuadrado perfecto**"
+ ],
+ "caption": "1 = 1², 1 + 3 = 2², 1 + 3 + 5 = 3²… Cada número impar es una escuadra en forma de L que agranda el cuadrado en uno. Los primeros n impares suman n².\nMándaselo a quien cree que las demostraciones son aburridas.\n#matematicas #matebellx #numeros",
+ "threads": "1 = 1², 1 + 3 = 2², 1 + 3 + 5 = 3²… Cada número impar es una escuadra en forma de L que agranda el cuadrado en uno. Los primeros n impares suman n².\nMándaselo a quien cree que las demostraciones son aburridas.",
+ "musica": 11,
+ "fondo": "fractal",
+ "semilla": 14
+}

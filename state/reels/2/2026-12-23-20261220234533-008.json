@@ -1,0 +1,26 @@
+{
+ "fecha": "2026-12-23",
+ "horario": 2,
+ "figura": {
+  "tipo": "monty_hall",
+  "juegos": 1000,
+  "semilla": 11
+ },
+ "arriba": [
+  "¿te quedas con tu",
+  "puerta o cambias? 🚪"
+ ],
+ "explicacion": [
+  "Cambiar gana 2 de cada 3 veces;",
+  "quedarte, solo 1 de cada 3"
+ ],
+ "cierre": [
+  "Engañó hasta a matemáticos:",
+  "el **problema de Monty Hall**"
+ ],
+ "caption": "Hay un auto detrás de una de 3 puertas. Eliges una; el presentador, que sabe dónde está el auto, abre otra con una cabra y te deja cambiar. Tu primera elección acierta solo 1 de cada 3 veces, así que al cambiar ganas 2 de cada 3.\nAquí lo simulamos 1000 veces: quedarse ganó 36 % y cambiar 64 %.\n¿Tú habrías cambiado? Dinos en los comentarios.\n#matematicas #matebellx #probabilidad",
+ "threads": "Hay un auto detrás de una de 3 puertas. Eliges una; el presentador, que sabe dónde está el auto, abre otra con una cabra y te deja cambiar. Tu primera elección acierta solo 1 de cada 3 veces, así que al cambiar ganas 2 de cada 3.\nAquí lo simulamos 1000 veces: quedarse ganó 36 % y cambiar 64 %.\n¿Tú habrías cambiado? Dinos en los comentarios.",
+ "musica": 22,
+ "fondo": "fractal",
+ "semilla": 9
+}

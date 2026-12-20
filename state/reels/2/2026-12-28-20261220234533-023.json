@@ -1,0 +1,25 @@
+{
+ "fecha": "2026-12-28",
+ "horario": 2,
+ "figura": {
+  "tipo": "collatz",
+  "inicio": 27
+ },
+ "arriba": [
+  "el 27 sube hasta 9232",
+  "antes de caer 📈"
+ ],
+ "explicacion": [
+  "Par: ÷ 2.   Impar: × 3 + 1.",
+  "27 → 82 → 41 → 124 → …"
+ ],
+ "cierre": [
+  "¿Siempre llega a 1? Nadie lo sabe:",
+  "la **conjetura de Collatz**"
+ ],
+ "caption": "Empiezas en 27: es impar, así que 3 × 27 + 1 = 82; es par, 82 ÷ 2 = 41… El 27 tarda 111 pasos en llegar a 1 y en el camino sube hasta 9232.\nSe ha comprobado con computadora para números gigantes, pero nadie ha demostrado que cualquier número llegue a 1.\nComenta un número y lo intentamos.\n#matematicas #matebellx #numeros",
+ "threads": "Empiezas en 27: es impar, así que 3 × 27 + 1 = 82; es par, 82 ÷ 2 = 41… El 27 tarda 111 pasos en llegar a 1 y en el camino sube hasta 9232.\nSe ha comprobado con computadora para números gigantes, pero nadie ha demostrado que cualquier número llegue a 1.\nComenta un número y lo intentamos.",
+ "musica": 7,
+ "fondo": "fractal",
+ "semilla": 9
+}
