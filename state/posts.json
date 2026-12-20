@@ -10123,5 +10123,31 @@
   "ig_id": "18145762249633695",
   "fb_id": "1382195514976052_122128551081500466",
   "th_id": "17961205938300365"
+ },
+ {
+  "id": "20261220-0415-t3",
+  "ts": "2026-12-20T04:16:16+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "asombro",
+  "tema_clave": "curva:espiral_aurea",
+  "area": "espiral logarítmica áurea r = φ^(2θ/π), la de los girasoles y los caracoles",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": "espiral_aurea",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "los arcos de los cuadrados de Fibonacci imitan la espiral áurea, que crece φ cada cuarto de vuelta",
+  "titulo": "Los arcos en cuadrados de Fibonacci **imitan** esta espiral",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17922267723264082",
+  "fb_id": "1382195514976052_122128595103500466",
+  "th_id": "18132778783911077"
  }
 ]
