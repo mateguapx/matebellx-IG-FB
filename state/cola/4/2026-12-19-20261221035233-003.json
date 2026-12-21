@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "naturaleza",
+ "hook": "metafora",
+ "tema_clave": "idea:naturaleza",
+ "area": "Las pompas de jabón son esféricas porque la esfera encierra el mayor volumen con la menor superficie (desigualdad isoperimétrica, probada en 3D por Schwarz en 1884).",
+ "key": null,
+ "nivel": "general",
+ "fondo": "lissajous",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202610260350-28",
+ "frase_id": null,
+ "semilla": 258483,
+ "modo": "explorar",
+ "fecha": "2026-12-19",
+ "tema": "pompas de jabón y la desigualdad isoperimétrica en 3D",
+ "caption": "Una pompa de jabón no sabe geometría, y aun así resuelve un problema de optimización.\n\nLa película de jabón tira para tener la menor superficie posible, y de todas las formas que encierran el mismo aire, la esfera es la que usa menos piel. Es la desigualdad isoperimétrica: S³ ≥ 36πV², con igualdad solo en la esfera. H. A. Schwarz la demostró en el espacio en 1884.\n\nDedícaselo a quien te abraza con todo.\n\n#matebellx #mateguapo #geometria #naturaleza",
+ "threads": "La próxima vez que veas una pompa de jabón 💛 Es redonda porque la película tira para gastar la menor superficie posible, y la esfera encierra el mismo aire con menos piel que cualquier otra forma. S³ ≥ 36πV², y solo la esfera llega a la igualdad. ¿A quién le mandarías una pompa?",
+ "slides": [
+  {
+   "title": "Una pompa de jabón **abraza** el mayor aire con la menor piel",
+   "text": "Solo la esfera alcanza la igualdad. H. A. Schwarz lo demostró en el espacio en 1884.",
+   "display": "S^3 \\ge 36\\pi\\,V^2",
+   "layout": "normal"
+  }
+ ]
+}

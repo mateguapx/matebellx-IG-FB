@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "naturaleza",
+ "hook": "pregunta",
+ "tema_clave": "idea:naturaleza",
+ "area": "Sismos: subir 1 en la escala de magnitud multiplica la energía liberada por 10^1.5 ≈ 31.6, y subir 2 la multiplica por 1000.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "fractal",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202612070350-04",
+ "frase_id": null,
+ "semilla": 116346,
+ "modo": "explotar",
+ "fecha": "2026-12-09",
+ "tema": "escala de magnitud de sismos: energía × 10^1.5 por grado",
+ "caption": "Un sismo de magnitud 8 no es «un poco» más fuerte que uno de 6.\n\nLa escala de magnitud es logarítmica: cada grado más multiplica la energía liberada por 10^1.5 ≈ 31.6. Dos grados la multiplican por 10³ = 1000.\nPor eso, entre 6 y 8 hay la misma distancia que entre una vela y mil velas.\n\nCompártelo con quien siempre pregunta «¿de cuánto fue?» después de temblar.\n\n#matebellx #mateguapo #sismos #logaritmos",
+ "threads": "Algo que cambia cómo escuchas las noticias de un temblor 💛 Cada grado de magnitud multiplica la energía por unas 31.6 veces. Así que un sismo de 8 libera mil veces la energía de uno de 6. Dos números que parecen cercanos esconden un abismo. ¿Lo sabías?",
+ "slides": [
+  {
+   "title": "¿Sabías que un sismo de 8 libera **mil** veces la energía de uno de 6?",
+   "text": "Cada grado de magnitud multiplica la energía por $10^{1.5}\\approx 31.6$.",
+   "display": "\\frac{E_2}{E_1} = 10^{1.5\\,(M_2 - M_1)}",
+   "layout": "normal"
+  }
+ ]
+}

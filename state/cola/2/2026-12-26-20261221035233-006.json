@@ -1,0 +1,38 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "curva",
+ "hook": "asombro",
+ "tema_clave": "curva:lissajous",
+ "area": "curva de Lissajous x = sen(a t + δ), y = sen(b t)",
+ "key": "MULTIVARIABLE",
+ "nivel": "uni",
+ "fondo": "geometria",
+ "curva_tipo": "lissajous",
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 548998,
+ "modo": "explotar",
+ "fecha": "2026-12-26",
+ "tema": "Lissajous 5:4: razón racional cierra la curva, irracional la vuelve densa",
+ "caption": "Dos vaivenes, uno en cada dirección, y nada más.\n\nSi la razón de sus frecuencias es racional, como 5 a 4, la curva regresa a su inicio y se cierra en una figura como esta. Si la razón es irracional, nunca se cierra: con el tiempo pasa tan cerca como quieras de cada punto del cuadrado.\n\nMándaselo a alguien que vibre en tu misma frecuencia.\n\n#matebellx #mateguapo #lissajous #curvas",
+ "threads": "Dos oscilaciones, una horizontal y otra vertical, en ritmo 5 a 4, tejen esta figura y se cierra 💛 Si la razón fuera irracional, la curva jamás regresaría al inicio y acabaría rozando cada punto del cuadrado. ¿A quién le mandarías esta curva?",
+ "slides": [
+  {
+   "title": "Dos vaivenes en ritmo 5 a 4 tejen esta figura **cerrada**",
+   "text": "Con una razón irracional nunca se cierra: pasa tan cerca como quieras de cada punto.",
+   "display": "\\begin{aligned}x&=\\sin(5t+1.57)\\\\ y&=\\sin(4t)\\end{aligned}",
+   "curva": {
+    "tipo": "lissajous",
+    "params": {
+     "a": 5,
+     "b": 4,
+     "delta": 1.5708
+    }
+   },
+   "layout": "curva"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "identidad",
+ "hook": "dato_preciso",
+ "tema_clave": "el número 1729 de Hardy y Ramanujan",
+ "area": "el número 1729 de Hardy y Ramanujan",
+ "key": null,
+ "nivel": "general",
+ "fondo": "espiral",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 566356,
+ "modo": "explotar",
+ "fecha": "2026-12-08",
+ "tema": "1729: suma de dígitos por su reverso (1, 81, 1458, 1729)",
+ "caption": "Suma los dígitos de 1729 y obtienes 19. Voltea el 19, multiplica, y vuelve a aparecer 1729.\n\n1 + 7 + 2 + 9 = 19, y 19 × 91 = 1729.\nSolo cuatro enteros positivos hacen este truco: 1, 81, 1458 y 1729. La anécdota del taxi de Hardy y Ramanujan lo hizo famoso por otra razón; este es otro de sus secretos.\n\nMándaselo a alguien que diga que los números son aburridos.\n\n#matebellx #mateguapo #numeros #ramanujan",
+ "threads": "Hoy me encontré esto 💛 Sumas los dígitos de 1729: da 19. Volteas el 19 y te queda 91. Multiplicas 19 × 91… y regresa 1729. Solo hay cuatro números que lo hacen: 1, 81, 1458 y 1729. ¿Lo comprobaste con la calculadora?",
+ "slides": [
+  {
+   "title": "Suma sus dígitos, voltea el resultado, multiplica: vuelve **1729**",
+   "text": "Solo cuatro números lo cumplen: 1, 81, 1458 y 1729.",
+   "display": "\\begin{aligned} 1+7+2+9 &= 19 \\\\ 19 \\times 91 &= 1729 \\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

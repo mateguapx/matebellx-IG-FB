@@ -1,0 +1,38 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "curva",
+ "hook": "pregunta",
+ "tema_clave": "curva:epitrocoide",
+ "area": "espirógrafo exterior (epitrocoide) con radios R, r y distancia d",
+ "key": "GEOMETRIA",
+ "nivel": "bach",
+ "fondo": "rejilla",
+ "curva_tipo": "epitrocoide",
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 263435,
+ "modo": "explorar",
+ "fecha": "2026-12-27",
+ "tema": "epitrocoide: rueda de radio 1 alrededor de una de radio 5, cinco lazos",
+ "caption": "Esta flor la dibuja un punto pegado a una rueda.\n\nUna rueda de radio 1 gira por fuera de un círculo de radio 5. Un punto a distancia 3 de su centro deja este rastro: como 5/1 es entero, la curva se cierra en una sola vuelta y tiene 5 lazos.\nEs lo mismo que hace un espirógrafo de juguete, escrito en dos ecuaciones.\n\nCompártelo con quien tenía un espirógrafo de niño.\n\n#matebellx #mateguapo #espirografo #geometria",
+ "threads": "¿Te acuerdas del espirógrafo? 💛 Esta curva sale de una rueda de radio 1 girando por fuera de un círculo de radio 5, con el lápiz a distancia 3 del centro. Como 5 entre 1 es entero, se cierra en una vuelta con 5 lazos. ¿Cuántos dibujaste de niño?",
+ "slides": [
+  {
+   "title": "¿Sabías que esta flor sale de una rueda **girando** alrededor de otra?",
+   "text": "Rueda de radio 1 sobre un círculo de radio 5: se cierra en una vuelta, con 5 lazos.",
+   "display": "\\begin{aligned}x&=6\\cos t-3\\cos(6\\,t)\\\\ y&=6\\sin t-3\\sin(6\\,t)\\end{aligned}",
+   "curva": {
+    "tipo": "epitrocoide",
+    "params": {
+     "R": 5,
+     "r": 1,
+     "d": 3.0
+    }
+   },
+   "layout": "curva"
+  }
+ ]
+}

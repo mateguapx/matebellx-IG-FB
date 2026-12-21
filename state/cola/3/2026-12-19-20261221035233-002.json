@@ -1,0 +1,34 @@
+{
+ "tipo": 3,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "curva",
+ "hook": "pregunta",
+ "tema_clave": "curva:mandelbrot",
+ "area": "conjunto de Mandelbrot z → z² + c",
+ "key": null,
+ "nivel": "general",
+ "fondo": "geometria",
+ "curva_tipo": "mandelbrot",
+ "serie": "Ecuación del día",
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 805886,
+ "modo": "explotar",
+ "fecha": "2026-12-19",
+ "tema": "conjunto de Mandelbrot: su borde tiene dimensión 2 (Shishikura, 1998)",
+ "caption": "Ecuación del día: el conjunto de Mandelbrot.\n\nToma un número c, empieza en z = 0 y repite z → z² + c una y otra vez. Si el resultado no se escapa al infinito, c pertenece al conjunto.\nEso es todo. Y aun así su borde es tan enredado que tiene dimensión 2, como si fuera un plano: lo demostró Mitsuhiro Shishikura en 1998.\n\nGuárdalo para cuando alguien diga que las reglas simples dan cosas simples.\n\n#matebellx #mateguapo #fractales #mandelbrot",
+ "threads": "Me sigue pareciendo increíble 💛 Esta figura sale de repetir una sola cuenta: z² + c. Nada más. Y su borde es tan enredado que tiene dimensión 2, como un plano entero (Shishikura lo probó en 1998). ¿Cuál es tu fractal favorito?",
+ "slides": [
+  {
+   "title": "¿Sabías que esta figura infinita sale de repetir **una** sola cuenta?",
+   "text": "Su borde tiene dimensión 2, como un plano. Lo demostró Mitsuhiro Shishikura en 1998.",
+   "display": "z_{n+1}=z_n^2+c",
+   "curva": {
+    "tipo": "mandelbrot",
+    "params": {}
+   },
+   "layout": "curva"
+  }
+ ]
+}

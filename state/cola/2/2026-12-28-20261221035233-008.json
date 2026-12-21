@@ -1,0 +1,30 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "demostracion",
+ "hook": "pregunta",
+ "tema_clave": "libro:TRIGONOMETRIA",
+ "area": "ecuaciones trigonométricas",
+ "key": "TRIGONOMETRIA",
+ "nivel": "bach",
+ "fondo": "formulas",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 543347,
+ "modo": "explorar",
+ "fecha": "2026-12-28",
+ "tema": "sen x + cos x = √2 sen(x + π/4): nunca pasa de √2",
+ "caption": "Hay ecuaciones que no tienen solución, y se puede saber sin probar valores.\n\nSi escribes sen x + cos x = √2 · sen(x + π/4), todo se vuelve claro: un seno nunca pasa de 1, así que la suma nunca pasa de √2 ≈ 1.414.\nPor eso sen x + cos x = 1.5 no tiene ninguna solución real.\n\nMándaselo a quien está estudiando trigonometría.\n\n#matebellx #mateguapo #trigonometria #demostracion",
+ "threads": "Un truco que me encanta 💛 sen x + cos x parece que podría valer cualquier cosa, pero es √2 · sen(x + π/4). Y un seno nunca pasa de 1, así que la suma nunca pasa de √2 ≈ 1.414. ¿Cuánto vale el mínimo, entonces?",
+ "slides": [
+  {
+   "title": "¿Sabías que seno más coseno **nunca** pasa de $\\sqrt{2}$?",
+   "text": "Por eso $\\sin x+\\cos x=1.5$ no tiene solución: $1.5>\\sqrt{2}\\approx 1.414$.",
+   "display": "\\sin x+\\cos x=\\sqrt{2}\\,\\sin\\Big(x+\\frac{\\pi}{4}\\Big)\\le\\sqrt{2}",
+   "layout": "normal"
+  }
+ ]
+}
