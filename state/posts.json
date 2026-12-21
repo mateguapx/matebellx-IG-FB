@@ -10305,5 +10305,31 @@
   "ig_id": "17963609427266670",
   "fb_id": "1382195514976052_122128807971500466",
   "th_id": "18029723405928868"
+ },
+ {
+  "id": "20261221-0825-t4",
+  "ts": "2026-12-21T08:26:26+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "demostracion",
+  "hook": "pregunta",
+  "tema_clave": "idea:demostracion",
+  "area": "e es irracional (Fourier, 1815): si e = p/q, al multiplicar e = ∑ 1/k! por q! la parte después del término q sería un entero entre 0 y 1/q, lo cual es imposible.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "lissajous",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": "Domingo de demostraciones",
+  "idea_id": "202611090350-11",
+  "frase_id": null,
+  "tema": "e es irracional: la prueba de Fourier (1815)",
+  "titulo": "¿Sabías que $e$ **no** cabe en ninguna fracción? La prueba cabe aquí",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18158546215555297",
+  "fb_id": "1382195514976052_122128831671500466",
+  "th_id": "18121563001835656"
  }
 ]

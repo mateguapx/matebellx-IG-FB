@@ -529,7 +529,7 @@
   "formato": "demostracion",
   "idea": "e es irracional (Fourier, 1815): si e = p/q, al multiplicar e = ∑ 1/k! por q! la parte después del término q sería un entero entre 0 y 1/q, lo cual es imposible.",
   "creada": "20261109",
-  "usada": null
+  "usada": "2026-12-21T08:26:26+00:00"
  },
  {
   "id": "202611230351-00",
