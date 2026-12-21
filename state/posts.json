@@ -10279,5 +10279,31 @@
   "ig_id": "18091965407513084",
   "fb_id": "1382195514976052_122128748733500466",
   "th_id": "18082174739460301"
+ },
+ {
+  "id": "20261221-0444-t3",
+  "ts": "2026-12-21T04:45:54+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "metafora",
+  "tema_clave": "curva:julia",
+  "area": "conjunto de Julia z → z² + c con c = c_re + i·c_im",
+  "key": null,
+  "nivel": "general",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": "julia",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "conjunto de Julia del conejo de Douady (c = −0.123 + 0.745i)",
+  "titulo": "Cada número $c$ deja su **huella**: esta es la del conejo de Douady",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17963609427266670",
+  "fb_id": "1382195514976052_122128807971500466",
+  "th_id": "18029723405928868"
  }
 ]
