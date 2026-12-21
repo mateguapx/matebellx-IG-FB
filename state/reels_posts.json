@@ -541,5 +541,26 @@
   "fb_id": "1636206854928266",
   "th_id": "17898685335436728",
   "ts": "2026-12-21T11:01:54+00:00"
+ },
+ {
+  "fecha": "2026-12-21",
+  "horario": 1,
+  "figura": {
+   "tipo": "teseracto"
+  },
+  "arriba": [
+   "así se ve un cubo",
+   "en 4 dimensiones 🤯"
+  ],
+  "cierre": [
+   "Su sombra en 3D gira así:",
+   "el **teseracto**"
+  ],
+  "musica": 3,
+  "semilla": 7,
+  "ig_id": "18346138297275278",
+  "fb_id": "2407799026650249",
+  "th_id": "18119330390622251",
+  "ts": "2026-12-21T23:46:58+00:00"
  }
 ]
