@@ -1,20 +1,20 @@
 {
  "top": [
   {
-   "titulo": "Ahora mismo, dos puntos **opuestos** de la Tierra sienten lo mismo",
-   "formato": "naturaleza",
+   "titulo": "El símbolo ∞ nació en 1655. Su **ecuación** llegó en 1694",
+   "formato": "curva",
    "hook": "asombro",
-   "tema": "Borsuk-Ulam: dos puntos opuestos de la Tierra con igual temperatura y presión",
-   "fondo": "geometria",
-   "score": 3.692,
+   "tema": "Wallis y el símbolo ∞ (1655); Bernoulli y la lemniscata (1694)",
+   "fondo": "formulas",
+   "score": 5.0,
    "metricas": {
-    "reach": 51,
-    "shares": 0,
-    "saved": 2,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 105,
-    "likes": 7,
+    "reach": 342,
+    "shares": 2,
+    "saved": 9,
+    "follows": 1,
+    "profile_visits": 2,
+    "views": 591,
+    "likes": 32,
     "comments": 0
    }
   },
@@ -24,15 +24,15 @@
    "hook": "dato_preciso",
    "tema": "teorema de Cantor: el conjunto potencia siempre es mayor (escalera de infinitos)",
    "fondo": "fractal",
-   "score": 3.607,
+   "score": 3.599,
    "metricas": {
-    "reach": 7105,
+    "reach": 7376,
     "shares": 62,
-    "saved": 67,
-    "follows": 24,
-    "profile_visits": 33,
-    "views": 18433,
-    "likes": 493,
+    "saved": 70,
+    "follows": 26,
+    "profile_visits": 35,
+    "views": 19118,
+    "likes": 510,
     "comments": 5
    }
   },
@@ -42,7 +42,7 @@
    "hook": "historia",
    "tema": "nabla, el arpa, y la derivada direccional como producto punto",
    "fondo": "funciones",
-   "score": 3.604,
+   "score": 3.593,
    "metricas": {
     "reach": 43,
     "shares": 0,
@@ -80,14 +80,14 @@
    "hook": "historia",
    "tema": "Mirzakhani soñaba de niña con ser escritora; Medalla Fields 2014",
    "fondo": "lissajous",
-   "score": 0.277,
+   "score": 0.317,
    "metricas": {
-    "reach": 22,
+    "reach": 26,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 63,
+    "views": 72,
     "likes": 1,
     "comments": 0
    }
@@ -98,14 +98,14 @@
    "hook": "metafora",
    "tema": "la espiral de Arquímedes convierte giro uniforme en avance uniforme: la leva de corazón",
    "fondo": "geometria",
-   "score": 0.214,
+   "score": 0.217,
    "metricas": {
-    "reach": 11,
+    "reach": 12,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 23,
+    "views": 24,
     "likes": 0,
     "comments": 0
    }
