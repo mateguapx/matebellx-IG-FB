@@ -493,5 +493,30 @@
   "fb_id": "1700327968543511",
   "th_id": "18178908313458933",
   "ts": "2026-12-20T20:41:25+00:00"
+ },
+ {
+  "fecha": "2026-12-20",
+  "horario": 2,
+  "figura": {
+   "tipo": "espirografo",
+   "R": 8,
+   "r": 3,
+   "d": 3,
+   "modo": "hipo"
+  },
+  "arriba": [
+   "tres vueltas",
+   "y ocho picos ⭐"
+  ],
+  "cierre": [
+   "La pluma en el borde dibuja",
+   "una **hipocicloide** de 8 picos"
+  ],
+  "musica": 27,
+  "semilla": 14,
+  "ig_id": "18102292817109467",
+  "fb_id": "1214802594411784",
+  "th_id": "18295146547294033",
+  "ts": "2026-12-21T01:30:41+00:00"
  }
 ]
