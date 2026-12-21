@@ -10395,5 +10395,31 @@
   "ig_id": "18158546215555297",
   "fb_id": "1382195514976052_122128831671500466",
   "th_id": "18121563001835656"
+ },
+ {
+  "id": "20261221-2218-t1",
+  "ts": "2026-12-21T22:19:42+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "identidad",
+  "hook": "pregunta",
+  "tema_clave": "la fórmula de Euler para poliedros",
+  "area": "la fórmula de Euler para poliedros",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "fórmula de Euler en el balón de futbol: 60 − 90 + 32 = 2",
+  "titulo": "¿Sabías que un balón de futbol cumple la **fórmula** de Euler?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18147443392734380",
+  "fb_id": "1382195514976052_122128965027500466",
+  "th_id": "18149720770647037"
  }
 ]
