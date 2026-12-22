@@ -10577,5 +10577,31 @@
   "ig_id": "17948579529090667",
   "fb_id": "1382195514976052_122129177523500466",
   "th_id": "18109610960372530"
+ },
+ {
+  "id": "20261222-2338-t2",
+  "ts": "2026-12-22T23:39:29+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "curva",
+  "hook": "asombro",
+  "tema_clave": "curva:astroide",
+  "area": "astroide x = cos³t, y = sen³t",
+  "key": "FINANCIERAS",
+  "nivel": "bach",
+  "fondo": "formulas",
+  "modo": "explorar",
+  "curva_tipo": "astroide",
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "la astroide como envolvente de una escalera que resbala",
+  "titulo": "Una escalera que resbala por la pared dibuja esta **estrella**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18105114704541755",
+  "fb_id": "1382195514976052_122129197083500466",
+  "th_id": "18093776786422150"
  }
 ]
