@@ -8,13 +8,13 @@
    "fondo": "formulas",
    "score": 5.0,
    "metricas": {
-    "reach": 342,
+    "reach": 375,
     "shares": 2,
-    "saved": 9,
-    "follows": 1,
+    "saved": 10,
+    "follows": 3,
     "profile_visits": 2,
-    "views": 591,
-    "likes": 32,
+    "views": 645,
+    "likes": 35,
     "comments": 0
    }
   },
@@ -24,15 +24,15 @@
    "hook": "dato_preciso",
    "tema": "teorema de Cantor: el conjunto potencia siempre es mayor (escalera de infinitos)",
    "fondo": "fractal",
-   "score": 3.599,
+   "score": 4.041,
    "metricas": {
-    "reach": 7376,
+    "reach": 7583,
     "shares": 62,
     "saved": 70,
     "follows": 26,
     "profile_visits": 35,
-    "views": 19118,
-    "likes": 510,
+    "views": 19548,
+    "likes": 518,
     "comments": 5
    }
   },
@@ -42,7 +42,7 @@
    "hook": "historia",
    "tema": "nabla, el arpa, y la derivada direccional como producto punto",
    "fondo": "funciones",
-   "score": 3.593,
+   "score": 3.614,
    "metricas": {
     "reach": 43,
     "shares": 0,
@@ -57,12 +57,30 @@
  ],
  "bottom": [
   {
+   "titulo": "De niña, Maryam Mirzakhani soñaba con ser **escritora**",
+   "formato": "historia",
+   "hook": "historia",
+   "tema": "Mirzakhani soñaba de niña con ser escritora; Medalla Fields 2014",
+   "fondo": "lissajous",
+   "score": 0.401,
+   "metricas": {
+    "reach": 29,
+    "shares": 0,
+    "saved": 0,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 80,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
    "titulo": "Un decágono esconde **35** diagonales",
    "formato": "demostracion",
    "hook": "historia",
    "tema": "un polígono de n lados tiene n(n−3)/2 diagonales; el decágono, 35",
    "fondo": "geometria",
-   "score": 0.327,
+   "score": 0.378,
    "metricas": {
     "reach": 27,
     "shares": 0,
@@ -75,30 +93,12 @@
    }
   },
   {
-   "titulo": "De niña, Maryam Mirzakhani soñaba con ser **escritora**",
-   "formato": "historia",
-   "hook": "historia",
-   "tema": "Mirzakhani soñaba de niña con ser escritora; Medalla Fields 2014",
-   "fondo": "lissajous",
-   "score": 0.317,
-   "metricas": {
-    "reach": 26,
-    "shares": 0,
-    "saved": 0,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 72,
-    "likes": 1,
-    "comments": 0
-   }
-  },
-  {
    "titulo": "Esta espiral es una **traductora**: convierte girar en avanzar",
    "formato": "curva",
    "hook": "metafora",
    "tema": "la espiral de Arquímedes convierte giro uniforme en avance uniforme: la leva de corazón",
    "fondo": "geometria",
-   "score": 0.217,
+   "score": 0.228,
    "metricas": {
     "reach": 12,
     "shares": 0,
