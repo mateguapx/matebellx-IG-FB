@@ -10447,5 +10447,31 @@
   "ig_id": "18160353718523495",
   "fb_id": "1382195514976052_122128985349500466",
   "th_id": "18148250683720379"
+ },
+ {
+  "id": "20261222-0600-t3",
+  "ts": "2026-12-22T06:01:14+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "metafora",
+  "tema_clave": "curva:mariposa",
+  "area": "mariposa de Fay r = e^(sen θ) − 2cos 4θ + sen⁵((2θ − π)/24)",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": "mariposa",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "la mariposa de Fay como una rosa de 8 pétalos (−2cos 4θ) deformada por e^(sen θ)",
+  "titulo": "Esta mariposa es una **rosa** de ocho pétalos que aprendió a volar",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18093602060293307",
+  "fb_id": "1382195514976052_122129023875500466",
+  "th_id": "17983842050924411"
  }
 ]
