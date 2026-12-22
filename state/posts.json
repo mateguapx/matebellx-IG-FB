@@ -10421,5 +10421,31 @@
   "ig_id": "18147443392734380",
   "fb_id": "1382195514976052_122128965027500466",
   "th_id": "18149720770647037"
+ },
+ {
+  "id": "20261222-0109-t2",
+  "ts": "2026-12-22T01:10:42+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "identidad",
+  "hook": "historia",
+  "tema_clave": "libro:EDO",
+  "area": "transformada de Laplace",
+  "key": "EDO",
+  "nivel": "uni",
+  "fondo": "ondas",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "transformada de Laplace: derivar se vuelve multiplicar por s",
+  "titulo": "La idea de Laplace que convierte derivar en **multiplicar**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18160353718523495",
+  "fb_id": "1382195514976052_122128985349500466",
+  "th_id": "18148250683720379"
  }
 ]
