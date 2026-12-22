@@ -606,5 +606,26 @@
   "fb_id": "2290717624833726",
   "th_id": "18077671646785189",
   "ts": "2026-12-22T10:39:38+00:00"
+ },
+ {
+  "fecha": "2026-12-22",
+  "horario": 1,
+  "figura": {
+   "tipo": "pitagoras_agua"
+  },
+  "arriba": [
+   "Pitágoras con agua",
+   "y sin fórmulas 💧"
+  ],
+  "cierre": [
+   "Así se ve, sin palabras, el",
+   "**teorema de Pitágoras**"
+  ],
+  "musica": 24,
+  "semilla": 12,
+  "ig_id": "18119409491130941",
+  "fb_id": "1683824476034524",
+  "th_id": "17923125804514695",
+  "ts": "2026-12-22T22:18:35+00:00"
  }
 ]
