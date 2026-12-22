@@ -562,5 +562,28 @@
   "fb_id": "2407799026650249",
   "th_id": "18119330390622251",
   "ts": "2026-12-21T23:46:58+00:00"
+ },
+ {
+  "fecha": "2026-12-21",
+  "horario": 2,
+  "figura": {
+   "tipo": "galton",
+   "bolitas": 560,
+   "semilla": 7
+  },
+  "arriba": [
+   "dejé caer 560 bolitas",
+   "salió una campana 🔔"
+  ],
+  "cierre": [
+   "El azar sumado dibuja la",
+   "**campana de Gauss**"
+  ],
+  "musica": 10,
+  "semilla": 8,
+  "ig_id": "18652831021065153",
+  "fb_id": "2235785824040253",
+  "th_id": "18100825274145797",
+  "ts": "2026-12-22T03:30:14+00:00"
  }
 ]
