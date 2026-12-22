@@ -10473,5 +10473,31 @@
   "ig_id": "18093602060293307",
   "fb_id": "1382195514976052_122129023875500466",
   "th_id": "17983842050924411"
+ },
+ {
+  "id": "20261222-0829-t4",
+  "ts": "2026-12-22T08:30:50+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "historia",
+  "hook": "pregunta",
+  "tema_clave": "idea:historia",
+  "area": "Euler quedó casi ciego en 1771 y siguió trabajando dictando a sus ayudantes; en 1775 produjo en promedio un artículo por semana.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "fractal",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202611230351-02",
+  "frase_id": null,
+  "tema": "Euler y la notación: f(x) en 1734, e hacia 1728, i en 1777 ya ciego",
+  "titulo": "¿Sabías que Euler eligió las letras $e$, $i$ y $f(x)$ que **usamos**?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17893011393690299",
+  "fb_id": "1382195514976052_122129039451500466",
+  "th_id": "17890681803505124"
  }
 ]
