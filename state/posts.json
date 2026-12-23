@@ -10695,5 +10695,31 @@
   "ig_id": "18084900422771985",
   "fb_id": "1382195514976052_122129311389500466",
   "th_id": "18125550847955338"
+ },
+ {
+  "id": "20261223-2020-t1",
+  "ts": "2026-12-23T20:22:04+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "naturaleza",
+  "hook": "pregunta",
+  "tema_clave": "el ángulo áureo en las plantas",
+  "area": "el ángulo áureo en las plantas",
+  "key": null,
+  "nivel": "general",
+  "fondo": "lissajous",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "las espirales del girasol: 34 y 55, dos Fibonacci seguidos",
+  "titulo": "¿Sabías que las espirales de un girasol se cuentan con **Fibonacci**?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18133687201831231",
+  "fb_id": "1382195514976052_122129452827500466",
+  "th_id": "18242913424318938"
  }
 ]
