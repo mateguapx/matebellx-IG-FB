@@ -627,5 +627,28 @@
   "fb_id": "1683824476034524",
   "th_id": "17923125804514695",
   "ts": "2026-12-22T22:18:35+00:00"
+ },
+ {
+  "fecha": "2026-12-22",
+  "horario": 2,
+  "figura": {
+   "tipo": "pendulo_doble",
+   "angulo": 2.0,
+   "diferencia": 0.001
+  },
+  "arriba": [
+   "dos péndulos casi",
+   "idénticos 😵"
+  ],
+  "cierre": [
+   "Un cambio mínimo, otro destino:",
+   "esto es el **caos**"
+  ],
+  "musica": 1,
+  "semilla": 14,
+  "ig_id": "18133909703301480",
+  "fb_id": "1174727714920485",
+  "th_id": "18137296087696180",
+  "ts": "2026-12-23T02:47:45+00:00"
  }
 ]
