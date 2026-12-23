@@ -10629,5 +10629,31 @@
   "ig_id": "18018793151759952",
   "fb_id": "1382195514976052_122129275761500466",
   "th_id": "18152717470571957"
+ },
+ {
+  "id": "20261223-0821-t4",
+  "ts": "2026-12-23T08:22:12+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "demostracion",
+  "hook": "historia",
+  "tema_clave": "idea:demostracion",
+  "area": "Pitágoras por reacomodo: el cuadrado de lado a+b contiene cuatro triángulos y un cuadrado c²; (a+b)² = c² + 2ab da a² + b² = c².",
+  "key": null,
+  "nivel": "general",
+  "fondo": "geometria",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": "Domingo de demostraciones",
+  "idea_id": "202610190351-02",
+  "frase_id": null,
+  "tema": "Pitágoras por reacomodo y la tablilla babilónica Plimpton 322",
+  "titulo": "Mil años antes de Pitágoras, Babilonia ya conocía su **teorema**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18084900422771985",
+  "fb_id": "1382195514976052_122129311389500466",
+  "th_id": "18125550847955338"
  }
 ]
