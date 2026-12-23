@@ -650,5 +650,27 @@
   "fb_id": "1174727714920485",
   "th_id": "18137296087696180",
   "ts": "2026-12-23T02:47:45+00:00"
+ },
+ {
+  "fecha": "2026-12-22",
+  "horario": 3,
+  "figura": {
+   "tipo": "kaprekar",
+   "inicio": 3524
+  },
+  "arriba": [
+   "elige 4 cifras",
+   "y acabas aquí 😳"
+  ],
+  "cierre": [
+   "En 7 pasos o menos llegas a la",
+   "**constante de Kaprekar**"
+  ],
+  "musica": 8,
+  "semilla": 7,
+  "ig_id": "18131106893513204",
+  "fb_id": "1513909917359137",
+  "th_id": "18128109184962641",
+  "ts": "2026-12-23T10:39:51+00:00"
  }
 ]
