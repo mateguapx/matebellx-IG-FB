@@ -8,13 +8,13 @@
    "fondo": "formulas",
    "score": 5.0,
    "metricas": {
-    "reach": 375,
+    "reach": 407,
     "shares": 2,
     "saved": 10,
     "follows": 3,
-    "profile_visits": 2,
-    "views": 645,
-    "likes": 35,
+    "profile_visits": 3,
+    "views": 711,
+    "likes": 36,
     "comments": 0
    }
   },
@@ -24,52 +24,52 @@
    "hook": "dato_preciso",
    "tema": "teorema de Cantor: el conjunto potencia siempre es mayor (escalera de infinitos)",
    "fondo": "fractal",
-   "score": 4.041,
+   "score": 3.575,
    "metricas": {
-    "reach": 7583,
-    "shares": 62,
+    "reach": 7744,
+    "shares": 63,
     "saved": 70,
-    "follows": 26,
-    "profile_visits": 35,
-    "views": 19548,
-    "likes": 518,
+    "follows": 27,
+    "profile_visits": 37,
+    "views": 19894,
+    "likes": 525,
     "comments": 5
    }
   },
   {
-   "titulo": "El símbolo $\\nabla$ se llama nabla por un **arpa** antigua",
-   "formato": "identidad",
-   "hook": "historia",
-   "tema": "nabla, el arpa, y la derivada direccional como producto punto",
-   "fondo": "funciones",
-   "score": 3.614,
+   "titulo": "Una curva sin saltos que cambia de opinión en **cada** punto",
+   "formato": "infinito",
+   "hook": "metafora",
+   "tema": "función de Weierstrass (1872): continua sin derivada en ningún punto",
+   "fondo": "lissajous",
+   "score": 3.511,
    "metricas": {
-    "reach": 43,
-    "shares": 0,
-    "saved": 1,
+    "reach": 30,
+    "shares": 2,
+    "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 95,
-    "likes": 4,
-    "comments": 1
+    "views": 74,
+    "likes": 5,
+    "comments": 0
    }
   }
  ],
  "bottom": [
   {
-   "titulo": "De niña, Maryam Mirzakhani soñaba con ser **escritora**",
-   "formato": "historia",
-   "hook": "historia",
-   "tema": "Mirzakhani soñaba de niña con ser escritora; Medalla Fields 2014",
-   "fondo": "lissajous",
-   "score": 0.401,
+   "titulo": "La luz dibuja un pedazo de esta curva en tu taza de **café**",
+   "formato": "curva",
+   "hook": "asombro",
+   "tema": "nefroide: la curva de luz en la taza de café",
+   "fondo": "geometria",
+   "score": 0.553,
    "metricas": {
-    "reach": 29,
+    "reach": 18,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 80,
+    "views": 42,
     "likes": 1,
     "comments": 0
    }
@@ -80,7 +80,7 @@
    "hook": "historia",
    "tema": "un polígono de n lados tiene n(n−3)/2 diagonales; el decágono, 35",
    "fondo": "geometria",
-   "score": 0.378,
+   "score": 0.392,
    "metricas": {
     "reach": 27,
     "shares": 0,
