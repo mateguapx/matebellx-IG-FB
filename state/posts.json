@@ -10603,5 +10603,31 @@
   "ig_id": "18105114704541755",
   "fb_id": "1382195514976052_122129197083500466",
   "th_id": "18093776786422150"
+ },
+ {
+  "id": "20261223-0523-t3",
+  "ts": "2026-12-23T05:24:02+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "asombro",
+  "tema_clave": "curva:epitrocoide",
+  "area": "espirógrafo exterior (epitrocoide) con radios R, r y distancia d",
+  "key": null,
+  "nivel": "general",
+  "fondo": "rejilla",
+  "modo": "explotar",
+  "curva_tipo": "epitrocoide",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "caracol de Pascal como epitrocoide con R = r = 1, d = 2",
+  "titulo": "Un círculo que rueda sobre otro igual deja este **caracol**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18018793151759952",
+  "fb_id": "1382195514976052_122129275761500466",
+  "th_id": "18152717470571957"
  }
 ]
