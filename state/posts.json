@@ -10721,5 +10721,31 @@
   "ig_id": "18133687201831231",
   "fb_id": "1382195514976052_122129452827500466",
   "th_id": "18242913424318938"
+ },
+ {
+  "id": "20261223-2338-t2",
+  "ts": "2026-12-23T23:39:02+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "demostracion",
+  "hook": "asombro",
+  "tema_clave": "libro:MULTIVARIABLE",
+  "area": "multiplicadores de Lagrange",
+  "key": "MULTIVARIABLE",
+  "nivel": "uni",
+  "fondo": "funciones",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "multiplicadores de Lagrange: en el óptimo ∇f es paralelo a ∇g",
+  "titulo": "En el punto óptimo, dos gradientes se vuelven **paralelos**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18087875951410900",
+  "fb_id": "1382195514976052_122129475723500466",
+  "th_id": "18241499782323440"
  }
 ]
