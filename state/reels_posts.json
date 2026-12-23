@@ -672,5 +672,29 @@
   "fb_id": "1513909917359137",
   "th_id": "18128109184962641",
   "ts": "2026-12-23T10:39:51+00:00"
+ },
+ {
+  "fecha": "2026-12-23",
+  "horario": 1,
+  "figura": {
+   "tipo": "mandelbrot_zoom",
+   "c_re": -1.7658,
+   "c_im": 0.0,
+   "ancho": 0.06
+  },
+  "arriba": [
+   "hice zoom al fractal",
+   "y apareció otra vez 🤯"
+  ],
+  "cierre": [
+   "Lleva copias de sí mismo dentro:",
+   "el **conjunto de Mandelbrot**"
+  ],
+  "musica": 15,
+  "semilla": 8,
+  "ig_id": "18621423415071485",
+  "fb_id": "30184333471184042",
+  "th_id": "18152472364580631",
+  "ts": "2026-12-23T22:07:20+00:00"
  }
 ]
