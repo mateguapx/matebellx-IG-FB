@@ -696,5 +696,28 @@
   "fb_id": "30184333471184042",
   "th_id": "18152472364580631",
   "ts": "2026-12-23T22:07:20+00:00"
+ },
+ {
+  "fecha": "2026-12-23",
+  "horario": 2,
+  "figura": {
+   "tipo": "monty_hall",
+   "juegos": 1000,
+   "semilla": 11
+  },
+  "arriba": [
+   "¿te quedas con tu",
+   "puerta o cambias? 🚪"
+  ],
+  "cierre": [
+   "Engañó hasta a matemáticos:",
+   "el **problema de Monty Hall**"
+  ],
+  "musica": 22,
+  "semilla": 9,
+  "ig_id": "18129884011705734",
+  "fb_id": "1884084526127738",
+  "th_id": "18451380148181179",
+  "ts": "2026-12-24T02:55:50+00:00"
  }
 ]
