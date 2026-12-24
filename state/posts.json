@@ -10877,5 +10877,31 @@
   "ig_id": "18088810142713797",
   "fb_id": "1382195514976052_122129721891500466",
   "th_id": "18001929864101965"
+ },
+ {
+  "id": "20261224-2320-t2",
+  "ts": "2026-12-24T23:21:17+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "identidad",
+  "hook": "pregunta",
+  "tema_clave": "libro:EDP",
+  "area": "ecuación del calor",
+  "key": "EDP",
+  "nivel": "uni",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "ecuación del calor: la temperatura cambia según la curvatura",
+  "titulo": "¿Sabías que el calor se **suaviza** según la curvatura?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18214666264370927",
+  "fb_id": null,
+  "th_id": "18661321264044441"
  }
 ]
