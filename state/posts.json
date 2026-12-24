@@ -10773,5 +10773,31 @@
   "ig_id": "18064185830557069",
   "fb_id": "1382195514976052_122129532339500466",
   "th_id": "18094866257703573"
+ },
+ {
+  "id": "20261224-0819-t4",
+  "ts": "2026-12-24T08:20:16+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "historia",
+  "hook": "historia",
+  "tema_clave": "idea:historia",
+  "area": "Brahmagupta, en su Brahmasphutasiddhanta (628), dio reglas para operar con el cero como número: a − a = 0 y a · 0 = 0.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "fractal",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202610260350-08",
+  "frase_id": null,
+  "tema": "Brahmagupta (628) y las reglas del cero: a − a = 0, a · 0 = 0",
+  "titulo": "En el año 628, Brahmagupta trató al cero como un **número**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18135903352804644",
+  "fb_id": "1382195514976052_122129557089500466",
+  "th_id": "18124069169469175"
  }
 ]
