@@ -719,5 +719,27 @@
   "fb_id": "1884084526127738",
   "th_id": "18451380148181179",
   "ts": "2026-12-24T02:55:50+00:00"
+ },
+ {
+  "fecha": "2026-12-23",
+  "horario": 3,
+  "figura": {
+   "tipo": "suma_gauss",
+   "n": 10
+  },
+  "arriba": [
+   "sumar del 1 al 100",
+   "sin calculadora 😎"
+  ],
+  "cierre": [
+   "El truco de las dos escaleras:",
+   "la **suma de Gauss**"
+  ],
+  "musica": 29,
+  "semilla": 12,
+  "ig_id": "18664556605018089",
+  "fb_id": "1159243086908010",
+  "th_id": "18148228780667371",
+  "ts": "2026-12-24T10:49:29+00:00"
  }
 ]
