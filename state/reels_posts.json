@@ -741,5 +741,32 @@
   "fb_id": "1159243086908010",
   "th_id": "18148228780667371",
   "ts": "2026-12-24T10:49:29+00:00"
+ },
+ {
+  "fecha": "2026-12-24",
+  "horario": 1,
+  "figura": {
+   "tipo": "circulo_maximo",
+   "lat1": 19.43,
+   "lon1": -99.13,
+   "lat2": 35.68,
+   "lon2": 139.69,
+   "ciudad1": "CDMX",
+   "ciudad2": "Tokio"
+  },
+  "arriba": [
+   "¿por qué los aviones",
+   "vuelan en curva? ✈️"
+  ],
+  "cierre": [
+   "Ese camino sobre la esfera es un",
+   "**círculo máximo**"
+  ],
+  "musica": 6,
+  "semilla": 14,
+  "ig_id": "18147947716616260",
+  "fb_id": "1714543120332581",
+  "th_id": "18621799012070890",
+  "ts": "2026-12-24T22:08:37+00:00"
  }
 ]
