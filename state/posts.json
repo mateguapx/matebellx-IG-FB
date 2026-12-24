@@ -10851,5 +10851,31 @@
   "ig_id": "18135903352804644",
   "fb_id": "1382195514976052_122129557089500466",
   "th_id": "18124069169469175"
+ },
+ {
+  "id": "20261224-2023-t1",
+  "ts": "2026-12-24T20:24:54+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "infinito",
+  "hook": "dato_preciso",
+  "tema_clave": "idea:infinito",
+  "area": "El símbolo ∞ lo introdujo John Wallis en 1655, en su tratado De sectionibus conicis.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202611230351-23",
+  "frase_id": null,
+  "tema": "0.999… = 1 con 10x − x = 9",
+  "titulo": "$0.999\\ldots$ no se acerca a 1: **es** 1",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18088810142713797",
+  "fb_id": "1382195514976052_122129721891500466",
+  "th_id": "18001929864101965"
  }
 ]
