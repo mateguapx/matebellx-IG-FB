@@ -10747,5 +10747,31 @@
   "ig_id": "18087875951410900",
   "fb_id": "1382195514976052_122129475723500466",
   "th_id": "18241499782323440"
+ },
+ {
+  "id": "20261224-0528-t3",
+  "ts": "2026-12-24T05:29:26+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "metafora",
+  "tema_clave": "curva:fourier",
+  "area": "sumas parciales de Fourier de la onda cuadrada con n términos",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": "fourier",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "la onda cuadrada con 25 senos impares y el fenómeno de Gibbs",
+  "titulo": "Cada seno es una **voz** más en el coro de la onda cuadrada",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18064185830557069",
+  "fb_id": "1382195514976052_122129532339500466",
+  "th_id": "18094866257703573"
  }
 ]
