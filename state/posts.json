@@ -11032,5 +11032,31 @@
   "ig_id": "18029903912944503",
   "fb_id": "1382195514976052_122129937153500466",
   "th_id": "17972225085253610"
+ },
+ {
+  "id": "20261225-2316-t2",
+  "ts": "2026-12-25T23:17:05+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "identidad",
+  "hook": "metafora",
+  "tema_clave": "libro:FINANCIERAS",
+  "area": "amortización de créditos",
+  "key": "FINANCIERAS",
+  "nivel": "bach",
+  "fondo": "lissajous",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "amortización: pago fijo cuya parte de interés baja y la de capital sube",
+  "titulo": "Cada pago es igual, pero por **dentro** cambia mes a mes",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18104205185422979",
+  "fb_id": "1382195514976052_122129955387500466",
+  "th_id": "17974332888226684"
  }
 ]
