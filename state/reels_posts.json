@@ -768,5 +768,27 @@
   "fb_id": "1714543120332581",
   "th_id": "18621799012070890",
   "ts": "2026-12-24T22:08:37+00:00"
+ },
+ {
+  "fecha": "2026-12-24",
+  "horario": 2,
+  "figura": {
+   "tipo": "ulam",
+   "lado": 71
+  },
+  "arriba": [
+   "acomodé los números",
+   "en espiral 🌀"
+  ],
+  "cierre": [
+   "Stanisław Ulam la dibujó en 1963:",
+   "la **espiral de Ulam**"
+  ],
+  "musica": 13,
+  "semilla": 7,
+  "ig_id": "18661278307002265",
+  "fb_id": "1483678590644166",
+  "th_id": "17982067311167288",
+  "ts": "2026-12-25T02:45:20+00:00"
  }
 ]
