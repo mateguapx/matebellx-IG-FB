@@ -10929,5 +10929,31 @@
   "ig_id": "18145303375667588",
   "fb_id": "1382195514976052_122129787495500466",
   "th_id": "18121687150833033"
+ },
+ {
+  "id": "20261225-0836-t4",
+  "ts": "2026-12-25T08:37:20+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "frase",
+  "hook": "asombro",
+  "tema_clave": "frase:Maryam Mirzakhani",
+  "area": "La belleza de las matemáticas solo se muestra a sus seguidores más pacientes.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "fractal",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": "mirzakhani-paciencia",
+  "tema": "frase de Maryam Mirzakhani",
+  "titulo": "La belleza de las matemáticas solo se muestra a sus seguidores más pacientes.",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18035652215858625",
+  "fb_id": "1382195514976052_122129814387500466",
+  "th_id": "17965298076278355"
  }
 ]
