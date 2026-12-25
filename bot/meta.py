@@ -52,6 +52,20 @@ def _fb_post(path: str, **data) -> dict:
     return _check(requests.post(f"{FB_BASE}/{path}", data={**data, "access_token": PAGE_TOKEN()}, timeout=60), f"FB POST {path}")
 
 
+def _fb_photo(esperas=(20, 60), **data) -> dict:
+    """POST /photos con reintentos SOLO ante 'Missing or invalid image file' (código 324, subcódigo 2069019):
+    Facebook no logró descargar la imagen y no creó nada, así que reintentar no duplica el post."""
+    for espera in (*esperas, None):
+        try:
+            return _fb_post(f"{PAGE_ID()}/photos", **data)
+        except RuntimeError as e:
+            if espera is None or "2069019" not in str(e):
+                raise
+            print(f"Facebook no pudo descargar la imagen; reintento en {espera} s")
+            time.sleep(espera)
+    raise AssertionError("inalcanzable")
+
+
 def _fb_get(path: str, **params) -> dict:
     return _check(_pedir("GET", f"{FB_BASE}/{path}", True, params={**params, "access_token": PAGE_TOKEN()}), f"FB GET {path}")
 
@@ -168,9 +182,9 @@ def publish_facebook(image_urls: list[str], caption: str) -> str:
     Varias imágenes -> fotos sin publicar + un post del feed que las agrupa."""
     if len(image_urls) == 1:
         extra = {"caption": caption} if caption else {}
-        r = _fb_post(f"{PAGE_ID()}/photos", url=image_urls[0], published="true", **extra)
+        r = _fb_photo(url=image_urls[0], published="true", **extra)
         return r.get("post_id") or r["id"]
-    photo_ids = [_fb_post(f"{PAGE_ID()}/photos", url=u, published="false")["id"] for u in image_urls]
+    photo_ids = [_fb_photo(url=u, published="false")["id"] for u in image_urls]
     attached = json.dumps([{"media_fbid": i} for i in photo_ids])
     extra = {"message": caption} if caption else {}
     return _fb_post(f"{PAGE_ID()}/feed", attached_media=attached, **extra)["id"]

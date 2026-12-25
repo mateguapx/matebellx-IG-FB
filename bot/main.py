@@ -164,9 +164,31 @@ def publish_step() -> None:
         raise RuntimeError("No se publicó en ninguna red: " + " | ".join(errores))
 
 
+def reponer_fb(post_id: str) -> None:
+    """Repone en Facebook un post que salió en IG/Threads pero falló en FB (fb_id vacío en state/posts.json).
+    Usa la imagen que sigue en la rama media. Solo sin descripciones (el texto de FB no se guarda en el estado)."""
+    if PUBLICAR_DESCRIPCIONES:
+        raise SystemExit("Con descripciones activas no se puede reponer: el texto de FB no quedó guardado.")
+    posts = _load("posts.json", [])
+    rec = next((r for r in posts if r.get("id") == post_id), None)
+    if rec is None or rec.get("fb_id"):
+        raise SystemExit(f"{post_id}: no está en posts.json o ya tiene fb_id; no se repone.")
+    repo, branch = os.environ["GITHUB_REPOSITORY"], os.getenv("MEDIA_BRANCH", "media")
+    fb = meta.publish_facebook([f"https://raw.githubusercontent.com/{repo}/{branch}/{post_id}.png"], "")
+    print("FB:", fb)
+    rec["fb_id"] = fb
+    _save("posts.json", posts)
+    if rec.get("cta") == "keyword":
+        kw = _load("kw_posts.json", {"ig": [], "fb": []})
+        kw["fb"].append(fb)
+        _save("kw_posts.json", kw)
+
+
 if __name__ == "__main__":
     import sys
-    if "--publish-step" in sys.argv:
+    if "--reponer-fb" in sys.argv:
+        reponer_fb(sys.argv[sys.argv.index("--reponer-fb") + 1])
+    elif "--publish-step" in sys.argv:
         publish_step()
     else:
         main()
