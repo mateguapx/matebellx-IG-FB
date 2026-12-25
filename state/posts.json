@@ -10903,5 +10903,31 @@
   "ig_id": "18214666264370927",
   "fb_id": "1382195514976052_122129764593500466",
   "th_id": "18661321264044441"
+ },
+ {
+  "id": "20261225-0512-t3",
+  "ts": "2026-12-25T05:13:24+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "asombro",
+  "tema_clave": "curva:rosa",
+  "area": "rosa polar r = cos(kθ); k entero da k pétalos si es impar y 2k si es par; k fraccionario da rosas entrelazadas",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": "rosa",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "rosa polar r = cos 6θ: k par da 2k = 12 pétalos",
+  "titulo": "Una sola ecuación, y florecen **doce** pétalos",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18145303375667588",
+  "fb_id": "1382195514976052_122129787495500466",
+  "th_id": "18121687150833033"
  }
 ]
