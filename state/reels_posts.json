@@ -790,5 +790,27 @@
   "fb_id": "1483678590644166",
   "th_id": "17982067311167288",
   "ts": "2026-12-25T02:45:20+00:00"
+ },
+ {
+  "fecha": "2026-12-24",
+  "horario": 3,
+  "figura": {
+   "tipo": "circulo_rectangulo",
+   "rebanadas": 20
+  },
+  "arriba": [
+   "corté un círculo",
+   "como pizza 🍕"
+  ],
+  "cierre": [
+   "Así se ve de dónde sale",
+   "el **área del círculo**"
+  ],
+  "musica": 20,
+  "semilla": 8,
+  "ig_id": "17927456922466496",
+  "fb_id": "1767865248463853",
+  "th_id": "18364697242216838",
+  "ts": "2026-12-25T10:58:32+00:00"
  }
 ]
