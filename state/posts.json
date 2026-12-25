@@ -11006,5 +11006,31 @@
   "ig_id": "18035652215858625",
   "fb_id": "1382195514976052_122129814387500466",
   "th_id": "17965298076278355"
+ },
+ {
+  "id": "20261225-2020-t1",
+  "ts": "2026-12-25T20:21:43+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "frase",
+  "hook": "asombro",
+  "tema_clave": "frase:Euclides",
+  "area": "No hay camino real hacia la geometría.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": "euclides-camino",
+  "tema": "frase de Euclides",
+  "titulo": "No hay camino real hacia la geometría.",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18029903912944503",
+  "fb_id": "1382195514976052_122129937153500466",
+  "th_id": "17972225085253610"
  }
 ]
