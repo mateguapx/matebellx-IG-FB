@@ -1,128 +1,124 @@
 # Informe de rendimiento
-Actualizado: 2026-12-25T19:27:29+00:00 · posts medidos: 40
+Actualizado: 2026-12-26T18:21:21+00:00 · posts medidos: 40
 
 
 ## Posts (puntaje 1.0 = normal para su tipo)
 
 | Puntaje | Tipo | Formato | Gancho | Título | Alcance | Compart. | Guard. | Seguid. | Coment. |
 |---|---|---|---|---|---|---|---|---|---|
-| 5.00 | 3 | curva | asombro | El símbolo ∞ nació en 1655. Su **ecuació | 454 | 2 | 11 | 3 | 0 |
-| 3.26 | 4 | infinito | dato_preciso | No existe un infinito más grande: siempr | 7870 | 63 | 71 | 27 | 5 |
-| 3.06 | 2 | curva | asombro | Si $c$ está en Mandelbrot, este fractal  | 28 | 0 | 1 | 0 | 0 |
-| 2.68 | 2 | curva | asombro | Para dibujar un escalón, Fourier solo ne | 35 | 0 | 1 | 0 | 0 |
-| 2.67 | 2 | identidad | historia | La idea de Laplace que convierte derivar | 18 | 0 | 1 | 0 | 2 |
-| 2.46 | 1 | naturaleza | historia | Fourier estudiaba el **calor**, no la mú | 27 | 0 | 1 | 0 | 0 |
-| 2.42 | 2 | demostracion | metafora | Un límite es un **desafío**: tú das el e | 34 | 0 | 1 | 0 | 0 |
-| 1.95 | 4 | naturaleza | dato_preciso | A doble distancia, una vela no brilla la | 36 | 0 | 1 | 1 | 0 |
-| 1.86 | 3 | curva | pregunta | ¿Sabías que un monje llamó a estas curva | 38 | 0 | 2 | 0 | 0 |
-| 1.75 | 3 | curva | asombro | Un círculo que rueda sobre otro igual de | 29 | 0 | 2 | 0 | 0 |
-| 1.59 | 4 | frase | asombro | Las matemáticas, vistas correctamente, p | 47 | 0 | 2 | 0 | 0 |
-| 1.56 | 3 | curva | metafora | Cada número $c$ deja su **huella**: esta | 88 | 0 | 0 | 0 | 0 |
-| 1.28 | 1 | historia | asombro | Karen Uhlenbeck fue la **primera** mujer | 40 | 0 | 0 | 0 | 0 |
-| 1.17 | 4 | demostracion | pregunta | ¿Sabías que $e$ **no** cabe en ninguna f | 19 | 0 | 0 | 1 | 0 |
-| 1.16 | 3 | curva | asombro | Los arcos en cuadrados de Fibonacci **im | 30 | 0 | 1 | 0 | 0 |
-| 1.16 | 4 | historia | pregunta | ¿Sabías que Euler eligió las letras $e$, | 25 | 0 | 2 | 0 | 0 |
-| 1.15 | 2 | demostracion | historia | En 1657, Huygens calculó cuánto vale **e | 29 | 0 | 0 | 0 | 2 |
-| 1.13 | 3 | curva | metafora | Esta mariposa es una **rosa** de ocho pé | 28 | 0 | 1 | 0 | 0 |
-| 1.04 | 1 | frase | asombro | La música es un ejercicio oculto de arit | 26 | 0 | 0 | 0 | 0 |
-| 1.02 | 1 | demostracion | asombro | Cada impar es la **distancia** entre dos | 13 | 0 | 0 | 0 | 0 |
-| 1.01 | 1 | naturaleza | pregunta | ¿Sabías que muchas plantas giran **137.5 | 24 | 0 | 0 | 0 | 0 |
-| 0.94 | 1 | infinito | dato_preciso | Zenón dijo que una flecha en vuelo está  | 20 | 0 | 0 | 0 | 0 |
-| 0.91 | 2 | demostracion | pregunta | ¿Sabías que el producto de estos tres co | 29 | 0 | 0 | 0 | 1 |
-| 0.86 | 2 | curva | pregunta | ¿Sabías que $e^{\sin\theta}$ hace más ** | 26 | 0 | 0 | 0 | 0 |
-| 0.82 | 2 | curva | asombro | Una escalera que resbala por la pared di | 23 | 0 | 0 | 0 | 0 |
-| 0.81 | 1 | demostracion | dato_preciso | 3, 7, 11, 19, 23… Los primos $4k+3$ **nu | 24 | 0 | 0 | 0 | 0 |
-| 0.80 | 4 | historia | historia | De niña, Maryam Mirzakhani soñaba con se | 33 | 0 | 1 | 0 | 0 |
-| 0.79 | 2 | identidad | pregunta | ¿Sabías que el área de la elipse sale de | 21 | 0 | 0 | 0 | 1 |
-| 0.79 | 1 | infinito | asombro | Esta suma infinita **nunca** se decide e | 23 | 0 | 0 | 0 | 0 |
-| 0.77 | 1 | naturaleza | dato_preciso | Una población crece más rápido **justo** | 22 | 0 | 0 | 0 | 0 |
-| 0.76 | 4 | demostracion | asombro | Una sola paralela basta para que todo tr | 47 | 0 | 0 | 0 | 0 |
-| 0.70 | 2 | demostracion | metafora | Un determinante cero es una **sombra**:  | 15 | 0 | 0 | 0 | 0 |
-| 0.62 | 4 | demostracion | dato_preciso | Cuatro triángulos y un **hueco**: Pitágo | 23 | 0 | 1 | 0 | 0 |
-| 0.62 | 3 | curva | asombro | Lleva el nombre de Lissajous, pero Bowdi | 35 | 0 | 0 | 0 | 0 |
-| 0.59 | 1 | identidad | pregunta | ¿Sabías que un balón de futbol cumple la | 23 | 0 | 0 | 0 | 0 |
-| 0.58 | 3 | curva | pregunta | ¿Sabías que entre −2 y 2 queda el **95.4 | 32 | 0 | 0 | 0 | 0 |
-| 0.43 | 4 | demostracion | historia | Un decágono esconde **35** diagonales | 28 | 0 | 0 | 0 | 0 |
-| 0.37 | 3 | curva | asombro | La campana cambia de curvatura **justo** | 22 | 0 | 0 | 0 | 0 |
-| 0.33 | 4 | demostracion | historia | Mil años antes de Pitágoras, Babilonia y | 18 | 0 | 0 | 0 | 0 |
-| 0.21 | 3 | curva | metafora | Esta espiral es una **traductora**: conv | 12 | 0 | 0 | 0 | 0 |
+| 5.00 | 3 | curva | asombro | El símbolo ∞ nació en 1655. Su **ecuació | 464 | 2 | 11 | 3 | 0 |
+| 3.40 | 1 | naturaleza | pregunta | ¿Sabías que las espirales de un girasol  | 25 | 0 | 1 | 1 | 0 |
+| 2.45 | 1 | naturaleza | historia | Fourier estudiaba el **calor**, no la mú | 28 | 0 | 1 | 0 | 0 |
+| 1.91 | 4 | naturaleza | dato_preciso | A doble distancia, una vela no brilla la | 38 | 0 | 1 | 1 | 0 |
+| 1.84 | 3 | curva | pregunta | ¿Sabías que un monje llamó a estas curva | 39 | 0 | 2 | 0 | 0 |
+| 1.83 | 4 | historia | historia | En el año 628, Brahmagupta trató al cero | 46 | 0 | 0 | 1 | 0 |
+| 1.78 | 3 | curva | asombro | Un círculo que rueda sobre otro igual de | 34 | 0 | 2 | 0 | 0 |
+| 1.61 | 2 | curva | asombro | Si $c$ está en Mandelbrot, este fractal  | 28 | 0 | 1 | 0 | 0 |
+| 1.56 | 3 | curva | metafora | Cada número $c$ deja su **huella**: esta | 93 | 0 | 0 | 0 | 0 |
+| 1.54 | 4 | frase | asombro | Las matemáticas, vistas correctamente, p | 48 | 0 | 2 | 0 | 0 |
+| 1.50 | 2 | curva | asombro | Para dibujar un escalón, Fourier solo ne | 35 | 0 | 1 | 0 | 0 |
+| 1.39 | 2 | demostracion | metafora | Un límite es un **desafío**: tú das el e | 35 | 0 | 1 | 0 | 0 |
+| 1.39 | 2 | demostracion | asombro | En el punto óptimo, dos gradientes se vu | 35 | 0 | 1 | 0 | 0 |
+| 1.39 | 2 | identidad | historia | La idea de Laplace que convierte derivar | 20 | 0 | 1 | 0 | 2 |
+| 1.24 | 1 | historia | asombro | Karen Uhlenbeck fue la **primera** mujer | 40 | 0 | 0 | 0 | 0 |
+| 1.16 | 3 | curva | asombro | Los arcos en cuadrados de Fibonacci **im | 32 | 0 | 1 | 0 | 0 |
+| 1.16 | 4 | demostracion | pregunta | ¿Sabías que $e$ **no** cabe en ninguna f | 21 | 0 | 0 | 1 | 0 |
+| 1.14 | 3 | curva | metafora | Esta mariposa es una **rosa** de ocho pé | 30 | 0 | 1 | 0 | 0 |
+| 1.12 | 4 | historia | pregunta | ¿Sabías que Euler eligió las letras $e$, | 25 | 0 | 2 | 0 | 0 |
+| 1.02 | 1 | frase | asombro | La música es un ejercicio oculto de arit | 26 | 0 | 0 | 0 | 0 |
+| 1.01 | 1 | demostracion | asombro | Cada impar es la **distancia** entre dos | 13 | 0 | 0 | 0 | 0 |
+| 0.98 | 1 | naturaleza | pregunta | ¿Sabías que muchas plantas giran **137.5 | 24 | 0 | 0 | 0 | 0 |
+| 0.95 | 1 | infinito | dato_preciso | Zenón dijo que una flecha en vuelo está  | 22 | 0 | 0 | 0 | 0 |
+| 0.84 | 3 | curva | metafora | Cada seno es una **voz** más en el coro  | 34 | 0 | 0 | 0 | 0 |
+| 0.83 | 4 | historia | historia | De niña, Maryam Mirzakhani soñaba con se | 34 | 0 | 1 | 0 | 0 |
+| 0.83 | 1 | infinito | asombro | Esta suma infinita **nunca** se decide e | 27 | 0 | 0 | 0 | 0 |
+| 0.77 | 1 | naturaleza | dato_preciso | Una población crece más rápido **justo** | 23 | 0 | 0 | 0 | 0 |
+| 0.76 | 2 | demostracion | historia | En 1657, Huygens calculó cuánto vale **e | 29 | 0 | 0 | 0 | 2 |
+| 0.74 | 4 | demostracion | asombro | Una sola paralela basta para que todo tr | 48 | 0 | 0 | 0 | 0 |
+| 0.60 | 2 | curva | pregunta | ¿Sabías que $e^{\sin\theta}$ hace más ** | 26 | 0 | 0 | 0 | 0 |
+| 0.60 | 4 | demostracion | dato_preciso | Cuatro triángulos y un **hueco**: Pitágo | 23 | 0 | 1 | 0 | 0 |
+| 0.60 | 2 | curva | asombro | Una escalera que resbala por la pared di | 26 | 0 | 0 | 0 | 0 |
+| 0.60 | 1 | identidad | pregunta | ¿Sabías que un balón de futbol cumple la | 25 | 0 | 0 | 0 | 0 |
+| 0.56 | 3 | curva | pregunta | ¿Sabías que entre −2 y 2 queda el **95.4 | 32 | 0 | 0 | 0 | 0 |
+| 0.53 | 2 | identidad | pregunta | ¿Sabías que el área de la elipse sale de | 21 | 0 | 0 | 0 | 1 |
+| 0.46 | 2 | demostracion | metafora | Un determinante cero es una **sombra**:  | 16 | 0 | 0 | 0 | 0 |
+| 0.43 | 4 | demostracion | historia | Un decágono esconde **35** diagonales | 29 | 0 | 0 | 0 | 0 |
+| 0.35 | 3 | curva | asombro | La campana cambia de curvatura **justo** | 22 | 0 | 0 | 0 | 0 |
+| 0.32 | 4 | demostracion | historia | Mil años antes de Pitágoras, Babilonia y | 18 | 0 | 0 | 0 | 0 |
+| 0.20 | 3 | curva | metafora | Esta espiral es una **traductora**: conv | 12 | 0 | 0 | 0 | 0 |
 
 ## Formatos (>1 = funciona mejor que el promedio)
 
-- curva: 1.48
-- infinito: 1.40
-- naturaleza: 1.36
-- identidad: 1.21
-- frase: 1.16
-- historia: 1.05
-- demostracion: 0.95
+- naturaleza: 1.64
+- curva: 1.30
+- historia: 1.17
+- frase: 1.14
+- infinito: 0.95
+- identidad: 0.90
+- demostracion: 0.85
 
 ## Ganchos (>1 = funciona mejor que el promedio)
 
-- asombro: 1.50
-- dato_preciso: 1.29
-- historia: 1.23
-- metafora: 1.15
-- pregunta: 0.99
+- asombro: 1.36
+- pregunta: 1.16
+- historia: 1.11
+- dato_preciso: 1.04
+- metafora: 0.95
 
 ## Temas (>1 = funciona mejor que el promedio)
 
 - curva:lemniscata: 2.33
-- hay infinitos más grandes que otros (Cantor): 1.75
-- curva:julia: 1.66
-- curva:fourier: 1.56
-- libro:EDO: 1.56
-- ondas, sonido y series de Fourier: 1.49
-- libro:CALCULO: 1.48
-- curva:rosa: 1.29
-- curva:epitrocoide: 1.25
-- frase:Bertrand Russell: 1.20
-- idea:naturaleza: 1.18
-- idea:historia: 1.11
+- el ángulo áureo en las plantas: 1.60
+- ondas, sonido y series de Fourier: 1.48
+- curva:julia: 1.29
+- curva:rosa: 1.28
+- curva:epitrocoide: 1.26
+- idea:historia: 1.24
+- frase:Bertrand Russell: 1.18
+- idea:naturaleza: 1.17
+- libro:CALCULO: 1.13
+- libro:EDO: 1.13
+- curva:fourier: 1.08
 - curva:espiral_aurea: 1.05
-- libro:PROBABILIDAD: 1.05
-- frase:Gottfried Leibniz: 1.01
-- la suma de impares da un cuadrado: 1.01
-- el ángulo áureo en las plantas: 1.00
-- curva:mariposa: 1.00
+- frase:Gottfried Leibniz: 1.00
+- la suma de impares da un cuadrado: 1.00
 - la paradoja de Zenón: 0.98
-- libro:TRIGONOMETRIA: 0.97
-- curva:astroide: 0.94
-- Maryam Mirzakhani: 0.93
-- libro:MULTIVARIABLE: 0.93
-- idea:infinito: 0.93
-- los ángulos de un triángulo suman 180°: 0.92
-- libro:LINEAL: 0.90
-- el teorema de Pitágoras sin palabras: 0.88
-- curva:lissajous: 0.87
-- la fórmula de Euler para poliedros: 0.86
-- idea:demostracion: 0.79
-- curva:espiral_arquimedes: 0.74
-- curva:campana: 0.74
+- libro:MULTIVARIABLE: 0.98
+- Maryam Mirzakhani: 0.94
+- idea:infinito: 0.94
+- curva:mariposa: 0.93
+- libro:PROBABILIDAD: 0.92
+- los ángulos de un triángulo suman 180°: 0.91
+- el teorema de Pitágoras sin palabras: 0.87
+- curva:astroide: 0.87
+- la fórmula de Euler para poliedros: 0.87
+- libro:LINEAL: 0.82
+- idea:demostracion: 0.78
+- curva:espiral_arquimedes: 0.73
+- curva:campana: 0.73
 
 ## Fondos (>1 = funciona mejor que el promedio)
 
-- ondas: 1.43
-- fractal: 1.36
-- formulas: 1.31
-- funciones: 1.30
+- lissajous: 1.48
 - espiral: 1.30
-- geometria: 1.19
-- probabilidad: 1.05
-- rejilla: 1.01
-- lissajous: 0.99
-- trig: 0.98
+- fractal: 1.18
+- formulas: 1.18
+- ondas: 1.10
+- funciones: 1.06
+- rejilla: 1.06
+- geometria: 1.04
+- trig: 0.99
+- probabilidad: 0.92
 
 ## Curvas (>1 = funciona mejor que el promedio)
 
 - lemniscata: 2.33
-- julia: 1.66
-- fourier: 1.56
-- rosa: 1.29
-- epitrocoide: 1.25
+- julia: 1.29
+- rosa: 1.28
+- epitrocoide: 1.26
+- fourier: 1.08
 - espiral_aurea: 1.05
-- mariposa: 1.00
-- astroide: 0.94
-- lissajous: 0.87
-- espiral_arquimedes: 0.74
-- campana: 0.74
+- mariposa: 0.93
+- astroide: 0.87
+- espiral_arquimedes: 0.73
+- campana: 0.73

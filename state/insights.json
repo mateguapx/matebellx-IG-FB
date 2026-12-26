@@ -8,49 +8,49 @@
    "fondo": "formulas",
    "score": 5.0,
    "metricas": {
-    "reach": 454,
+    "reach": 464,
     "shares": 2,
     "saved": 11,
     "follows": 3,
     "profile_visits": 3,
-    "views": 785,
+    "views": 797,
     "likes": 38,
     "comments": 0
    }
   },
   {
-   "titulo": "No existe un infinito más grande: siempre hay **otro** mayor",
-   "formato": "infinito",
-   "hook": "dato_preciso",
-   "tema": "teorema de Cantor: el conjunto potencia siempre es mayor (escalera de infinitos)",
-   "fondo": "fractal",
-   "score": 3.26,
+   "titulo": "¿Sabías que las espirales de un girasol se cuentan con **Fibonacci**?",
+   "formato": "naturaleza",
+   "hook": "pregunta",
+   "tema": "las espirales del girasol: 34 y 55, dos Fibonacci seguidos",
+   "fondo": "lissajous",
+   "score": 3.4,
    "metricas": {
-    "reach": 7870,
-    "shares": 63,
-    "saved": 71,
-    "follows": 27,
-    "profile_visits": 37,
-    "views": 20209,
-    "likes": 532,
-    "comments": 5
+    "reach": 25,
+    "shares": 0,
+    "saved": 1,
+    "follows": 1,
+    "profile_visits": 0,
+    "views": 69,
+    "likes": 1,
+    "comments": 0
    }
   },
   {
-   "titulo": "Si $c$ está en Mandelbrot, este fractal es de **una** sola pieza",
-   "formato": "curva",
-   "hook": "asombro",
-   "tema": "conjunto de Julia c = 0.28 + 0.53i: conexo porque c está en Mandelbrot",
-   "fondo": "geometria",
-   "score": 3.055,
+   "titulo": "Fourier estudiaba el **calor**, no la música, cuando halló estas sumas",
+   "formato": "naturaleza",
+   "hook": "historia",
+   "tema": "Fourier descubrió sus series estudiando el calor (1807), no el sonido",
+   "fondo": "espiral",
+   "score": 2.448,
    "metricas": {
     "reach": 28,
     "shares": 0,
     "saved": 1,
     "follows": 0,
-    "profile_visits": 1,
-    "views": 63,
-    "likes": 5,
+    "profile_visits": 2,
+    "views": 49,
+    "likes": 4,
     "comments": 0
    }
   }
@@ -62,7 +62,7 @@
    "hook": "asombro",
    "tema": "puntos de inflexión de la campana de Gauss en x = ±1",
    "fondo": "formulas",
-   "score": 0.37,
+   "score": 0.352,
    "metricas": {
     "reach": 22,
     "shares": 0,
@@ -80,7 +80,7 @@
    "hook": "historia",
    "tema": "Pitágoras por reacomodo y la tablilla babilónica Plimpton 322",
    "fondo": "geometria",
-   "score": 0.328,
+   "score": 0.317,
    "metricas": {
     "reach": 18,
     "shares": 0,
@@ -98,7 +98,7 @@
    "hook": "metafora",
    "tema": "la espiral de Arquímedes convierte giro uniforme en avance uniforme: la leva de corazón",
    "fondo": "geometria",
-   "score": 0.215,
+   "score": 0.205,
    "metricas": {
     "reach": 12,
     "shares": 0,
