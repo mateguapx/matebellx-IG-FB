@@ -861,5 +861,27 @@
   "fb_id": "1092825570495637",
   "th_id": "18114674447193766",
   "ts": "2026-12-26T02:34:43+00:00"
+ },
+ {
+  "fecha": "2026-12-25",
+  "horario": 3,
+  "figura": {
+   "tipo": "impares",
+   "n": 8
+  },
+  "arriba": [
+   "suma los impares",
+   "y mira qué sale ✨"
+  ],
+  "cierre": [
+   "Los impares siempre suman un",
+   "**cuadrado perfecto**"
+  ],
+  "musica": 11,
+  "semilla": 14,
+  "ig_id": "18387400711240804",
+  "fb_id": "1732724568468557",
+  "th_id": "18389509162234368",
+  "ts": "2026-12-26T10:31:21+00:00"
  }
 ]
