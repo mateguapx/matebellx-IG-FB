@@ -11189,5 +11189,31 @@
   "ig_id": "18218093923365412",
   "fb_id": "1382195514976052_122130148713500466",
   "th_id": "17922593922261150"
+ },
+ {
+  "id": "20261226-2234-t2",
+  "ts": "2026-12-26T22:37:12+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "curva",
+  "hook": "asombro",
+  "tema_clave": "curva:lissajous",
+  "area": "curva de Lissajous x = sen(a t + δ), y = sen(b t)",
+  "key": "MULTIVARIABLE",
+  "nivel": "uni",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": "lissajous",
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "Lissajous 5:4: razón racional cierra la curva, irracional la vuelve densa",
+  "titulo": "Dos vaivenes en ritmo 5 a 4 tejen esta figura **cerrada**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18125924719976992",
+  "fb_id": "1382195514976052_122130176043500466",
+  "th_id": "18136998322830262"
  }
 ]
