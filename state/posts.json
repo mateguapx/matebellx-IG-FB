@@ -11084,5 +11084,31 @@
   "ig_id": "18185208556453110",
   "fb_id": "1382195514976052_122130011181500466",
   "th_id": "18039106682880392"
+ },
+ {
+  "id": "20261226-0811-t4",
+  "ts": "2026-12-26T08:12:12+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "historia",
+  "hook": "pregunta",
+  "tema_clave": "Srinivasa Ramanujan",
+  "area": "Srinivasa Ramanujan",
+  "key": null,
+  "nivel": "general",
+  "fondo": "espiral",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": "Bellxs de la historia",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "Ramanujan y el taxi 1729 = 1³ + 12³ = 9³ + 10³",
+  "titulo": "¿Sabías que Ramanujan vio algo **especial** en el número de un taxi?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18134236805489960",
+  "fb_id": "1382195514976052_122130030675500466",
+  "th_id": "17907674001375004"
  }
 ]
