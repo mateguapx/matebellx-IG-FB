@@ -11058,5 +11058,31 @@
   "ig_id": "18104205185422979",
   "fb_id": "1382195514976052_122129955387500466",
   "th_id": "17974332888226684"
+ },
+ {
+  "id": "20261226-0510-t3",
+  "ts": "2026-12-26T05:11:00+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "metafora",
+  "tema_clave": "curva:campana",
+  "area": "campana de Gauss (distribución normal)",
+  "key": null,
+  "nivel": "general",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": "campana",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "π dentro de la campana de Gauss: el área bajo e^(−x²/2) es √(2π)",
+  "titulo": "$\\pi$ vive **escondido** dentro de la campana de Gauss",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18185208556453110",
+  "fb_id": "1382195514976052_122130011181500466",
+  "th_id": "18039106682880392"
  }
 ]
