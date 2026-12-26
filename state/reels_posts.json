@@ -883,5 +883,26 @@
   "fb_id": "1732724568468557",
   "th_id": "18389509162234368",
   "ts": "2026-12-26T10:31:21+00:00"
+ },
+ {
+  "fecha": "2026-12-26",
+  "horario": 1,
+  "figura": {
+   "tipo": "hotel_hilbert"
+  },
+  "arriba": [
+   "el hotel está lleno",
+   "y caben infinitos 🏨"
+  ],
+  "cierre": [
+   "Quedan libres todos los impares:",
+   "el **hotel de Hilbert**"
+  ],
+  "musica": 18,
+  "semilla": 7,
+  "ig_id": "18114229580225652",
+  "fb_id": "3347106162157021",
+  "th_id": "18118687487131829",
+  "ts": "2026-12-26T21:04:07+00:00"
  }
 ]
