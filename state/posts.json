@@ -11319,5 +11319,31 @@
   "ig_id": "18100691099694859",
   "fb_id": "1382195514976052_122130247089500466",
   "th_id": "18119445257156363"
+ },
+ {
+  "id": "20261227-1919-t1",
+  "ts": "2026-12-27T19:20:51+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "identidad",
+  "hook": "pregunta",
+  "tema_clave": "el producto de Wallis",
+  "area": "el producto de Wallis",
+  "key": null,
+  "nivel": "general",
+  "fondo": "espiral",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "producto de Wallis π/2 = 2/1 · 2/3 · 4/3 · 4/5 · …",
+  "titulo": "¿Sabías que $\\pi$ se esconde en un producto de **fracciones**?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18086539988373765",
+  "fb_id": "1382195514976052_122130401415500466",
+  "th_id": "18109226630643410"
  }
 ]
