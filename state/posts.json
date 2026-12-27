@@ -11215,5 +11215,31 @@
   "ig_id": "18125924719976992",
   "fb_id": "1382195514976052_122130176043500466",
   "th_id": "18136998322830262"
+ },
+ {
+  "id": "20261227-0457-t3",
+  "ts": "2026-12-27T04:58:07+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "metafora",
+  "tema_clave": "curva:espiral_arquimedes",
+  "area": "espiral de Arquímedes r = θ",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": "espiral_arquimedes",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "espiral de Arquímedes como cuerda enrollada: vueltas separadas siempre 2π",
+  "titulo": "Una cuerda enrollada en el suelo dibuja esta **espiral**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18108361172479975",
+  "fb_id": "1382195514976052_122130223485500466",
+  "th_id": "17908138842376987"
  }
 ]
