@@ -904,5 +904,28 @@
   "fb_id": "3347106162157021",
   "th_id": "18118687487131829",
   "ts": "2026-12-26T21:04:07+00:00"
+ },
+ {
+  "fecha": "2026-12-26",
+  "horario": 2,
+  "figura": {
+   "tipo": "buffon",
+   "agujas": 900,
+   "semilla": 3
+  },
+  "arriba": [
+   "tiré agujas al piso",
+   "y apareció π 🪡"
+  ],
+  "cierre": [
+   "Así se calcula π con azar:",
+   "las **agujas de Buffon**"
+  ],
+  "musica": 25,
+  "semilla": 8,
+  "ig_id": "18083417021432114",
+  "fb_id": "1607820444551977",
+  "th_id": "18044282729900108",
+  "ts": "2026-12-27T01:50:13+00:00"
  }
 ]
