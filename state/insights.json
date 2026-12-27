@@ -8,13 +8,31 @@
    "fondo": "formulas",
    "score": 5.0,
    "metricas": {
-    "reach": 464,
+    "reach": 465,
     "shares": 2,
     "saved": 11,
     "follows": 3,
     "profile_visits": 3,
-    "views": 797,
+    "views": 799,
     "likes": 38,
+    "comments": 0
+   }
+  },
+  {
+   "titulo": "$0.999\\ldots$ no se acerca a 1: **es** 1",
+   "formato": "infinito",
+   "hook": "dato_preciso",
+   "tema": "0.999… = 1 con 10x − x = 9",
+   "fondo": "formulas",
+   "score": 4.432,
+   "metricas": {
+    "reach": 7146,
+    "shares": 10,
+    "saved": 41,
+    "follows": 6,
+    "profile_visits": 23,
+    "views": 20761,
+    "likes": 403,
     "comments": 0
    }
   },
@@ -35,54 +53,18 @@
     "likes": 1,
     "comments": 0
    }
-  },
-  {
-   "titulo": "Fourier estudiaba el **calor**, no la música, cuando halló estas sumas",
-   "formato": "naturaleza",
-   "hook": "historia",
-   "tema": "Fourier descubrió sus series estudiando el calor (1807), no el sonido",
-   "fondo": "espiral",
-   "score": 2.448,
-   "metricas": {
-    "reach": 28,
-    "shares": 0,
-    "saved": 1,
-    "follows": 0,
-    "profile_visits": 2,
-    "views": 49,
-    "likes": 4,
-    "comments": 0
-   }
   }
  ],
  "bottom": [
   {
-   "titulo": "La campana cambia de curvatura **justo** a una desviación del centro",
-   "formato": "curva",
-   "hook": "asombro",
-   "tema": "puntos de inflexión de la campana de Gauss en x = ±1",
-   "fondo": "formulas",
-   "score": 0.352,
-   "metricas": {
-    "reach": 22,
-    "shares": 0,
-    "saved": 0,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 49,
-    "likes": 1,
-    "comments": 0
-   }
-  },
-  {
-   "titulo": "Mil años antes de Pitágoras, Babilonia ya conocía su **teorema**",
+   "titulo": "Un determinante cero es una **sombra**: el plano cae en una recta",
    "formato": "demostracion",
-   "hook": "historia",
-   "tema": "Pitágoras por reacomodo y la tablilla babilónica Plimpton 322",
-   "fondo": "geometria",
-   "score": 0.317,
+   "hook": "metafora",
+   "tema": "determinante cero: la matriz de filas (1, 2) y (2, 4) aplasta el plano en la recta y = 2x",
+   "fondo": "rejilla",
+   "score": 0.449,
    "metricas": {
-    "reach": 18,
+    "reach": 17,
     "shares": 0,
     "saved": 0,
     "follows": 0,
@@ -93,20 +75,38 @@
    }
   },
   {
-   "titulo": "Esta espiral es una **traductora**: convierte girar en avanzar",
+   "titulo": "La campana cambia de curvatura **justo** a una desviación del centro",
    "formato": "curva",
-   "hook": "metafora",
-   "tema": "la espiral de Arquímedes convierte giro uniforme en avance uniforme: la leva de corazón",
-   "fondo": "geometria",
-   "score": 0.205,
+   "hook": "asombro",
+   "tema": "puntos de inflexión de la campana de Gauss en x = ±1",
+   "fondo": "formulas",
+   "score": 0.349,
    "metricas": {
-    "reach": 12,
+    "reach": 23,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 24,
-    "likes": 0,
+    "views": 51,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "titulo": "Mil años antes de Pitágoras, Babilonia ya conocía su **teorema**",
+   "formato": "demostracion",
+   "hook": "historia",
+   "tema": "Pitágoras por reacomodo y la tablilla babilónica Plimpton 322",
+   "fondo": "geometria",
+   "score": 0.293,
+   "metricas": {
+    "reach": 19,
+    "shares": 0,
+    "saved": 0,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 38,
+    "likes": 2,
     "comments": 0
    }
   }
