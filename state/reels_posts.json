@@ -949,5 +949,27 @@
   "fb_id": "1718816469639495",
   "th_id": "18096500891242075",
   "ts": "2026-12-27T10:39:46+00:00"
+ },
+ {
+  "fecha": "2026-12-27",
+  "horario": 1,
+  "figura": {
+   "tipo": "sierpinski",
+   "niveles": 6
+  },
+  "arriba": [
+   "quité el centro",
+   "una y otra vez 🔺"
+  ],
+  "cierre": [
+   "Un fractal que nunca se termina:",
+   "el **triángulo de Sierpinski**"
+  ],
+  "musica": 9,
+  "semilla": 12,
+  "ig_id": "18113919338254030",
+  "fb_id": "2455390115201092",
+  "th_id": "17921541933351114",
+  "ts": "2026-12-27T21:34:17+00:00"
  }
 ]
