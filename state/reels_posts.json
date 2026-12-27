@@ -927,5 +927,27 @@
   "fb_id": "1607820444551977",
   "th_id": "18044282729900108",
   "ts": "2026-12-27T01:50:13+00:00"
+ },
+ {
+  "fecha": "2026-12-26",
+  "horario": 3,
+  "figura": {
+   "tipo": "catenaria",
+   "a": 150
+  },
+  "arriba": [
+   "una cadena colgando",
+   "es un arco perfecto 🌉"
+  ],
+  "cierre": [
+   "Volteada, se sostiene sola:",
+   "la **catenaria**"
+  ],
+  "musica": 2,
+  "semilla": 9,
+  "ig_id": "18123131572812444",
+  "fb_id": "1718816469639495",
+  "th_id": "18096500891242075",
+  "ts": "2026-12-27T10:39:46+00:00"
  }
 ]
