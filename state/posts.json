@@ -11345,5 +11345,31 @@
   "ig_id": "18086539988373765",
   "fb_id": "1382195514976052_122130401415500466",
   "th_id": "18109226630643410"
+ },
+ {
+  "id": "20261227-2244-t2",
+  "ts": "2026-12-27T22:45:41+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "curva",
+  "hook": "pregunta",
+  "tema_clave": "curva:epitrocoide",
+  "area": "espirógrafo exterior (epitrocoide) con radios R, r y distancia d",
+  "key": "GEOMETRIA",
+  "nivel": "bach",
+  "fondo": "rejilla",
+  "modo": "explorar",
+  "curva_tipo": "epitrocoide",
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "epitrocoide: rueda de radio 1 alrededor de una de radio 5, cinco lazos",
+  "titulo": "¿Sabías que esta flor sale de una rueda **girando** alrededor de otra?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18105933947660918",
+  "fb_id": "1382195514976052_122130423297500466",
+  "th_id": "18021922670752132"
  }
 ]
