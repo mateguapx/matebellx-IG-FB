@@ -8,12 +8,12 @@
    "fondo": "formulas",
    "score": 5.0,
    "metricas": {
-    "reach": 465,
+    "reach": 466,
     "shares": 2,
     "saved": 11,
     "follows": 3,
     "profile_visits": 3,
-    "views": 799,
+    "views": 800,
     "likes": 38,
     "comments": 0
    }
@@ -24,70 +24,70 @@
    "hook": "dato_preciso",
    "tema": "0.999… = 1 con 10x − x = 9",
    "fondo": "formulas",
-   "score": 4.432,
+   "score": 4.067,
    "metricas": {
-    "reach": 7146,
+    "reach": 7405,
     "shares": 10,
-    "saved": 41,
+    "saved": 42,
     "follows": 6,
-    "profile_visits": 23,
-    "views": 20761,
-    "likes": 403,
+    "profile_visits": 24,
+    "views": 22204,
+    "likes": 421,
     "comments": 0
    }
   },
   {
-   "titulo": "¿Sabías que las espirales de un girasol se cuentan con **Fibonacci**?",
-   "formato": "naturaleza",
-   "hook": "pregunta",
-   "tema": "las espirales del girasol: 34 y 55, dos Fibonacci seguidos",
-   "fondo": "lissajous",
-   "score": 3.4,
+   "titulo": "No hay camino real hacia la geometría.",
+   "formato": "frase",
+   "hook": "asombro",
+   "tema": "frase de Euclides",
+   "fondo": "geometria",
+   "score": 3.627,
    "metricas": {
-    "reach": 25,
-    "shares": 0,
+    "reach": 40,
+    "shares": 1,
     "saved": 1,
-    "follows": 1,
-    "profile_visits": 0,
-    "views": 69,
-    "likes": 1,
+    "follows": 0,
+    "profile_visits": 3,
+    "views": 78,
+    "likes": 6,
     "comments": 0
    }
   }
  ],
  "bottom": [
   {
-   "titulo": "Un determinante cero es una **sombra**: el plano cae en una recta",
-   "formato": "demostracion",
-   "hook": "metafora",
-   "tema": "determinante cero: la matriz de filas (1, 2) y (2, 4) aplasta el plano en la recta y = 2x",
-   "fondo": "rejilla",
-   "score": 0.449,
-   "metricas": {
-    "reach": 17,
-    "shares": 0,
-    "saved": 0,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 36,
-    "likes": 2,
-    "comments": 0
-   }
-  },
-  {
    "titulo": "La campana cambia de curvatura **justo** a una desviación del centro",
    "formato": "curva",
    "hook": "asombro",
    "tema": "puntos de inflexión de la campana de Gauss en x = ±1",
    "fondo": "formulas",
-   "score": 0.349,
+   "score": 0.35,
    "metricas": {
-    "reach": 23,
+    "reach": 24,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 51,
+    "views": 53,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "titulo": "$\\pi$ vive **escondido** dentro de la campana de Gauss",
+   "formato": "curva",
+   "hook": "metafora",
+   "tema": "π dentro de la campana de Gauss: el área bajo e^(−x²/2) es √(2π)",
+   "fondo": "geometria",
+   "score": 0.328,
+   "metricas": {
+    "reach": 22,
+    "shares": 0,
+    "saved": 0,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 65,
     "likes": 1,
     "comments": 0
    }
@@ -98,7 +98,7 @@
    "hook": "historia",
    "tema": "Pitágoras por reacomodo y la tablilla babilónica Plimpton 322",
    "fondo": "geometria",
-   "score": 0.293,
+   "score": 0.32,
    "metricas": {
     "reach": 19,
     "shares": 0,
