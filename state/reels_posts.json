@@ -994,5 +994,28 @@
   "fb_id": "1159347903540554",
   "th_id": "18207825304377788",
   "ts": "2026-12-28T02:21:31+00:00"
+ },
+ {
+  "fecha": "2026-12-28",
+  "horario": 3,
+  "figura": {
+   "tipo": "benford",
+   "potencias": 1000,
+   "base": 2
+  },
+  "arriba": [
+   "el 1 sale muchísimo",
+   "más que el 9 🤔"
+  ],
+  "cierre": [
+   "Le pasa a muchísimos datos reales:",
+   "la **ley de Benford**"
+  ],
+  "musica": 14,
+  "semilla": 12,
+  "ig_id": "18118520185884749",
+  "fb_id": "1721879349588232",
+  "th_id": "17928533088222231",
+  "ts": "2026-12-28T12:05:23+00:00"
  }
 ]
