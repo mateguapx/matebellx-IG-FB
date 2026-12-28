@@ -329,6 +329,160 @@
   "usada": "2026-12-09T14:17:59+00:00"
  },
  {
+  "id": "202610190351-29",
+  "formato": "naturaleza",
+  "idea": "Teselado de Penrose (1974): dos piezas cubren el plano sin repetirse nunca; en 1982 Shechtman halló cuasicristales con esa simetría (Nobel de Química 2011).",
+  "creada": "20261019",
+  "usada": "2026-12-27T08:14:29+00:00"
+ },
+ {
+  "id": "202610260350-08",
+  "formato": "historia",
+  "idea": "Brahmagupta, en su Brahmasphutasiddhanta (628), dio reglas para operar con el cero como número: a − a = 0 y a · 0 = 0.",
+  "creada": "20261026",
+  "usada": "2026-12-24T08:20:16+00:00"
+ },
+ {
+  "id": "202611090350-00",
+  "formato": "demostracion",
+  "idea": "Hay infinitos primos de la forma 4k + 3: si fueran solo p₁, …, pₙ, el número N = 4p₁·…·pₙ − 1 deja residuo 3 al dividir entre 4, así que tiene un factor primo de esa forma que no está en la lista.",
+  "creada": "20261109",
+  "usada": "2026-12-14T08:36:25+00:00"
+ },
+ {
+  "id": "202611090350-04",
+  "formato": "demostracion",
+  "idea": "Suma de cuadrados de Fibonacci: 1² + 1² + 2² + 3² + 5² + 8² = 8·13 = 104; los cuadrados de lado Fₖ se acomodan en un rectángulo de Fₙ por Fₙ₊₁.",
+  "creada": "20261109",
+  "usada": "2026-12-26T19:14:57+00:00"
+ },
+ {
+  "id": "202611090350-05",
+  "formato": "demostracion",
+  "idea": "Regla del 9: un número y la suma de sus cifras dejan el mismo residuo al dividir entre 9, porque 10 ≡ 1 (mod 9) y entonces cada 10ᵏ ≡ 1; así 9 divide a 7 245 porque 7 + 2 + 4 + 5 = 18.",
+  "creada": "20261109",
+  "usada": "2026-12-13T15:34:36+00:00"
+ },
+ {
+  "id": "202611090350-11",
+  "formato": "demostracion",
+  "idea": "e es irracional (Fourier, 1815): si e = p/q, al multiplicar e = ∑ 1/k! por q! la parte después del término q sería un entero entre 0 y 1/q, lo cual es imposible.",
+  "creada": "20261109",
+  "usada": "2026-12-21T08:26:26+00:00"
+ },
+ {
+  "id": "202611230351-01",
+  "formato": "historia",
+  "idea": "Se cuenta que Gauss, de niño, sumó del 1 al 100 en segundos emparejando extremos: 1 + 100 = 2 + 99 = … = 101, cincuenta veces, da 5050.",
+  "creada": "20261123",
+  "usada": "2026-12-10T16:24:51+00:00"
+ },
+ {
+  "id": "202611230351-02",
+  "formato": "historia",
+  "idea": "Euler quedó casi ciego en 1771 y siguió trabajando dictando a sus ayudantes; en 1775 produjo en promedio un artículo por semana.",
+  "creada": "20261123",
+  "usada": "2026-12-22T08:30:50+00:00"
+ },
+ {
+  "id": "202611230351-06",
+  "formato": "historia",
+  "idea": "Omar Jayam, el poeta de las Rubaiyat, resolvió hacia 1070 ecuaciones cúbicas cortando una parábola con un círculo.",
+  "creada": "20261123",
+  "usada": "2026-12-11T17:41:12+00:00"
+ },
+ {
+  "id": "202611230351-11",
+  "formato": "historia",
+  "idea": "Karen Uhlenbeck fue en 2019 la primera mujer en recibir el Premio Abel, por su trabajo en ecuaciones diferenciales parciales geométricas y teoría gauge.",
+  "creada": "20261123",
+  "usada": "2026-12-15T11:48:02+00:00"
+ },
+ {
+  "id": "202611230351-16",
+  "formato": "infinito",
+  "idea": "La serie armónica 1 + 1/2 + 1/3 + … crece sin límite (Oresme, c. 1350, agrupando términos), pero para pasar de 10 hacen falta 12 367 términos.",
+  "creada": "20261123",
+  "usada": "2026-12-08T03:55:39+00:00"
+ },
+ {
+  "id": "202611230351-19",
+  "formato": "infinito",
+  "idea": "La hipótesis del continuo no se puede probar ni refutar con los axiomas usuales: Gödel (1940) mostró que no se refuta y Paul Cohen (1963) que no se prueba.",
+  "creada": "20261123",
+  "usada": "2026-12-12T07:21:21+00:00"
+ },
+ {
+  "id": "202611230351-20",
+  "formato": "infinito",
+  "idea": "Gödel (1931): en cualquier sistema de axiomas consistente que contenga la aritmética hay afirmaciones verdaderas que no se pueden demostrar dentro de él.",
+  "creada": "20261123",
+  "usada": "2026-12-08T12:51:56+00:00"
+ },
+ {
+  "id": "202611230351-22",
+  "formato": "infinito",
+  "idea": "Paradoja de Banach-Tarski (1924): una esfera sólida se parte en un número finito de piezas que, solo moviéndolas, forman dos esferas iguales a la original (usando el axioma de elección).",
+  "creada": "20261123",
+  "usada": "2026-12-11T07:25:26+00:00"
+ },
+ {
+  "id": "202611230351-23",
+  "formato": "infinito",
+  "idea": "El símbolo ∞ lo introdujo John Wallis en 1655, en su tratado De sectionibus conicis.",
+  "creada": "20261123",
+  "usada": "2026-12-24T20:24:54+00:00"
+ },
+ {
+  "id": "202611230351-25",
+  "formato": "infinito",
+  "idea": "Función de Weierstrass (1872): una curva continua en todas partes que no tiene recta tangente en ningún punto.",
+  "creada": "20261123",
+  "usada": "2026-12-13T05:47:35+00:00"
+ },
+ {
+  "id": "202611230351-26",
+  "formato": "infinito",
+  "idea": "Jakob Bernoulli (1683), estudiando interés compuesto, llegó a (1 + 1/n)ⁿ cuando n crece sin fin: el límite es e = 2.71828…",
+  "creada": "20261123",
+  "usada": "2026-12-09T01:06:27+00:00"
+ },
+ {
+  "id": "202611230351-28",
+  "formato": "infinito",
+  "idea": "La serie de Grandi 1 − 1 + 1 − 1 + … no tiene suma: sus sumas parciales saltan para siempre entre 1 y 0.",
+  "creada": "20261123",
+  "usada": "2026-12-22T20:39:31+00:00"
+ },
+ {
+  "id": "202612070350-14",
+  "formato": "naturaleza",
+  "idea": "Borsuk-Ulam (1933): en todo momento hay dos puntos opuestos de la Tierra con la misma temperatura y la misma presión, si ambas varían de manera continua.",
+  "creada": "20261207",
+  "usada": "2026-12-10T05:24:29+00:00"
+ },
+ {
+  "id": "202612070350-16",
+  "formato": "naturaleza",
+  "idea": "Ley del inverso del cuadrado: al duplicar la distancia a una vela, su luz se reparte en una esfera 4 veces mayor (4πr²) y llega 4 veces más débil.",
+  "creada": "20261207",
+  "usada": "2026-12-19T07:30:11+00:00"
+ },
+ {
+  "id": "202612070350-18",
+  "formato": "naturaleza",
+  "idea": "Crecimiento logístico (Verhulst, 1838): una población con recursos limitados sigue una curva en S y crece más rápido justo al llegar a la mitad de su capacidad.",
+  "creada": "20261207",
+  "usada": "2026-12-16T22:28:06+00:00"
+ },
+ {
+  "id": "202612070350-29",
+  "formato": "naturaleza",
+  "idea": "Zhu Zaiyu, príncipe de la dinastía Ming, calculó en 1584 la raíz doceava de 2 = 1.059463… para dividir la octava en 12 pasos iguales.",
+  "creada": "20261207",
+  "usada": "2026-12-12T16:32:35+00:00"
+ },
+ {
   "id": "202610190351-12",
   "formato": "identidad",
   "idea": "Producto de Wallis (1656): π/2 = (2·2·4·4·6·6·…)/(1·3·3·5·5·7·…), π sale de multiplicar solo fracciones de enteros.",
@@ -392,25 +546,11 @@
   "usada": null
  },
  {
-  "id": "202610190351-29",
-  "formato": "naturaleza",
-  "idea": "Teselado de Penrose (1974): dos piezas cubren el plano sin repetirse nunca; en 1982 Shechtman halló cuasicristales con esa simetría (Nobel de Química 2011).",
-  "creada": "20261019",
-  "usada": "2026-12-27T08:14:29+00:00"
- },
- {
   "id": "202610260350-00",
   "formato": "demostracion",
   "idea": "La suma de los primeros cubos es un cuadrado: 1³ + 2³ + … + n³ = (1 + 2 + … + n)²; por ejemplo 1 + 8 + 27 + 64 = 100 = 10².",
   "creada": "20261026",
   "usada": null
- },
- {
-  "id": "202610260350-08",
-  "formato": "historia",
-  "idea": "Brahmagupta, en su Brahmasphutasiddhanta (628), dio reglas para operar con el cero como número: a − a = 0 y a · 0 = 0.",
-  "creada": "20261026",
-  "usada": "2026-12-24T08:20:16+00:00"
  },
  {
   "id": "202610260350-12",
@@ -462,13 +602,6 @@
   "usada": null
  },
  {
-  "id": "202611090350-00",
-  "formato": "demostracion",
-  "idea": "Hay infinitos primos de la forma 4k + 3: si fueran solo p₁, …, pₙ, el número N = 4p₁·…·pₙ − 1 deja residuo 3 al dividir entre 4, así que tiene un factor primo de esa forma que no está en la lista.",
-  "creada": "20261109",
-  "usada": "2026-12-14T08:36:25+00:00"
- },
- {
   "id": "202611090350-01",
   "formato": "demostracion",
   "idea": "n³ − n siempre es múltiplo de 6: n³ − n = (n − 1)·n·(n + 1) son tres enteros consecutivos, y entre ellos hay siempre un par y un múltiplo de 3 (por ejemplo 5³ − 5 = 120).",
@@ -481,20 +614,6 @@
   "idea": "La suma de los ángulos interiores de un polígono de n lados es (n − 2)·180°: desde un vértice salen n − 3 diagonales que lo parten en n − 2 triángulos (el hexágono suma 720°).",
   "creada": "20261109",
   "usada": null
- },
- {
-  "id": "202611090350-04",
-  "formato": "demostracion",
-  "idea": "Suma de cuadrados de Fibonacci: 1² + 1² + 2² + 3² + 5² + 8² = 8·13 = 104; los cuadrados de lado Fₖ se acomodan en un rectángulo de Fₙ por Fₙ₊₁.",
-  "creada": "20261109",
-  "usada": "2026-12-26T19:14:57+00:00"
- },
- {
-  "id": "202611090350-05",
-  "formato": "demostracion",
-  "idea": "Regla del 9: un número y la suma de sus cifras dejan el mismo residuo al dividir entre 9, porque 10 ≡ 1 (mod 9) y entonces cada 10ᵏ ≡ 1; así 9 divide a 7 245 porque 7 + 2 + 4 + 5 = 18.",
-  "creada": "20261109",
-  "usada": "2026-12-13T15:34:36+00:00"
  },
  {
   "id": "202611090350-06",
@@ -525,32 +644,11 @@
   "usada": null
  },
  {
-  "id": "202611090350-11",
-  "formato": "demostracion",
-  "idea": "e es irracional (Fourier, 1815): si e = p/q, al multiplicar e = ∑ 1/k! por q! la parte después del término q sería un entero entre 0 y 1/q, lo cual es imposible.",
-  "creada": "20261109",
-  "usada": "2026-12-21T08:26:26+00:00"
- },
- {
   "id": "202611230351-00",
   "formato": "historia",
   "idea": "Emmy Noether demostró en 1918 que cada simetría continua de la física trae una ley de conservación: si las leyes no cambian con el tiempo, la energía se conserva.",
   "creada": "20261123",
   "usada": null
- },
- {
-  "id": "202611230351-01",
-  "formato": "historia",
-  "idea": "Se cuenta que Gauss, de niño, sumó del 1 al 100 en segundos emparejando extremos: 1 + 100 = 2 + 99 = … = 101, cincuenta veces, da 5050.",
-  "creada": "20261123",
-  "usada": "2026-12-10T16:24:51+00:00"
- },
- {
-  "id": "202611230351-02",
-  "formato": "historia",
-  "idea": "Euler quedó casi ciego en 1771 y siguió trabajando dictando a sus ayudantes; en 1775 produjo en promedio un artículo por semana.",
-  "creada": "20261123",
-  "usada": "2026-12-22T08:30:50+00:00"
  },
  {
   "id": "202611230351-04",
@@ -565,13 +663,6 @@
   "idea": "Grigori Perelman demostró la conjetura de Poincaré (2002-2003) y rechazó la Medalla Fields en 2006 y el Premio del Milenio de un millón de dólares en 2010.",
   "creada": "20261123",
   "usada": null
- },
- {
-  "id": "202611230351-06",
-  "formato": "historia",
-  "idea": "Omar Jayam, el poeta de las Rubaiyat, resolvió hacia 1070 ecuaciones cúbicas cortando una parábola con un círculo.",
-  "creada": "20261123",
-  "usada": "2026-12-11T17:41:12+00:00"
  },
  {
   "id": "202611230351-07",
@@ -602,13 +693,6 @@
   "usada": null
  },
  {
-  "id": "202611230351-11",
-  "formato": "historia",
-  "idea": "Karen Uhlenbeck fue en 2019 la primera mujer en recibir el Premio Abel, por su trabajo en ecuaciones diferenciales parciales geométricas y teoría gauge.",
-  "creada": "20261123",
-  "usada": "2026-12-15T11:48:02+00:00"
- },
- {
   "id": "202611230351-13",
   "formato": "historia",
   "idea": "Eratóstenes midió la Tierra hacia el 240 a. C.: la sombra en Alejandría marcaba 7.2°, 1/50 de círculo, así que la circunferencia era 50 veces la distancia a Siena.",
@@ -630,32 +714,11 @@
   "usada": null
  },
  {
-  "id": "202611230351-16",
-  "formato": "infinito",
-  "idea": "La serie armónica 1 + 1/2 + 1/3 + … crece sin límite (Oresme, c. 1350, agrupando términos), pero para pasar de 10 hacen falta 12 367 términos.",
-  "creada": "20261123",
-  "usada": "2026-12-08T03:55:39+00:00"
- },
- {
   "id": "202611230351-17",
   "formato": "infinito",
   "idea": "Paradoja de Galileo (1638): hay tantos cuadrados perfectos 1, 4, 9, 16, … como números naturales, aunque los cuadrados se vuelven cada vez más escasos.",
   "creada": "20261123",
   "usada": null
- },
- {
-  "id": "202611230351-19",
-  "formato": "infinito",
-  "idea": "La hipótesis del continuo no se puede probar ni refutar con los axiomas usuales: Gödel (1940) mostró que no se refuta y Paul Cohen (1963) que no se prueba.",
-  "creada": "20261123",
-  "usada": "2026-12-12T07:21:21+00:00"
- },
- {
-  "id": "202611230351-20",
-  "formato": "infinito",
-  "idea": "Gödel (1931): en cualquier sistema de axiomas consistente que contenga la aritmética hay afirmaciones verdaderas que no se pueden demostrar dentro de él.",
-  "creada": "20261123",
-  "usada": "2026-12-08T12:51:56+00:00"
  },
  {
   "id": "202611230351-21",
@@ -665,46 +728,11 @@
   "usada": null
  },
  {
-  "id": "202611230351-22",
-  "formato": "infinito",
-  "idea": "Paradoja de Banach-Tarski (1924): una esfera sólida se parte en un número finito de piezas que, solo moviéndolas, forman dos esferas iguales a la original (usando el axioma de elección).",
-  "creada": "20261123",
-  "usada": "2026-12-11T07:25:26+00:00"
- },
- {
-  "id": "202611230351-23",
-  "formato": "infinito",
-  "idea": "El símbolo ∞ lo introdujo John Wallis en 1655, en su tratado De sectionibus conicis.",
-  "creada": "20261123",
-  "usada": "2026-12-24T20:24:54+00:00"
- },
- {
   "id": "202611230351-24",
   "formato": "infinito",
   "idea": "Producto de Wallis (1656): π/2 = (2/1)(2/3)(4/3)(4/5)(6/5)(6/7)⋯, un producto infinito de fracciones simples que converge a la mitad de π.",
   "creada": "20261123",
   "usada": null
- },
- {
-  "id": "202611230351-25",
-  "formato": "infinito",
-  "idea": "Función de Weierstrass (1872): una curva continua en todas partes que no tiene recta tangente en ningún punto.",
-  "creada": "20261123",
-  "usada": "2026-12-13T05:47:35+00:00"
- },
- {
-  "id": "202611230351-26",
-  "formato": "infinito",
-  "idea": "Jakob Bernoulli (1683), estudiando interés compuesto, llegó a (1 + 1/n)ⁿ cuando n crece sin fin: el límite es e = 2.71828…",
-  "creada": "20261123",
-  "usada": "2026-12-09T01:06:27+00:00"
- },
- {
-  "id": "202611230351-28",
-  "formato": "infinito",
-  "idea": "La serie de Grandi 1 − 1 + 1 − 1 + … no tiene suma: sus sumas parciales saltan para siempre entre 1 y 0.",
-  "creada": "20261123",
-  "usada": "2026-12-22T20:39:31+00:00"
  },
  {
   "id": "202611230351-29",
@@ -812,13 +840,6 @@
   "usada": null
  },
  {
-  "id": "202612070350-14",
-  "formato": "naturaleza",
-  "idea": "Borsuk-Ulam (1933): en todo momento hay dos puntos opuestos de la Tierra con la misma temperatura y la misma presión, si ambas varían de manera continua.",
-  "creada": "20261207",
-  "usada": "2026-12-10T05:24:29+00:00"
- },
- {
   "id": "202612070350-15",
   "formato": "naturaleza",
   "idea": "Una hoja A4 doblada a la mitad conserva su forma: solo lo logra la proporción 1 : √2, porque x/1 = 1/(x/2) obliga a x² = 2.",
@@ -826,25 +847,11 @@
   "usada": null
  },
  {
-  "id": "202612070350-16",
-  "formato": "naturaleza",
-  "idea": "Ley del inverso del cuadrado: al duplicar la distancia a una vela, su luz se reparte en una esfera 4 veces mayor (4πr²) y llega 4 veces más débil.",
-  "creada": "20261207",
-  "usada": "2026-12-19T07:30:11+00:00"
- },
- {
   "id": "202612070350-17",
   "formato": "naturaleza",
   "idea": "Lotka-Volterra (1925-1926): las poblaciones de presas y depredadores suben y bajan en ciclos desfasados que salen de dos ecuaciones diferenciales.",
   "creada": "20261207",
   "usada": null
- },
- {
-  "id": "202612070350-18",
-  "formato": "naturaleza",
-  "idea": "Crecimiento logístico (Verhulst, 1838): una población con recursos limitados sigue una curva en S y crece más rápido justo al llegar a la mitad de su capacidad.",
-  "creada": "20261207",
-  "usada": "2026-12-16T22:28:06+00:00"
  },
  {
   "id": "202612070350-19",
@@ -910,10 +917,213 @@
   "usada": null
  },
  {
-  "id": "202612070350-29",
-  "formato": "naturaleza",
-  "idea": "Zhu Zaiyu, príncipe de la dinastía Ming, calculó en 1584 la raíz doceava de 2 = 1.059463… para dividir la octava en 12 pasos iguales.",
-  "creada": "20261207",
-  "usada": "2026-12-12T16:32:35+00:00"
+  "id": "202612280350-00",
+  "formato": "demostracion",
+  "idea": "Media aritmética contra media geométrica: como (√a − √b)² ≥ 0, se sigue a + b ≥ 2√(ab); de todos los rectángulos con el mismo perímetro, el cuadrado encierra más área.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-01",
+  "formato": "demostracion",
+  "idea": "Solo hay 5 sólidos platónicos: en cada vértice se juntan al menos 3 caras y sus ángulos deben sumar menos de 360°; solo caben 3, 4 o 5 triángulos, 3 cuadrados o 3 pentágonos.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-02",
+  "formato": "demostracion",
+  "idea": "Teorema de Viviani: en un triángulo equilátero, la suma de las distancias de cualquier punto interior a los tres lados es igual a la altura; al partirlo en tres triángulos con esas bases, las áreas suman el área total.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-03",
+  "formato": "demostracion",
+  "idea": "Un ángulo inscrito mide la mitad del ángulo central que abarca el mismo arco: el radio al vértice forma dos triángulos isósceles cuyos ángulos exteriores suman el doble.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-04",
+  "formato": "demostracion",
+  "idea": "Ningún número de la forma 4k + 3 es suma de dos cuadrados: todo cuadrado deja residuo 0 o 1 al dividir entre 4, así que dos cuadrados solo pueden sumar residuo 0, 1 o 2.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-05",
+  "formato": "demostracion",
+  "idea": "Ningún cuadrado perfecto termina en 2, 3, 7 u 8: la última cifra de n² depende solo de la última de n, y 0², 1², …, 9² terminan solo en 0, 1, 4, 5, 6 o 9.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-06",
+  "formato": "demostracion",
+  "idea": "En el pentágono regular, diagonal entre lado es φ: dos triángulos semejantes dan d/l = l/(d − l), es decir x² = x + 1, cuya raíz positiva es (1 + √5)/2.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-07",
+  "formato": "demostracion",
+  "idea": "Todo primo mayor que 3 es de la forma 6k ± 1: los números 6k, 6k + 2, 6k + 3 y 6k + 4 son múltiplos de 2 o de 3.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-08",
+  "formato": "demostracion",
+  "idea": "Los ángulos exteriores de cualquier polígono convexo suman 360°: al recorrer su borde, en cada esquina giras un poco y al volver al inicio diste exactamente una vuelta.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-09",
+  "formato": "demostracion",
+  "idea": "Simetría de los coeficientes binomiales C(n, k) = C(n, n − k): elegir los k que entran es lo mismo que elegir los n − k que se quedan fuera; por eso cada fila de Pascal es un palíndromo.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-10",
+  "formato": "demostracion",
+  "idea": "Identidad de Brahmagupta: (a² + b²)(c² + d²) = (ac − bd)² + (ad + bc)²; el producto de dos sumas de dos cuadrados es otra, como 5 · 13 = 65 = 4² + 7² = 1² + 8².",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-11",
+  "formato": "demostracion",
+  "idea": "Entre cualesquiera n + 1 enteros hay dos cuya diferencia es múltiplo de n: solo hay n residuos posibles al dividir entre n, así que dos números comparten residuo (principio del palomar).",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-12",
+  "formato": "demostracion",
+  "idea": "La suma de los primeros n números pares es n(n + 1): 2 + 4 + … + 2n = 2(1 + 2 + … + n), y con la suma de Gauss sale n(n + 1); por ejemplo 2 + 4 + 6 + 8 = 20 = 4 · 5.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-13",
+  "formato": "demostracion",
+  "idea": "El producto de dos impares es impar: (2a + 1)(2b + 1) = 2(2ab + a + b) + 1; por eso si n² es par, n tiene que ser par (la pieza clave de la prueba de que √2 es irracional).",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-14",
+  "formato": "infinito",
+  "idea": "Aquiles y la tortuga (Zenón): si Aquiles corre 10 veces más rápido y la tortuga sale 100 m adelante, la persecución son infinitos tramos 100 + 10 + 1 + 0.1 + … que suman 1000/9 ≈ 111.1 m.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-15",
+  "formato": "infinito",
+  "idea": "Un segmento de 1 cm tiene tantos puntos como toda la recta: la función tan(π(x − 1/2)) empareja cada punto de (0, 1) con exactamente un número real.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-16",
+  "formato": "infinito",
+  "idea": "Cantor (1877) probó que un cuadrado tiene tantos puntos como un segmento, intercalando decimales, y le escribió a Dedekind: «Lo veo, pero no lo creo».",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-17",
+  "formato": "infinito",
+  "idea": "La fracción continua de φ es la más simple posible: φ = 1 + 1/(1 + 1/(1 + …)); por eso es el irracional peor aproximado por fracciones, y sus aproximaciones son cocientes de Fibonacci.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-18",
+  "formato": "infinito",
+  "idea": "√2 = 1 + 1/(2 + 1/(2 + 1/(2 + …))): una fracción continua que repite el 2 para siempre; cortándola salen 3/2, 7/5, 17/12, 41/29, cada vez más cerca de √2.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-19",
+  "formato": "infinito",
+  "idea": "Casi todos los números reales son trascendentes (Cantor, 1874: los algebraicos se pueden contar), pero el primer ejemplo concreto lo construyó Liouville apenas en 1844.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-20",
+  "formato": "infinito",
+  "idea": "Número de Champernowne 0.123456789101112…: escribir los naturales en fila da un decimal que contiene cualquier sucesión finita de cifras y es normal en base 10 (Champernowne, 1933).",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-21",
+  "formato": "infinito",
+  "idea": "Viète (1593) escribió el primer producto infinito de la historia: 2/π = (√2/2) · (√(2 + √2)/2) · (√(2 + √(2 + √2))/2) · …, usando polígonos con el doble de lados en cada paso.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-22",
+  "formato": "infinito",
+  "idea": "Teorema de Dirichlet (1837): si a y b no tienen factores comunes, la progresión a, a + b, a + 2b, … contiene infinitos primos; por ejemplo hay infinitos primos que terminan en 7.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-23",
+  "formato": "infinito",
+  "idea": "Números perfectos: Euclides mostró que 2ᵖ⁻¹(2ᵖ − 1) es perfecto si 2ᵖ − 1 es primo (6, 28, 496, 8128) y Euler que todos los pares son así; nadie sabe si hay infinitos ni si existe uno impar.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-24",
+  "formato": "infinito",
+  "idea": "Conjetura de Collatz: si n es par divídelo entre 2, si es impar haz 3n + 1; se ha comprobado por computadora que todo número hasta 2⁶⁸ llega a 1 (Barina, 2020), pero nadie lo ha demostrado.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-25",
+  "formato": "infinito",
+  "idea": "El área bajo 1/x² desde 1 hasta el infinito es exactamente 1, pero bajo 1/x es infinita: una diferencia mínima en el exponente separa lo finito de lo infinito.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-26",
+  "formato": "infinito",
+  "idea": "Triángulo de Sierpinski (1915): en cada paso se quita el triángulo central y queda 3/4 del área; tras infinitos pasos el área es 0 y la dimensión es log 3 / log 2 ≈ 1.585.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-27",
+  "formato": "infinito",
+  "idea": "Esponja de Menger (1926): un cubo al que se le quitan 7 de sus 27 cubitos una y otra vez; su volumen tiende a 0, su superficie a infinito, y su dimensión es log 20 / log 3 ≈ 2.727.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-28",
+  "formato": "infinito",
+  "idea": "La fracción continua de e tiene un patrón perfecto que vio Euler (1737): e = [2; 1, 2, 1, 1, 4, 1, 1, 6, 1, 1, 8, …], los pares van apareciendo cada tres lugares para siempre.",
+  "creada": "20261228",
+  "usada": null
+ },
+ {
+  "id": "202612280350-29",
+  "formato": "infinito",
+  "idea": "La serie 1/1 + 1/2 + 1/4 + 1/8 + … suma 2, pero si quitas de la serie armónica todos los términos con un 9 en el denominador, lo que queda converge (Kempner, 1914), a cerca de 22.92.",
+  "creada": "20261228",
+  "usada": null
  }
 ]
