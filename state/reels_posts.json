@@ -971,5 +971,28 @@
   "fb_id": "2455390115201092",
   "th_id": "17921541933351114",
   "ts": "2026-12-27T21:34:17+00:00"
+ },
+ {
+  "fecha": "2026-12-27",
+  "horario": 2,
+  "figura": {
+   "tipo": "caminata",
+   "caminantes": 260,
+   "semilla": 5
+  },
+  "arriba": [
+   "260 borrachitos",
+   "salen de fiesta 🍻"
+  ],
+  "cierre": [
+   "Así se reparte el humo en el aire:",
+   "la **caminata aleatoria**"
+  ],
+  "musica": 16,
+  "semilla": 14,
+  "ig_id": "18059431985815660",
+  "fb_id": "1159347903540554",
+  "th_id": "18207825304377788",
+  "ts": "2026-12-28T02:21:31+00:00"
  }
 ]
