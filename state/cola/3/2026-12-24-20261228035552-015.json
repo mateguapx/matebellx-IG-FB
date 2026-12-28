@@ -1,0 +1,34 @@
+{
+ "tipo": 3,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "curva",
+ "hook": "pregunta",
+ "tema_clave": "curva:campana",
+ "area": "campana de Gauss (distribución normal)",
+ "key": null,
+ "nivel": "general",
+ "fondo": "formulas",
+ "curva_tipo": "campana",
+ "serie": "Ecuación del día",
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 23765,
+ "modo": "explorar",
+ "fecha": "2026-12-24",
+ "tema": "tablero de Galton: las bolitas dibujan la campana de Gauss",
+ "caption": "Ecuación del día: la campana de Gauss.\n\nDeja caer cientos de bolitas por una tabla llena de clavos. En cada clavo, cada bolita va a la izquierda o a la derecha con la misma probabilidad.\nAl fondo, las bolitas se apilan formando esta campana. Abraham de Moivre lo explicó en 1733 y Francis Galton construyó la tabla para mostrarlo.\n\nMándaselo a quien cree que el azar no tiene forma.\n\n#matebellx #mateguapo #probabilidad #gauss",
+ "threads": "El azar tiene forma 💛 Deja caer bolitas por una tabla de clavos: cada una va a izquierda o derecha al azar. Al fondo se apilan formando la campana de Gauss. De Moivre lo vio en 1733. ¿Has visto una de estas tablas en persona?",
+ "slides": [
+  {
+   "title": "¿Sabías que unas bolitas cayendo entre clavos dibujan esta **campana**?",
+   "text": "Cada bolita rebota a izquierda o derecha al azar; De Moivre vio en 1733 que la suma tiende a esta curva.",
+   "display": "f(x)=\\frac{1}{\\sqrt{2\\pi}}\\,e^{-x^2/2}",
+   "curva": {
+    "tipo": "campana",
+    "params": {}
+   },
+   "layout": "curva"
+  }
+ ]
+}

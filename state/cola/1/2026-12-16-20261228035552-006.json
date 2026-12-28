@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "naturaleza",
+ "hook": "historia",
+ "tema_clave": "idea:naturaleza",
+ "area": "Ley de Benford (Newcomb, 1881): en muchos datos reales, como áreas de ríos, la primera cifra es 1 cerca del 30.1 % de las veces, log₁₀ 2.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "geometria",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202612070350-26",
+ "frase_id": null,
+ "semilla": 859150,
+ "modo": "explotar",
+ "fecha": "2026-12-16",
+ "tema": "ley de Benford: Newcomb y las tablas de logaritmos gastadas (1881)",
+ "caption": "Las primeras páginas de las tablas de logaritmos se gastaban más que las últimas.\n\nEl astrónomo Simon Newcomb lo notó en 1881 y dedujo una ley: en muchos datos reales, la primera cifra d aparece con probabilidad log₁₀(1 + 1/d). El 1 aparece el 30.1 % de las veces; el 9, solo el 4.6 %.\nFrank Benford la redescubrió en 1938 y hoy lleva su nombre.\n\nMándaselo a quien revisa facturas.\n\n#matebellx #mateguapo #benford #probabilidad",
+ "threads": "Una historia preciosa 💛 En 1881 Simon Newcomb vio que las primeras páginas de las tablas de logaritmos estaban más gastadas. De ahí sacó que en muchos datos reales la primera cifra es 1 el 30.1 % de las veces, y 9 apenas el 4.6 %. ¿Lo has notado en tus cuentas?",
+ "slides": [
+  {
+   "title": "Newcomb notó que las primeras páginas de sus tablas se **gastaban** más",
+   "text": "En 1881 dedujo que en muchos datos reales la primera cifra es 1 el 30.1 % de las veces.",
+   "display": "P(d)=\\log_{10}\\!\\Big(1+\\frac{1}{d}\\Big)\\qquad P(1)=\\log_{10}2\\approx 0.301",
+   "layout": "normal"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "tipo": 3,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "curva",
+ "hook": "metafora",
+ "tema_clave": "curva:corazon",
+ "area": "curva del corazón x = 16 sen³t, y = 13 cos t − 5 cos 2t − 2 cos 3t − cos 4t",
+ "key": null,
+ "nivel": "general",
+ "fondo": "formulas",
+ "curva_tipo": "corazon",
+ "serie": "Ecuación del día",
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 392967,
+ "modo": "explotar",
+ "fecha": "2026-12-20",
+ "tema": "curva del corazón: un seno al cubo y cuatro cosenos",
+ "caption": "Ecuación del día: un corazón hecho de ondas.\n\nLa coordenada x es un solo seno al cubo, 16 sen³t. La coordenada y suma cuatro cosenos, de frecuencias 1, 2, 3 y 4, con pesos 13, 5, 2 y 1.\nAl recorrer t de 0 a 2π, esas ondas dibujan un corazón completo, con su hendidura arriba y su punta abajo.\n\nDedícale esta curva a quien tú sabes.\n\n#matebellx #mateguapo #curvas #ecuaciones",
+ "threads": "Hoy toca corazón 💛 Un seno al cubo en x, cuatro cosenos en y, y t que recorre de 0 a 2π. Con eso basta para dibujar este corazón entero. ¿A quién se lo mandarías?",
+ "slides": [
+  {
+   "title": "Este corazón late con un seno al cubo y cuatro **cosenos**",
+   "text": "En $y$ se suman cosenos de frecuencias 1, 2, 3 y 4; en $x$ basta un seno elevado al cubo.",
+   "display": "\\begin{aligned}x&=16\\sin^3 t\\\\ y&=13\\cos t-5\\cos 2t-2\\cos 3t-\\cos 4t\\end{aligned}",
+   "curva": {
+    "tipo": "corazon",
+    "params": {}
+   },
+   "layout": "curva"
+  }
+ ]
+}

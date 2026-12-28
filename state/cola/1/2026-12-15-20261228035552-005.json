@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "infinito",
+ "hook": "asombro",
+ "tema_clave": "idea:infinito",
+ "area": "Número de Champernowne 0.123456789101112…: escribir los naturales en fila da un decimal que contiene cualquier sucesión finita de cifras y es normal en base 10 (Champernowne, 1933).",
+ "key": null,
+ "nivel": "general",
+ "fondo": "red",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202612280350-20",
+ "frase_id": null,
+ "semilla": 420222,
+ "modo": "explotar",
+ "fecha": "2026-12-15",
+ "tema": "número de Champernowne: contiene toda sucesión finita de cifras",
+ "caption": "Tu fecha de nacimiento ya está escrita en este número.\n\nSi escribes los naturales en fila después del punto, 0.123456789101112…, aparece cualquier sucesión finita de cifras: tu cumpleaños, tu teléfono, los primeros mil decimales de π.\nY David Champernowne probó en 1933, siendo estudiante, que cada bloque de cifras aparece con la frecuencia justa: es un número normal en base 10.\n\nMándaselo a quien nunca recuerda tu cumpleaños.\n\n#matebellx #mateguapo #infinito #numeros",
+ "threads": "Me encanta este número 💛 Escribe 0.123456789101112… con todos los naturales en fila. Ahí aparece cualquier sucesión de cifras: tu cumpleaños, tu teléfono, lo que quieras. Champernowne probó en 1933 que además es normal en base 10. ¿Qué número buscarías primero?",
+ "slides": [
+  {
+   "title": "Escribe los números en fila y ahí estará tu **fecha** de nacimiento",
+   "text": "Contiene toda sucesión finita de cifras. Champernowne probó en 1933 que es normal en base 10.",
+   "display": "C_{10}=0.1234567891011121314\\ldots",
+   "layout": "normal"
+  }
+ ]
+}

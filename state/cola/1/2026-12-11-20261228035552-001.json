@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "identidad",
+ "hook": "metafora",
+ "tema_clave": "la fracción continua del número áureo",
+ "area": "la fracción continua del número áureo",
+ "key": null,
+ "nivel": "general",
+ "fondo": "espiral",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 419651,
+ "modo": "explotar",
+ "fecha": "2026-12-11",
+ "tema": "fracción continua del número áureo: φ = 1 + 1/φ",
+ "caption": "El número áureo se contiene a sí mismo.\n\nComo φ = 1 + 1/φ, puedes sustituir φ dentro de sí una y otra vez, y sale una fracción hecha solo de unos que nunca termina.\nSi la cortas en cada paso obtienes 1, 2, 3/2, 5/3, 8/5, 13/8…: cocientes de números de Fibonacci que se acercan a φ = 1.618…\n\nDedícaselo a quien siempre vuelve a ti.\n\n#matebellx #mateguapo #numeroaureo #fibonacci",
+ "threads": "Una de mis fórmulas favoritas 💛 Como φ = 1 + 1/φ, puedes meter φ dentro de sí mismo para siempre: una fracción hecha solo de unos. Y al cortarla salen 3/2, 5/3, 8/5, 13/8… cocientes de Fibonacci que se acercan a 1.618… ¿Lo habías visto así?",
+ "slides": [
+  {
+   "title": "$\\varphi$ se contiene a sí mismo, como un **espejo** frente a otro",
+   "text": "Como $\\varphi=1+1/\\varphi$, la fracción se repite sin fin. Cortarla da 1, 2, 3/2, 5/3, 8/5…",
+   "display": "\\varphi=1+\\cfrac{1}{1+\\cfrac{1}{1+\\cfrac{1}{1+\\cdots}}}",
+   "layout": "normal"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "tipo": 3,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "curva",
+ "hook": "pregunta",
+ "tema_clave": "curva:fourier",
+ "area": "sumas parciales de Fourier de la onda cuadrada con n términos",
+ "key": null,
+ "nivel": "general",
+ "fondo": "formulas",
+ "curva_tipo": "fourier",
+ "serie": "Ecuación del día",
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 102355,
+ "modo": "explotar",
+ "fecha": "2026-12-25",
+ "tema": "una onda cuadrada de esquinas rectas hecha con 12 senos suaves",
+ "caption": "Ecuación del día: esquinas hechas de curvas.\n\nCada término de esta suma es un seno, una curva suave sin ninguna esquina. Aquí se suman 12, de frecuencias 1, 3, 5, …, 23.\nY aun así la suma se parece cada vez más a una onda cuadrada, con saltos verticales y esquinas rectas. Joseph Fourier propuso en 1807 escribir funciones así como sumas de senos.\n\nGuárdalo para cuando algo te parezca imposible de suavizar.\n\n#matebellx #mateguapo #fourier #ondas",
+ "threads": "Esto parece trampa 💛 Sumas 12 senos, todos suaves, sin una sola esquina, y el resultado se parece a una onda cuadrada, con esquinas rectas. Con más senos se parece todavía más. ¿Cuántos senos crees que hacen falta para la esquina perfecta?",
+ "slides": [
+  {
+   "title": "¿Sabías que una esquina recta se puede armar solo con curvas **suaves**?",
+   "text": "Aquí hay 12 senos de frecuencias impares; con más términos, la suma se pega a una onda cuadrada.",
+   "display": "f(x)=\\frac{4}{\\pi}\\sum_{k=1}^{12}\\frac{\\sin\\big((2k-1)x\\big)}{2k-1}",
+   "curva": {
+    "tipo": "fourier",
+    "params": {
+     "n": 12
+    }
+   },
+   "layout": "curva"
+  }
+ ]
+}

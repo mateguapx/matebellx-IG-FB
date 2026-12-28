@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "naturaleza",
+ "hook": "asombro",
+ "tema_clave": "idea:naturaleza",
+ "area": "Coma pitagórica: 12 quintas justas (3/2)¹² no cierran 7 octavas 2⁷; sobran 3¹²/2¹⁹ ≈ 1.0136, y por eso el piano usa temperamento igual con 2^(1/12).",
+ "key": null,
+ "nivel": "general",
+ "fondo": "espiral",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202610190351-26",
+ "frase_id": null,
+ "semilla": 983828,
+ "modo": "explorar",
+ "fecha": "2026-12-25",
+ "tema": "coma pitagórica: 12 quintas no cierran 7 octavas",
+ "caption": "Doce quintas perfectas no caben en siete octavas.\n\nUna quinta justa multiplica la frecuencia por 3/2 y una octava por 2. Si subes 12 quintas llegas casi a la misma nota que con 7 octavas, pero no exactamente: te pasas por un factor de 531441/524288 ≈ 1.0136.\nEse sobrante es la coma pitagórica. El piano moderno la reparte entre sus 12 semitonos, cada uno de razón ¹²√2.\n\nMándaselo a quien toca algún instrumento.\n\n#matebellx #mateguapo #musica #matematicas",
+ "threads": "Un secreto de la música 💛 Doce quintas justas (3/2 cada una) deberían dar siete octavas (2 cada una), pero se pasan: sobra un factor de 3¹²/2¹⁹ ≈ 1.0136. Por eso el piano usa 12 pasos iguales de ¹²√2. ¿Lo sabías?",
+ "slides": [
+  {
+   "title": "Doce quintas perfectas no cierran siete octavas: **sobra** un poquito",
+   "text": "Es la coma pitagórica. El piano la reparte en 12 pasos iguales de $\\sqrt[12]{2}$.",
+   "display": "\\frac{(3/2)^{12}}{2^{7}}=\\frac{3^{12}}{2^{19}}=\\frac{531441}{524288}\\approx 1.0136",
+   "layout": "normal"
+  }
+ ]
+}

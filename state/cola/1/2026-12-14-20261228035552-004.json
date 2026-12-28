@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "infinito",
+ "hook": "pregunta",
+ "tema_clave": "la trompeta de Gabriel",
+ "area": "la trompeta de Gabriel",
+ "key": null,
+ "nivel": "general",
+ "fondo": "espiral",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 614798,
+ "modo": "explorar",
+ "fecha": "2026-12-14",
+ "tema": "la paradoja del pintor en la trompeta de Gabriel",
+ "caption": "Una trompeta que puedes llenar de pintura, pero no pintar por dentro.\n\nAl girar y = 1/x desde x = 1 sale una trompeta infinita. Su volumen es exactamente π, pero su superficie es infinita.\nLa paradoja se deshace al pensarlo bien: la pintura real tiene grosor, y en la punta de la trompeta ya no cabe ni una capa.\n\nGuárdalo para cuando alguien diga que el infinito es fácil.\n\n#matebellx #mateguapo #infinito #calculo",
+ "threads": "Esto me vuela la cabeza 💛 Giras y = 1/x desde x = 1 y sale una trompeta infinita: volumen exactamente π, superficie infinita. Cabe la pintura, pero no alcanza para pintarla. El truco: la pintura real tiene grosor. ¿Cómo se lo explicarías a un amigo?",
+ "slides": [
+  {
+   "title": "¿Sabías que hay trompetas que llenas de pintura y no puedes **pintar**?",
+   "text": "Sale de girar $y=1/x$ desde $x=1$. Torricelli calculó su volumen en el siglo XVII.",
+   "display": "V=\\pi\\int_1^\\infty\\frac{dx}{x^2}=\\pi\\qquad A>2\\pi\\int_1^\\infty\\frac{dx}{x}=\\infty",
+   "layout": "normal"
+  }
+ ]
+}

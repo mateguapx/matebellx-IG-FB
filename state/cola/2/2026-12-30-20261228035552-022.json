@@ -1,0 +1,37 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "curva",
+ "hook": "metafora",
+ "tema_clave": "curva:julia",
+ "area": "conjunto de Julia z → z² + c con c = c_re + i·c_im",
+ "key": "MULTIVARIABLE",
+ "nivel": "uni",
+ "fondo": "formulas",
+ "curva_tipo": "julia",
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 579852,
+ "modo": "explotar",
+ "fecha": "2026-12-30",
+ "tema": "conjunto de Julia con c = −0.52 + 0.57i",
+ "caption": "Toma un punto z del plano complejo y repite z → z² + c una y otra vez, con c = −0.52 + 0.57i.\n\nAlgunos puntos se quedan cerca para siempre; otros salen disparados al infinito. La frontera entre unos y otros es el conjunto de Julia, y tiene detalle a cualquier escala.\nComo este c está dentro del conjunto de Mandelbrot, la figura es una sola pieza.\n\nGuárdalo para cuando quieras ver lo que hace una función de dos variables.\n\n#matebellx #mateguapo #fractales #julia",
+ "threads": "Me hipnotiza 💛 Repite z → z² + c con c = −0.52 + 0.57i. Unos puntos se quedan, otros escapan al infinito, y la frontera entre ellos dibuja esto. Con detalle a cualquier escala. ¿Te quedarías o escaparías?",
+ "slides": [
+  {
+   "title": "La frontera entre **quedarse** y escapar tiene esta forma",
+   "text": "Con $c=-0.52+0.57i$, los puntos de dentro nunca escapan al repetir $z^2+c$; los de fuera huyen.",
+   "display": "z_{n+1}=z_n^2-0.52+0.57\\,i",
+   "curva": {
+    "tipo": "julia",
+    "params": {
+     "c_re": -0.52,
+     "c_im": 0.57
+    }
+   },
+   "layout": "curva"
+  }
+ ]
+}

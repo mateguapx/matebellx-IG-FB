@@ -1,0 +1,30 @@
+{
+ "tipo": 1,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "demostracion",
+ "hook": "metafora",
+ "tema_clave": "idea:demostracion",
+ "area": "Apretones de manos entre n personas: cada una saluda a n − 1 y cada saludo se cuenta dos veces, así que hay n(n − 1)/2; en una reunión de 10 personas son 45 saludos.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "fractal",
+ "curva_tipo": null,
+ "serie": "Domingo de demostraciones",
+ "idea_id": "202611090350-10",
+ "frase_id": null,
+ "semilla": 640382,
+ "modo": "explotar",
+ "fecha": "2026-12-13",
+ "tema": "apretones de manos: n(n − 1)/2; 45 en una reunión de 10",
+ "caption": "¿Cuántos apretones de manos hay en una reunión de 10 personas?\n\nCada persona saluda a las otras 9: eso da 10 · 9 = 90. Pero cada apretón lo contamos dos veces, una desde cada mano.\nAsí que son 90 / 2 = 45. Y en general, con n personas: n(n − 1)/2.\n\nMándaselo a quien organiza las reuniones de tu familia.\n\n#matebellx #mateguapo #demostracion #combinatoria",
+ "threads": "Una prueba que cabe en un saludo 💛 En una reunión de 10 personas, cada quien da 9 apretones: 90. Pero cada apretón tiene dos manos, así que lo contaste dos veces. Son 45. Con n personas, n(n − 1)/2. ¿Cuántos serían en tu salón de clases?",
+ "slides": [
+  {
+   "title": "Cada saludo se cuenta dos veces, porque tiene **dos** manos",
+   "text": "Cada persona saluda a las otras $n-1$; al sumar a todos, cada apretón aparece una vez por cada mano.",
+   "display": "\\text{saludos}=\\frac{n(n-1)}{2}\\qquad n=10\\;\\Rightarrow\\;\\frac{10\\cdot 9}{2}=45",
+   "layout": "normal"
+  }
+ ]
+}

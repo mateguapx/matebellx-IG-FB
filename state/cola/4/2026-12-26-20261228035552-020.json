@@ -1,0 +1,30 @@
+{
+ "tipo": 4,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "infinito",
+ "hook": "historia",
+ "tema_clave": "idea:infinito",
+ "area": "Aquiles y la tortuga (Zenón): si Aquiles corre 10 veces más rápido y la tortuga sale 100 m adelante, la persecución son infinitos tramos 100 + 10 + 1 + 0.1 + … que suman 1000/9 ≈ 111.1 m.",
+ "key": null,
+ "nivel": "general",
+ "fondo": "espiral",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": "202612280350-14",
+ "frase_id": null,
+ "semilla": 683350,
+ "modo": "explotar",
+ "fecha": "2026-12-26",
+ "tema": "Aquiles y la tortuga: 100 + 10 + 1 + … = 1000/9 m",
+ "caption": "Hace unos 2 400 años, Zenón de Elea planteó una paradoja: Aquiles nunca alcanza a la tortuga.\n\nCuando Aquiles llega a donde estaba la tortuga, ella ya avanzó un poco; cuando llega ahí, otro poco más… infinitos tramos.\nPero infinitos tramos pueden sumar algo finito. Si Aquiles va 10 veces más rápido y la tortuga sale 100 m adelante: 100 + 10 + 1 + 0.1 + … = 1000/9 ≈ 111.1 m.\n\nMándaselo a quien dice que nunca llega a tiempo.\n\n#matebellx #mateguapo #infinito #zenon",
+ "threads": "La paradoja de Zenón 💛 Aquiles corre tras la tortuga y cada vez que llega a donde estaba, ella ya avanzó. Infinitos tramos… pero suman algo finito: 100 + 10 + 1 + 0.1 + … = 1000/9 ≈ 111.1 metros. Ahí la alcanza. ¿Te habías topado con esta paradoja?",
+ "slides": [
+  {
+   "title": "Zenón dijo que Aquiles nunca alcanza a la tortuga. Le faltó una **suma**",
+   "text": "Si Aquiles corre 10 veces más rápido y la tortuga sale 100 m adelante, la alcanza a $111.\\overline{1}$ m.",
+   "display": "100+10+1+0.1+\\cdots=\\frac{100}{1-\\frac{1}{10}}=\\frac{1000}{9}",
+   "layout": "normal"
+  }
+ ]
+}

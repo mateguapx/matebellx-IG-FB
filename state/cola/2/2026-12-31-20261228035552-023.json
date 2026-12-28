@@ -1,0 +1,36 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "curva",
+ "hook": "metafora",
+ "tema_clave": "curva:rosa",
+ "area": "rosa polar r = cos(kθ); k entero da k pétalos si es impar y 2k si es par; k fraccionario da rosas entrelazadas",
+ "key": "EDP",
+ "nivel": "uni",
+ "fondo": "geometria",
+ "curva_tipo": "rosa",
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 402405,
+ "modo": "explorar",
+ "fecha": "2026-12-31",
+ "tema": "rosa r = cos 8θ: dieciséis pétalos que cubren la mitad del círculo",
+ "caption": "Dieciséis pétalos y una sola ecuación: r = cos 8θ.\n\nCon k par, la rosa r = cos kθ tiene 2k pétalos. Y pase lo que pase con k, juntos cubren un área de π/2: exactamente la mitad del círculo de radio 1.\nSi subes k, aparecen más pétalos, pero cada uno se adelgaza justo lo necesario para que el total no cambie.\n\nDedícale esta flor a quien tú sabes.\n\n#matebellx #mateguapo #rosapolar #curvas",
+ "threads": "Una flor muy justa 💛 r = cos 8θ tiene 16 pétalos, y su área es π/2, la mitad del círculo. Con 4 pétalos o con 100 (siempre que k sea par) el área no cambia: los pétalos se adelgazan para compensar. ¿Cuánto crees que vale con k impar?",
+ "slides": [
+  {
+   "title": "Dieciséis pétalos que cubren **justo** la mitad del círculo",
+   "text": "Para todo $k$ par, el área de $r=\\cos k\\theta$ es $\\frac{\\pi}{2}$: más pétalos, pero cada vez más delgados.",
+   "display": "r=\\cos(8\\theta)",
+   "curva": {
+    "tipo": "rosa",
+    "params": {
+     "k": 8.0
+    }
+   },
+   "layout": "curva"
+  }
+ ]
+}

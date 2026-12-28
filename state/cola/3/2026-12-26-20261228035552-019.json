@@ -1,0 +1,38 @@
+{
+ "tipo": 3,
+ "kind": "single",
+ "cta": "follow",
+ "formato": "curva",
+ "hook": "asombro",
+ "tema_clave": "curva:hipotrocoide",
+ "area": "espirógrafo interior (hipotrocoide) con radios R, r y distancia d",
+ "key": null,
+ "nivel": "general",
+ "fondo": "formulas",
+ "curva_tipo": "hipotrocoide",
+ "serie": "Ecuación del día",
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 721161,
+ "modo": "explotar",
+ "fecha": "2026-12-26",
+ "tema": "hipotrocoide R = 8, r = 3, d = 5: ocho lazos tras tres vueltas",
+ "caption": "Ecuación del día: un espirógrafo.\n\nUna rueda de radio 3 gira dentro de un aro de radio 8, y un lápiz a distancia 5 de su centro va dejando su huella.\nComo 8 y 3 no tienen divisores comunes, la curva no se cierra hasta que la rueda rodea el aro 3 veces, y en el camino dibuja 8 lazos.\n\nMándaselo a quien jugaba con espirógrafos de niño.\n\n#matebellx #mateguapo #espirografo #curvas",
+ "threads": "Nostalgia de espirógrafo 💛 Una rueda de radio 3 dentro de un aro de radio 8: como 8 y 3 no comparten divisores, el lápiz da 3 vueltas antes de volver al inicio y deja 8 lazos. ¿Tuviste uno de niño?",
+ "slides": [
+  {
+   "title": "Ocho lazos y una sola línea: la rueda rodea el aro **tres** veces",
+   "text": "Con $R=8$ y $r=3$, la curva se cierra tras 3 vueltas, porque $\\frac{8}{3}$ no se simplifica.",
+   "display": "\\begin{aligned}x&=5\\cos t+5\\cos(\\tfrac{5}{3}\\,t)\\\\ y&=5\\sin t-5\\sin(\\tfrac{5}{3}\\,t)\\end{aligned}",
+   "curva": {
+    "tipo": "hipotrocoide",
+    "params": {
+     "R": 8,
+     "r": 3,
+     "d": 5.0
+    }
+   },
+   "layout": "curva"
+  }
+ ]
+}

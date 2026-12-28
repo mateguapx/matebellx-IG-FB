@@ -1,0 +1,30 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "demostracion",
+ "hook": "historia",
+ "tema_clave": "libro:EDO",
+ "area": "sistemas lineales",
+ "key": "EDO",
+ "nivel": "uni",
+ "fondo": "geometria",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 374341,
+ "modo": "explorar",
+ "fecha": "2027-01-03",
+ "tema": "Euler (1743) y la apuesta exponencial: x' = Ax se vuelve Av = λv",
+ "caption": "En 1743, Leonhard Euler resolvió las ecuaciones diferenciales lineales con coeficientes constantes probando soluciones exponenciales.\n\nLa misma apuesta resuelve un sistema x′ = Ax: si x = e^{λt}v, derivar solo multiplica por λ, y todo se reduce a Av = λv.\nUna ecuación diferencial convertida en álgebra: basta encontrar los valores y vectores propios de A.\n\nMándaselo a quien está llevando ecuaciones diferenciales.\n\n#matebellx #mateguapo #ecuacionesdiferenciales #algebralineal",
+ "threads": "Una apuesta que funciona 💛 Euler, en 1743, resolvió ecuaciones lineales con coeficientes constantes probando exponenciales. Con un sistema x′ = Ax pasa igual: x = e^(λt)·v convierte todo en Av = λv. Cálculo vuelto álgebra. ¿Qué te parece más bonito, el truco o el resultado?",
+ "slides": [
+  {
+   "title": "La apuesta de Euler en 1743: probar con $e^{\\lambda t}$ y **acertar**",
+   "text": "Derivar $e^{\\lambda t}$ solo multiplica por $\\lambda$: el sistema se vuelve un problema de valores propios.",
+   "display": "\\begin{aligned}\\mathbf{x}'&=A\\mathbf{x},\\qquad \\mathbf{x}=e^{\\lambda t}\\mathbf{v}\\\\ \\lambda e^{\\lambda t}\\mathbf{v}&=e^{\\lambda t}A\\mathbf{v}\\;\\Rightarrow\\;A\\mathbf{v}=\\lambda\\mathbf{v}\\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

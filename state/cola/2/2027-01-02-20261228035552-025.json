@@ -1,0 +1,30 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "demostracion",
+ "hook": "asombro",
+ "tema_clave": "libro:TRIGONOMETRIA",
+ "area": "ley de senos y cosenos",
+ "key": "TRIGONOMETRIA",
+ "nivel": "bach",
+ "fondo": "trig",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 647196,
+ "modo": "explotar",
+ "fecha": "2027-01-02",
+ "tema": "la ley de cosenos como Pitágoras con corrección",
+ "caption": "La ley de cosenos es el teorema de Pitágoras para cualquier triángulo.\n\nPon el vértice C en el origen y el lado a sobre el eje x. El vértice A queda en (b cos C, b sen C). La distancia de A a B, al cuadrado, da c² = a² + b² − 2ab cos C, usando cos² C + sen² C = 1.\nY cuando el ángulo C es recto, cos C = 0 y vuelve Pitágoras.\n\nMándaselo a quien está estudiando trigonometría.\n\n#matebellx #mateguapo #trigonometria #demostracion",
+ "threads": "Pitágoras ampliado 💛 Para cualquier triángulo, c² = a² + b² − 2ab cos C. Sale de calcular una distancia con coordenadas, y cuando C es recto el coseno vale 0 y vuelve a ser Pitágoras. ¿Qué pasa si C es obtuso?",
+ "slides": [
+  {
+   "title": "La ley de cosenos es Pitágoras con un **término** de corrección",
+   "text": "Si $C=90^\\circ$, entonces $\\cos C=0$ y queda $c^2=a^2+b^2$.",
+   "display": "\\begin{aligned}c^2&=(a-b\\cos C)^2+(b\\sin C)^2\\\\ &=a^2+b^2-2ab\\cos C\\end{aligned}",
+   "layout": "normal"
+  }
+ ]
+}

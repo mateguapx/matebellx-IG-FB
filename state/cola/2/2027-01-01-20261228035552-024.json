@@ -1,0 +1,30 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "demostracion",
+ "hook": "asombro",
+ "tema_clave": "libro:FINANCIERAS",
+ "area": "inflación y valor presente",
+ "key": "FINANCIERAS",
+ "nivel": "bach",
+ "fondo": "lissajous",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 123711,
+ "modo": "explotar",
+ "fecha": "2027-01-01",
+ "tema": "inflación del 5 % anual: el dinero pierde la mitad de su valor en 14.2 años",
+ "caption": "Con una inflación del 5 % anual, los precios se duplican en unos 14.2 años.\n\nLa cuenta sale de despejar n en (1.05)ⁿ = 2: n = ln 2 / ln 1.05 ≈ 14.2.\nDicho al revés: 1000 pesos que recibirás dentro de 14.2 años equivalen hoy a 500. Eso es el valor presente, VF / (1 + i)ⁿ, y es la razón por la que el dinero de hoy vale más que el de mañana.\n\nMándaselo a quien guarda el dinero debajo del colchón.\n\n#matebellx #mateguapo #finanzas #inflacion",
+ "threads": "Una cuenta que cambia cómo ves el dinero 💛 Con 5 % de inflación anual, (1.05)ⁿ = 2 cuando n ≈ 14.2. O sea, en 14.2 años los precios se duplican y tus ahorros sin rendimiento valen la mitad. ¿Cuánta inflación crees que hubo este año?",
+ "slides": [
+  {
+   "title": "Con 5 % de inflación anual, el dinero pierde la **mitad** en 14.2 años",
+   "text": "Por eso 1000 pesos que recibirás dentro de 14.2 años equivalen hoy a solo 500.",
+   "display": "(1.05)^n=2\\;\\Rightarrow\\;n=\\frac{\\ln 2}{\\ln 1.05}\\approx 14.2",
+   "layout": "normal"
+  }
+ ]
+}

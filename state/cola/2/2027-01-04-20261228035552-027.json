@@ -1,0 +1,30 @@
+{
+ "tipo": 2,
+ "kind": "single",
+ "cta": "keyword",
+ "formato": "identidad",
+ "hook": "historia",
+ "tema_clave": "libro:LINEAL",
+ "area": "espacios y subespacios vectoriales",
+ "key": "LINEAL",
+ "nivel": "uni",
+ "fondo": "rejilla",
+ "curva_tipo": null,
+ "serie": null,
+ "idea_id": null,
+ "frase_id": null,
+ "semilla": 153191,
+ "modo": "explorar",
+ "fecha": "2027-01-04",
+ "tema": "fórmula de Grassmann (1844): dim(U+W) = dim U + dim W − dim(U∩W)",
+ "caption": "En 1844, Hermann Grassmann, un profesor de preparatoria en Stettin, publicó un libro sobre espacios de cualquier dimensión.\n\nAhí estaban la independencia lineal, la dimensión y los subespacios. Casi nadie lo entendió entonces; en 1888, Peano partió de sus ideas para definir los espacios vectoriales.\nSuya es esta fórmula: al sumar dos subespacios, lo que comparten se cuenta una sola vez.\n\nMándaselo a alguien que se adelantó a su tiempo.\n\n#matebellx #mateguapo #algebralineal #historia",
+ "threads": "Una historia que me conmueve 💛 Grassmann era profesor de preparatoria y en 1844 publicó las bases del álgebra lineal. Casi nadie lo entendió. Décadas después, Peano usó sus ideas para definir los espacios vectoriales. Suya es dim(U+W) = dim U + dim W − dim(U∩W). ¿Conocías su historia?",
+ "slides": [
+  {
+   "title": "Grassmann la publicó en 1844 y tardaron décadas en **entenderlo**",
+   "text": "Hermann Grassmann, profesor de preparatoria en Stettin, sentó en 1844 las bases del álgebra lineal.",
+   "display": "\\dim(U+W)=\\dim U+\\dim W-\\dim(U\\cap W)",
+   "layout": "normal"
+  }
+ ]
+}
