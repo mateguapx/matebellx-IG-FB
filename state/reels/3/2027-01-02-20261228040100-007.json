@@ -1,0 +1,26 @@
+{
+ "fecha": "2027-01-02",
+ "horario": 3,
+ "figura": {
+  "tipo": "rachas",
+  "semilla": 1,
+  "volados": 200
+ },
+ "arriba": [
+  "lancé una moneda",
+  "200 veces 🪙"
+ ],
+ "explicacion": [
+  "En 200 volados, 96 % de las veces",
+  "hay una racha de 6 o más"
+ ],
+ "cierre": [
+  "El azar de verdad tiene",
+  "**rachas largas**"
+ ],
+ "caption": "Si inventas 200 volados en tu cabeza, casi nunca pones 7 águilas seguidas. Pero en 200 volados reales, el 96 % de las veces aparece una racha de 6 o más iguales.\nAsí se distingue a quien inventa los resultados.\nPruébalo con una moneda y cuéntanos tu racha más larga.\n#matematicas #matebellx #probabilidad",
+ "threads": "Si inventas 200 volados en tu cabeza, casi nunca pones 7 águilas seguidas. Pero con una moneda real, el 96 % de las veces aparece una racha de 6 o más iguales en 200 lanzamientos. Así se distingue a quien inventa los resultados. Pruébalo y cuéntanos tu racha más larga.",
+ "musica": 13,
+ "fondo": "fractal",
+ "semilla": 14
+}

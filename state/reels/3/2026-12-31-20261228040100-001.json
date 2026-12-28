@@ -1,0 +1,24 @@
+{
+ "fecha": "2026-12-31",
+ "horario": 3,
+ "figura": {
+  "tipo": "reloj"
+ },
+ "arriba": [
+  "¿cuántas veces al día",
+  "se enciman? 🕛"
+ ],
+ "explicacion": [
+  "Se alcanzan cada 12/11 de hora",
+  "≈ 1 h 5 min 27 s → 22 al día"
+ ],
+ "cierre": [
+  "11 veces en 12 horas: así se",
+  "**encuentran las manecillas**"
+ ],
+ "caption": "Las manecillas de un reloj no se enciman 24 veces al día, sino 22.\nLa larga le saca una vuelta a la corta cada 12/11 de hora, y entre las 11 y las 12 no le da tiempo: se encuentran justo a las 12:00.\nMándaselo a quien está contando los minutos para el Año Nuevo.\n#matematicas #matebellx #reloj",
+ "threads": "Las manecillas de un reloj no se enciman 24 veces al día, sino 22. La larga le saca una vuelta a la corta cada 12/11 de hora (1 h 5 min 27 s), y entre las 11 y las 12 no le da tiempo: se encuentran justo a las 12:00. Mándaselo a quien está contando los minutos para el Año Nuevo.",
+ "musica": 4,
+ "fondo": "fractal",
+ "semilla": 12
+}

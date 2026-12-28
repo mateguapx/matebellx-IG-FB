@@ -1514,6 +1514,454 @@ class PiCumple(Escena):
             c.rectangle(x0 + (col0 - 0.6) * self.dx, self.y_obj - 30, (len(self.fecha) + 0.2) * self.dx, 60); c.stroke()
 
 
+
+# ================================================================ 33. las manecillas del reloj se enciman 11 veces en 12 h
+class Reloj(Escena):
+    fin = T1 + 0.6
+
+    def __init__(self, f):
+        self.R = 250.0; self.cy = CY - 10
+        self.enc = [12 * k / 11 for k in range(11)]       # horas (desde las 12:00) en que se enciman
+
+    def _h(self, t): return 12 * suave(tramo(t, T0, 4.7)) if t < 4.7 else 12.0
+
+    def guia(self, c):
+        c.set_source_rgba(*col(0, 0.55)); c.set_line_width(2.4); circulo(c, CX, self.cy, self.R); c.stroke()
+        for k in range(60):
+            a = 2 * math.pi * k / 60; l = 22 if k % 5 == 0 else 9
+            c.set_line_width(3 if k % 5 == 0 else 1.4)
+            c.move_to(CX + (self.R - l) * math.sin(a), self.cy - (self.R - l) * math.cos(a))
+            c.line_to(CX + (self.R - 2) * math.sin(a), self.cy - (self.R - 2) * math.cos(a)); c.stroke()
+
+    def trazos(self, t, c):
+        h = self._h(t)
+        for ang, lon, w in ((2 * math.pi * h / 12, 0.55, 7), (2 * math.pi * (h % 1), 0.86, 4)):
+            c.set_source_rgba(*col(0, 0.95)); c.set_line_width(w); c.set_line_cap(cairo.LINE_CAP_ROUND)
+            c.move_to(CX, self.cy); c.line_to(CX + self.R * lon * math.sin(ang), self.cy - self.R * lon * math.cos(ang)); c.stroke()
+        for e in self.enc:
+            if h >= e - 1e-9 and (e > 0 or t > T0 + 0.1):
+                a = 2 * math.pi * e / 12; fl = math.exp(-max(0.0, h - e) * 3)
+                c.set_source_rgba(*col(1, 0.9)); circulo(c, CX + (self.R + 26) * math.sin(a), self.cy - (self.R + 26) * math.cos(a), 9 + 8 * fl); c.fill()
+
+    def encima(self, t, c):
+        h = self._h(t); k = sum(1 for e in self.enc if h >= e - 1e-9) if t > T0 + 0.1 else 0
+        hh = int(h) % 12 or 12; mm = int((h % 1) * 60)
+        c.set_source_rgba(*crema(1)); circulo(c, CX, self.cy, 9); c.fill()
+        texto(c, f"{hh}:{mm:02d}", CX, self.cy + 95, 46, FG, PF, alpha=tramo(t, 0.2, 0.5))
+        tope(c, t, f"se han encimado **{k}** veces", 38, FG, PFI, desde=0.2)
+
+
+# ================================================================ 34. una parábola hecha solo con rectas (arte de hilos)
+class ParabolaHilos(Escena):
+    fin = T1 + 0.8
+
+    def __init__(self, f):
+        self.n = int(f.get("n", 20)); self.L = 300.0; self.cy = CY
+        O = np.array([CX, self.cy])
+        ejes = [np.array(v, float) for v in ((0, -1), (1, 0), (0, 1), (-1, 0))]
+        self.pares = [(O + ejes[k] * self.L, O, O + ejes[(k + 1) % 4] * self.L) for k in range(4)]
+
+    def _lineas(self, A, O, B):
+        n = self.n
+        return [(A + (O - A) * i / n, O + (B - O) * i / n) for i in range(n + 1)]
+
+    def guia(self, c):
+        c.set_source_rgba(*col(0, 0.4)); c.set_line_width(2)
+        for A, O, B in self.pares:
+            c.move_to(*A); c.line_to(*O); c.stroke()
+
+    def trazos(self, t, c):
+        for q, (A, O, B) in enumerate(self.pares):
+            for i, (P, Q) in enumerate(self._lineas(A, O, B)):
+                a = T0 + 0.85 * q + 0.032 * i; u = tramo(t, a, a + 0.25)
+                if u <= 0:
+                    continue
+                fl = 1 - c01((t - a - 0.25) / 0.5)
+                c.set_source_rgba(*col(fl, 0.75)); c.set_line_width(1.8)
+                c.move_to(*P); c.line_to(*(P + (Q - P) * u)); c.stroke()
+        g = tramo(t, 4.3, 4.9)
+        if g > 0:                                   # la envolvente: Bézier cuadrática = arco de parábola
+            c.set_source_rgba(*col(1, 0.95 * g)); c.set_line_width(4.5)
+            for A, O, B in self.pares:
+                s = np.linspace(0, 1, 80)[:, None]
+                pts = (1 - s) ** 2 * A + 2 * s * (1 - s) * O + s ** 2 * B
+                c.move_to(*pts[0])
+                for p in pts[1:]:
+                    c.line_to(*p)
+                c.stroke()
+
+    def encima(self, t, c):
+        k = min(4 * (self.n + 1), int(max(0.0, t - T0) / 0.85 * (self.n + 1))) if t < T0 + 3.4 else 4 * (self.n + 1)
+        pie(c, t, f"{k} rectas", 40, FG, PFI, desde=T0)
+
+
+# ================================================================ 35. las torres de Hanói
+def _hanoi(n, a, b, c_, out):
+    if n:
+        _hanoi(n - 1, a, c_, b, out); out.append((n, a, c_)); _hanoi(n - 1, b, a, c_, out)
+
+
+class Hanoi(Escena):
+    fin = T1 + 0.4
+
+    def __init__(self, f):
+        self.n = int(f.get("discos", 5)); self.mov = []; _hanoi(self.n, 0, 1, 2, self.mov)
+        self.xs = [CX - 215, CX, CX + 215]; self.yb = 1040.0; self.h = 34.0
+        self.dur = (4.6 - T0) / len(self.mov)
+
+    def _estado(self, k):
+        pos = [list(range(self.n, 0, -1)), [], []]
+        for d, a, b in self.mov[:k]:
+            pos[a].pop(); pos[b].append(d)
+        return pos
+
+    def _ancho(self, d): return 60 + 140 * (d - 1) / max(1, self.n - 1)
+
+    def guia(self, c):
+        c.set_source_rgba(*col(0, 0.5)); c.set_line_width(3)
+        c.move_to(CX - 330, self.yb + 2); c.line_to(CX + 330, self.yb + 2); c.stroke()
+        for x in self.xs:
+            c.move_to(x, self.yb); c.line_to(x, self.yb - (self.n + 2) * self.h); c.stroke()
+
+    def _k(self, t):
+        m = max(0.0, t - T0) / self.dur
+        return min(len(self.mov), int(m)), min(1.0, m - int(m)) if m < len(self.mov) else 0.0
+
+    def trazos(self, t, c):
+        k, fr = self._k(t); pos = self._estado(k)
+        mueve = self.mov[k] if k < len(self.mov) and t > T0 else None
+        if mueve:
+            pos[mueve[1]].pop()
+        for p, pila in enumerate(pos):
+            for j, d in enumerate(pila):
+                self._disco(c, d, self.xs[p], self.yb - (j + 0.5) * self.h, 0)
+        if mueve:
+            d, a, b = mueve
+            ya = self.yb - (len(pos[a]) + 0.5) * self.h; yb = self.yb - (len(pos[b]) + 0.5) * self.h
+            ytop = self.yb - (self.n + 3) * self.h
+            u = suave(fr)
+            if u < 1 / 3:
+                x, y = self.xs[a], lerp(ya, ytop, u * 3)
+            elif u < 2 / 3:
+                x, y = lerp(self.xs[a], self.xs[b], u * 3 - 1), ytop
+            else:
+                x, y = self.xs[b], lerp(ytop, yb, u * 3 - 2)
+            self._disco(c, d, x, y, 1)
+
+    def _disco(self, c, d, x, y, flash):
+        w = self._ancho(d); h = self.h - 6; r = h / 2
+        c.new_sub_path(); c.arc(x - w / 2 + r, y, r, math.pi / 2, 3 * math.pi / 2); c.arc(x + w / 2 - r, y, r, -math.pi / 2, math.pi / 2); c.close_path()
+        c.set_source_rgba(*col(flash, 0.25 + 0.1 * (d % 2))); c.fill_preserve()
+        c.set_source_rgba(*col(flash, 0.95)); c.set_line_width(2.4); c.stroke()
+
+    def encima(self, t, c):
+        k, _ = self._k(t)
+        tope(c, t, f"movimientos: **{k}**", 40, FG, PFI, desde=0.2)
+
+
+# ================================================================ 36. cuatro bichos que se persiguen (curva de persecución)
+class Persecucion(Escena):
+    fin = T1 + 0.6
+
+    def __init__(self, f):
+        self.m = int(f.get("bichos", 4)); L = 270.0
+        P = np.array([[CX + L * math.cos(2 * math.pi * k / self.m + math.pi / 4), CY - L * math.sin(2 * math.pi * k / self.m + math.pi / 4)] for k in range(self.m)])
+        self.lado = float(np.hypot(*(P[1] - P[0])))
+        dt = self.lado / 3000; self.tr = [P.copy()]; self.dist = [0.0]
+        while np.hypot(*(P[1] - P[0])) > 2.0:
+            d = np.roll(P, -1, 0) - P; d /= np.hypot(d[:, 0], d[:, 1])[:, None]
+            P = P + d * dt; self.tr.append(P.copy()); self.dist.append(self.dist[-1] + dt)
+        self.tr = np.array(self.tr); self.N = len(self.tr)
+
+    def _i(self, t): return int((self.N - 1) * suave(tramo(t, T0, 4.7)))
+
+    def trazos(self, t, c):
+        i = self._i(t)
+        paso = max(1, self.N // 22)
+        for j in range(0, i + 1, paso):            # los "cuadrados" que forman los bichos en cada instante
+            c.set_source_rgba(*col(0, 0.45)); c.set_line_width(1.6); poligono(c, [tuple(p) for p in self.tr[j]]); c.stroke()
+        c.set_source_rgba(*col(1, 0.95)); c.set_line_width(3)
+        for b in range(self.m):
+            c.move_to(*self.tr[0, b])
+            for p in self.tr[1:i + 1:3, b]:
+                c.line_to(*p)
+            c.line_to(*self.tr[i, b]); c.stroke()
+
+    def encima(self, t, c):
+        i = self._i(t)
+        for b in range(self.m):
+            c.set_source_rgba(*crema(1)); circulo(c, *self.tr[i, b], 9); c.fill()
+        fr = self.dist[i] / self.lado
+        tope(c, t, f"cada uno ha caminado **{fr:.2f}** lados", 36, FG, PFI, desde=0.2)
+
+
+# ================================================================ 37. doblar una hoja 42 veces (crecimiento exponencial)
+class DoblarPapel(Escena):
+    fin = T1 + 0.6
+
+    def __init__(self, f):
+        self.N = int(f.get("dobleces", 42)); self.g0 = 1e-4          # grosor de la hoja: 0.1 mm en metros
+        self.marcas = [(1e-4, "una hoja"), (1.7, "una persona"), (8849.0, "el Everest"), (3.844e8, "la Luna")]
+        self.yb, self.yt = 1130.0, 660.0
+        self.lmin, self.lmax = math.log10(1e-4), math.log10(1e-4 * 2 ** self.N)
+
+    def _y(self, m): return self.yb - (self.yb - self.yt) * (math.log10(m) - self.lmin) / (self.lmax - self.lmin)
+
+    def _n(self, t): return self.N * tramo(t, T0, 4.6)
+
+    def guia(self, c):
+        c.set_source_rgba(*col(0, 0.35)); c.set_line_width(2); c.move_to(330, self.yt - 10); c.line_to(330, self.yb); c.stroke()
+        for m, _ in self.marcas:
+            y = self._y(m); c.set_line_width(1.4); c.set_source_rgba(*col(0, 0.3))
+            c.move_to(330, y); c.line_to(760, y); c.stroke()
+
+    def trazos(self, t, c):
+        n = self._n(t); y = self._y(self.g0 * 2 ** n)
+        c.rectangle(345, y, 70, self.yb - y); c.set_source_rgba(*col(0.3, 0.35)); c.fill_preserve()
+        c.set_source_rgba(*col(1, 0.95)); c.set_line_width(2.6); c.stroke()
+
+    def encima(self, t, c):
+        n = self._n(t); g = self.g0 * 2 ** int(n)
+        for m, nom in self.marcas:
+            ok = self.g0 * 2 ** n >= m
+            texto(c, f"**{nom}**" if ok else nom, 440, self._y(m) - 22, 34, FG, PFI, "i", alpha=tramo(t, 0.2, 0.5) * (1 if ok else 0.6))
+        if g < 1:
+            s = f"{g * 1000:,.1f} mm".replace(",", " ")
+        elif g < 1000:
+            s = f"{g:,.1f} m".replace(",", " ")
+        else:
+            s = f"{g / 1000:,.0f} km".replace(",", " ")
+        tope(c, t, f"doblez {int(n)}:  **{s}**", 40, FG, PF, desde=0.2)
+
+
+# ================================================================ 38. el teorema de Tales (ángulo en el semicírculo)
+class Tales(Escena):
+    fin = 13.0
+
+    def __init__(self, f):
+        self.R = 300.0; self.cy = CY + 120
+        self.A = np.array([CX - self.R, self.cy]); self.B = np.array([CX + self.R, self.cy])
+
+    def _ang(self, t):                                  # el punto va y viene por el semicírculo todo el video
+        return math.pi * (0.5 + 0.42 * math.sin(2 * math.pi * (t - T0) / 4.6)) if t > T0 else math.pi * 0.5
+
+    def guia(self, c):
+        c.set_source_rgba(*col(0, 0.5)); c.set_line_width(2.4)
+        c.arc_negative(CX, self.cy, self.R, 0, -math.pi); c.close_path(); c.stroke()
+
+    def trazos(self, t, c):
+        a = self._ang(t); P = np.array([CX + self.R * math.cos(a), self.cy - self.R * math.sin(a)])
+        u = tramo(t, 0.3, 0.8)
+        c.set_source_rgba(*col(1, 0.95 * u)); c.set_line_width(3.2)
+        c.move_to(*self.A); c.line_to(*P); c.line_to(*self.B); c.stroke()
+        d1 = (self.A - P) / np.hypot(*(self.A - P)); d2 = (self.B - P) / np.hypot(*(self.B - P)); s = 30
+        c.set_line_width(2.4); c.move_to(*(P + d1 * s)); c.line_to(*(P + d1 * s + d2 * s)); c.line_to(*(P + d2 * s)); c.stroke()
+
+    def encima(self, t, c):
+        a = self._ang(t); P = np.array([CX + self.R * math.cos(a), self.cy - self.R * math.sin(a)])
+        for q in (self.A, self.B):
+            c.set_source_rgba(*crema(1)); circulo(c, *q, 7); c.fill()
+        c.set_source_rgba(*crema(1)); circulo(c, *P, 10); c.fill()
+        o = (P - np.array([CX, self.cy])); o /= np.hypot(*o)
+        texto(c, "**90°**", *(P + o * 48), 38, FG, PF, alpha=tramo(t, 0.6, 0.9))
+
+
+# ================================================================ 39. rachas al lanzar una moneda 200 veces
+def racha_mas_larga(xs):
+    mejor, ini, k = 1, 0, 0
+    for i in range(1, len(xs) + 1):
+        if i == len(xs) or xs[i] != xs[k]:
+            if i - k > mejor:
+                mejor, ini = i - k, k
+            k = i
+    return mejor, ini
+
+
+class Rachas(Escena):
+    fin = T1 + 0.6
+
+    def __init__(self, f):
+        rng = np.random.default_rng(int(f.get("semilla", 3))); self.n = int(f.get("volados", 200))
+        self.x = rng.integers(0, 2, self.n); self.largo, self.ini = racha_mas_larga(list(self.x))
+        self.cols = 20; self.sp = 30.0
+        self.x0 = CX - (self.cols - 1) * self.sp / 2; self.y0 = 640.0
+
+    def _p(self, i): return self.x0 + (i % self.cols) * self.sp, self.y0 + (i // self.cols) * self.sp * 1.6
+
+    def trazos(self, t, c):
+        g = tramo(t, 4.2, 4.7)
+        if g > 0:
+            c.set_source_rgba(*col(1, 0.9 * g)); c.set_line_width(3)
+            for i in range(self.ini, self.ini + self.largo):
+                x, y = self._p(i); circulo(c, x, y, 17); c.stroke()
+
+    def encima(self, t, c):
+        k = int(self.n * tramo(t, T0, 4.0))
+        for i in range(k):
+            x, y = self._p(i)
+            if self.x[i]:
+                c.set_source_rgba(*oro(1)); circulo(c, x, y, 10); c.fill()
+            else:
+                c.set_source_rgba(*crema(0.9)); c.set_line_width(2.2); circulo(c, x, y, 9); c.stroke()
+        tope(c, t, "● águila    ○ sol", 34, FG, PFI, desde=0.2)
+        lado = "águilas" if self.x[self.ini] else "soles"
+        pie(c, t, f"volados: {k}", 40, FG, PFI, desde=T0) if t < 4.4 else \
+            texto(c, f"**{self.largo} {lado} seguidos**", CX, 1128, 44, FG, PF, alpha=tramo(t, 4.4, 4.8))
+
+
+# ================================================================ 40. el algoritmo de Euclides con cuadrados
+class EuclidesCuadrados(Escena):
+    fin = T1 + 0.8
+
+    def __init__(self, f):
+        a, b = int(f.get("a", 52)), int(f.get("b", 20)); self.a, self.b = a, b
+        self.s = min(620 / a, 560 / b); W_, H_ = a * self.s, b * self.s
+        x, y, w, h = CX - W_ / 2, CY - H_ / 2, float(a), float(b)
+        self.rect = (x, y, W_, H_); self.cuad = []
+        while w > 0 and h > 0:
+            if w >= h:
+                self.cuad.append((x, y, h)); x += h * self.s; w -= h
+            else:
+                self.cuad.append((x, y, w)); y += w * self.s; h -= w
+        self.mcd = int(self.cuad[-1][2])
+
+    def guia(self, c):
+        c.set_source_rgba(*col(0, 0.55)); c.set_line_width(2.4); c.rectangle(*self.rect); c.stroke()
+
+    def _a(self, i): return T0 + 0.6 * i
+
+    def trazos(self, t, c):
+        for i, (x, y, l) in enumerate(self.cuad):
+            a = self._a(i); u = tramo(t, a, a + 0.4)
+            if u <= 0:
+                continue
+            ult = i == len(self.cuad) - 1; fl = 1 if ult else 1 - c01((t - a - 0.4) / 0.4)
+            L = l * self.s
+            c.rectangle(x + 3, y + 3, (L - 6) * out_cubic(u), L - 6)
+            c.set_source_rgba(*col(fl, 0.13 + 0.12 * ult)); c.fill_preserve()
+            c.set_source_rgba(*col(fl, 0.95)); c.set_line_width(2.4); c.stroke()
+
+    def encima(self, t, c):
+        for i, (x, y, l) in enumerate(self.cuad):
+            L = l * self.s
+            texto(c, str(int(l)), x + L / 2, y + L / 2, int(min(64, max(26, L * 0.35))), FG, PFI, alpha=tramo(t, self._a(i) + 0.3, self._a(i) + 0.6))
+        texto(c, f"{self.a} × {self.b}", CX, self.rect[1] - 40, 40, FG, PF, alpha=tramo(t, 0.2, 0.5))
+        fin_ = self._a(len(self.cuad) - 1) + 0.6
+        texto(c, f"mcd({self.a}, {self.b}) = **{self.mcd}**", CX, self.rect[1] + self.rect[3] + 50, 44, FG, PF, alpha=tramo(t, fin_, fin_ + 0.4))
+
+
+# ================================================================ 41. la curva del dragón (doblar una tira de papel)
+def _dragon(k):
+    P = np.array([[0.0, 0.0], [1.0, 0.0]])
+    for _ in range(k):
+        e = P[-1]; R = np.array([[0, -1], [1, 0]])
+        Q = (P[::-1][1:] - e) @ R.T + e
+        P = np.vstack([P, Q])
+    return P
+
+
+class Dragon(Escena):
+    fin = T1 + 0.4
+
+    def __init__(self, f):
+        self.K = int(f.get("dobleces", 12))
+        self.base = [_dragon(k) for k in range(self.K)]
+        self.dur = (4.7 - T0) / self.K
+
+    def _curva(self, t):
+        m = min(self.K - 1e-6, max(0.0, t - T0) / self.dur); k = int(m); u = suave((m - k) * 1.25)
+        P = self.base[k]; e = P[-1]; a = math.pi / 2 * u
+        R = np.array([[math.cos(a), -math.sin(a)], [math.sin(a), math.cos(a)]])
+        Q = (P[::-1][1:] - e) @ R.T + e
+        return np.vstack([P, Q]), k
+
+    def _ajuste(self, k):
+        F = _dragon(k + 1); mn, mx = F.min(0), F.max(0)
+        s = min(600 / (mx - mn)[0], 560 / max(1e-9, (mx - mn)[1]) if (mx - mn)[1] > 0 else 1e9)
+        return s, (mn + mx) / 2
+
+    def trazos(self, t, c):
+        P, k = self._curva(t)
+        s0, c0 = self._ajuste(k)
+        if k + 1 < self.K:
+            s1, c1 = self._ajuste(k + 1); v = suave(tramo(max(0.0, t - T0) / self.dur - k, 0.8, 1.0))
+            s0, c0 = lerp(s0, s1, v), c0 + (c1 - c0) * v
+        X = (P - c0) * s0 * np.array([1, -1]) + np.array([CX, CY])
+        n = len(X); c.set_line_width(max(1.4, 4.5 - 0.3 * k)); c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_line_join(cairo.LINE_JOIN_ROUND)
+        h = n // 2
+        for seg, fl in ((X[:h + 1], 0.0), (X[h:], 1.0)):
+            c.set_source_rgba(*col(fl, 0.95)); c.move_to(*seg[0])
+            for p in seg[1:]:
+                c.line_to(*p)
+            c.stroke()
+
+    def encima(self, t, c):
+        _, k = self._curva(t)
+        tope(c, t, f"doblez **{k + 1}**", 40, FG, PFI, desde=0.2)
+
+
+# ================================================================ 42. el teorema de Morley (trisectrices)
+def _cruce(P, d1, Q, d2):
+    M = np.array([d1, -d2]).T; s = np.linalg.solve(M, Q - P); return P + d1 * s[0]
+
+
+def morley(A, B, C):
+    V = [np.array(A, float), np.array(B, float), np.array(C, float)]
+    def ang(i):
+        p, q, r = V[i], V[(i + 1) % 3], V[(i + 2) % 3]
+        u, v = q - p, r - p; return math.acos(np.dot(u, v) / np.hypot(*u) / np.hypot(*v))
+    def rot(v, a): return np.array([v[0] * math.cos(a) - v[1] * math.sin(a), v[0] * math.sin(a) + v[1] * math.cos(a)])
+    def tri(i, j):                                   # trisectriz desde V[i] más cercana al lado V[i]V[j]
+        k = 3 - i - j; d = V[j] - V[i]; d /= np.hypot(*d)
+        a = ang(i) / 3; cand = [rot(d, a), rot(d, -a)]
+        e = V[k] - V[i]
+        return max(cand, key=lambda w: np.dot(w, e / np.hypot(*e)))
+    pts = []
+    for i, j in ((1, 2), (2, 0), (0, 1)):
+        pts.append(_cruce(V[i], tri(i, j), V[j], tri(j, i)))
+    return pts
+
+
+class Morley(Escena):
+    fin = 13.0
+
+    def __init__(self, f):
+        pass
+
+    def _V(self, t):
+        w = 2 * math.pi * max(0.0, t - T0) / 6.5
+        return [(CX - 300 + 30 * math.sin(w), 1100.0), (CX + 300, 1100.0 - 25 * math.sin(w * 0.7)),
+                (CX - 90 + 230 * math.sin(w + 0.6), 640 + 30 * math.cos(w))]
+
+    def trazos(self, t, c):
+        V = [np.array(v) for v in self._V(t)]; M = morley(*V)
+        u = tramo(t, 0.3, 0.8); g = tramo(t, 1.6, 2.2)
+        c.set_source_rgba(*col(0, 0.9 * u)); c.set_line_width(2.6); poligono(c, [tuple(v) for v in V]); c.stroke()
+        tr = tramo(t, 0.8, 1.6)
+        c.set_source_rgba(*col(0, 0.35 * tr)); c.set_line_width(1.5)
+        for m, (i, j) in zip(M, ((1, 2), (2, 0), (0, 1))):
+            for k in (i, j):
+                c.move_to(*V[k]); c.line_to(*(V[k] + (m - V[k]) * tr)); c.stroke()
+        if g > 0:
+            poligono(c, [tuple(m) for m in M]); c.set_source_rgba(*col(1, 0.3 * g)); c.fill_preserve()
+            c.set_source_rgba(*col(1, 0.95 * g)); c.set_line_width(3); c.stroke()
+
+    def encima(self, t, c):
+        V = [np.array(v) for v in self._V(t)]; M = morley(*V)
+        tope(c, t, "tres lados iguales, siempre", 36, FG, PFI, desde=2.2)
+
+
+# ---------------------------------------------------------------- conceptos pendientes (ronda del 27 dic 2026)
+# Programados arriba y usados en la semana del 31 dic: reloj, parabola_hilos, hanoi, persecucion, doblar_papel, tales,
+# rachas, euclides_cuadrados, dragon, morley. Siguientes por programar (uno por reel, sin repetir):
+# criba de Eratóstenes · copo de Koch (perímetro infinito) · teorema de Pick · cuatro colores en un mapa (Voronoi) ·
+# lúnulas de Hipócrates · elipse del jardinero (dos clavos y un hilo) · contar hasta 1023 con los dedos (binario) ·
+# esfera y cilindro de Arquímedes (2/3) · teorema de Napoleón · cicloide (rueda que rueda, arco 8r) ·
+# ley de los grandes números (proporción de águilas → 1/2) · suma de dos dados (el 7 sale 6/36) ·
+# granos de trigo en el ajedrez (2⁶⁴ − 1) · teorema de Viviani · triángulos en un círculo (ángulo inscrito) ·
+# empaquetamiento de círculos (hexagonal 90.7 %) · curva de Hilbert · problema de la aguja de Kakeya · camino de Euler ·
+# el juego de la vida de Conway.
+
 ESCENAS = {
     "sierpinski": Sierpinski, "mandelbrot_zoom": MandelbrotZoom, "teseracto": Teseracto, "hotel_hilbert": HotelHilbert,
     "circulo_rectangulo": CirculoRectangulo, "cubo_desarrollo": CuboDesarrollo, "panal": Panal, "mobius": Mobius,
@@ -1523,4 +1971,7 @@ ESCENAS = {
     "collatz": Collatz, "ulam": Ulam, "pascal_fibonacci": PascalFibonacci, "pi_camino": PiCamino, "fibo_phi": FiboPhi,
     "pendulo_doble": PenduloDoble, "onda_pendulos": OndaPendulos, "catenaria": Catenaria,
     "braquistocrona": Braquistocrona, "circulo_maximo": CirculoMaximo, "rumor": Rumor, "pi_cumple": PiCumple,
+    "reloj": Reloj, "parabola_hilos": ParabolaHilos, "hanoi": Hanoi, "persecucion": Persecucion,
+    "doblar_papel": DoblarPapel, "tales": Tales, "rachas": Rachas, "euclides_cuadrados": EuclidesCuadrados,
+    "dragon": Dragon, "morley": Morley,
 }

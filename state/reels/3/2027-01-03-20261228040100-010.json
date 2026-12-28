@@ -1,0 +1,24 @@
+{
+ "fecha": "2027-01-03",
+ "horario": 3,
+ "figura": {
+  "tipo": "morley"
+ },
+ "arriba": [
+  "el triángulo cambia",
+  "pero esto no 👀"
+ ],
+ "explicacion": [
+  "Divide cada ángulo en tres partes",
+  "y une los cruces vecinos"
+ ],
+ "cierre": [
+  "Frank Morley lo descubrió en 1899:",
+  "el **teorema de Morley**"
+ ],
+ "caption": "Toma cualquier triángulo, parte cada ángulo en tres partes iguales y une los cruces vecinos de esas líneas: siempre sale un triángulo equilátero.\nFrank Morley lo descubrió en 1899, y es de los teoremas más sorprendentes de la geometría.\nSíguenos para más geometría que parece magia.\n#matematicas #matebellx #geometria",
+ "threads": "Toma cualquier triángulo, parte cada ángulo en tres partes iguales y une los cruces vecinos de esas líneas: siempre, siempre sale un triángulo equilátero. Frank Morley lo descubrió en 1899. Síguenos para más geometría que parece magia.",
+ "musica": 15,
+ "fondo": "fractal",
+ "semilla": 12
+}

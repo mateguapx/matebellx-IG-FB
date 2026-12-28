@@ -1,0 +1,25 @@
+{
+ "fecha": "2027-01-01",
+ "horario": 2,
+ "figura": {
+  "tipo": "hanoi",
+  "discos": 5
+ },
+ "arriba": [
+  "muévelos sin poner",
+  "uno grande arriba 🗼"
+ ],
+ "explicacion": [
+  "Con n discos se necesitan 2ⁿ − 1",
+  "5 discos → 2⁵ − 1 = 31"
+ ],
+ "cierre": [
+  "Lo inventó Édouard Lucas en 1883:",
+  "las **torres de Hanói**"
+ ],
+ "caption": "Con 5 discos el mínimo es 31 movimientos; cada disco extra duplica el trabajo y suma uno.\nLa leyenda habla de 64 discos de oro: a un movimiento por segundo, serían unos 585 mil millones de años.\nSíguenos para ver más juegos con trampa matemática.\n#matematicas #matebellx #acertijos",
+ "threads": "Torres de Hanói: mueve todos los discos a otra varilla, uno a la vez, sin poner nunca uno grande sobre uno chico. Con 5 discos el mínimo es 31 movimientos, y con n discos, 2ⁿ − 1. La leyenda habla de 64 discos de oro: a un movimiento por segundo, serían unos 585 mil millones de años.",
+ "musica": 9,
+ "fondo": "fractal",
+ "semilla": 14
+}

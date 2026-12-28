@@ -1,0 +1,24 @@
+{
+ "fecha": "2027-01-02",
+ "horario": 2,
+ "figura": {
+  "tipo": "tales"
+ },
+ "arriba": [
+  "mueve el punto",
+  "a donde quieras 👆"
+ ],
+ "explicacion": [
+  "Une el punto con los extremos:",
+  "el ángulo siempre mide 90°"
+ ],
+ "cierre": [
+  "Se le atribuye a Tales de Mileto:",
+  "el **teorema de Tales**"
+ ],
+ "caption": "Toma cualquier punto del semicírculo y únelo con los extremos del diámetro: el ángulo que se forma mide 90°, siempre.\nTiene más de 2 500 años y se le atribuye a Tales de Mileto.\nSíguenos para ver una demostración bonita cada día.\n#matematicas #matebellx #geometria",
+ "threads": "Toma cualquier punto del semicírculo y únelo con los extremos del diámetro: el ángulo en ese punto mide 90°, siempre, lo muevas a donde lo muevas. Tiene más de 2 500 años y se le atribuye a Tales de Mileto. Síguenos para ver una demostración bonita cada día.",
+ "musica": 22,
+ "fondo": "fractal",
+ "semilla": 12
+}

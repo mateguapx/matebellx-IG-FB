@@ -1,0 +1,25 @@
+{
+ "fecha": "2027-01-03",
+ "horario": 2,
+ "figura": {
+  "tipo": "dragon",
+  "dobleces": 12
+ },
+ "arriba": [
+  "doblé una tira",
+  "de papel 12 veces 🐉"
+ ],
+ "explicacion": [
+  "Dobla una tira a la mitad n veces",
+  "y ábrela con ángulos de 90°"
+ ],
+ "cierre": [
+  "Sus tramos nunca se enciman:",
+  "la **curva del dragón**"
+ ],
+ "caption": "Dobla una tira de papel a la mitad, otra vez, otra vez… y luego ábrela dejando cada doblez en ángulo recto. Lo que aparece es la curva del dragón, estudiada por los físicos de la NASA John Heighway, Bruce Banks y William Harter en los años sesenta.\nMándaselo a alguien que ama el origami.\n#matematicas #matebellx #fractales",
+ "threads": "Dobla una tira de papel a la mitad, otra vez, otra vez… y ábrela dejando cada doblez en ángulo recto. Con cada doblez la figura se duplica girada 90°, y aparece la curva del dragón: sus tramos nunca se enciman. Mándaselo a alguien que ama el origami.",
+ "musica": 29,
+ "fondo": "fractal",
+ "semilla": 9
+}

@@ -1,0 +1,26 @@
+{
+ "fecha": "2027-01-03",
+ "horario": 1,
+ "figura": {
+  "tipo": "euclides_cuadrados",
+  "a": 52,
+  "b": 20
+ },
+ "arriba": [
+  "corta cuadrados",
+  "hasta que no sobre ✂️"
+ ],
+ "explicacion": [
+  "El último cuadrado mide el MCD",
+  "52 × 20 → mcd = 4"
+ ],
+ "cierre": [
+  "Está en los Elementos de Euclides:",
+  "el **algoritmo de Euclides**"
+ ],
+ "caption": "Para hallar el máximo común divisor de 52 y 20, corta el cuadrado más grande que quepa, y repite con lo que sobra. El último cuadrado mide 4, y 4 es el MCD.\nEuclides lo escribió en sus Elementos hace unos 2 300 años y se sigue usando en las computadoras.\nGuárdalo para tu próxima tarea.\n#matematicas #matebellx #numeros",
+ "threads": "Para hallar el máximo común divisor de 52 y 20, recorta del rectángulo el cuadrado más grande que quepa y repite con lo que sobra. El último cuadrado mide 4, y ese es el MCD. Euclides lo escribió hace unos 2 300 años y las computadoras lo siguen usando. Guárdalo para tu próxima tarea.",
+ "musica": 6,
+ "fondo": "fractal",
+ "semilla": 8
+}
