@@ -24,15 +24,15 @@
    "hook": "dato_preciso",
    "tema": "0.999… = 1 con 10x − x = 9",
    "fondo": "formulas",
-   "score": 4.067,
+   "score": 4.137,
    "metricas": {
-    "reach": 7405,
+    "reach": 7517,
     "shares": 10,
-    "saved": 42,
-    "follows": 6,
-    "profile_visits": 24,
-    "views": 22204,
-    "likes": 421,
+    "saved": 44,
+    "follows": 7,
+    "profile_visits": 25,
+    "views": 22615,
+    "likes": 433,
     "comments": 0
    }
   },
@@ -42,14 +42,14 @@
    "hook": "asombro",
    "tema": "frase de Euclides",
    "fondo": "geometria",
-   "score": 3.627,
+   "score": 3.631,
    "metricas": {
-    "reach": 40,
+    "reach": 41,
     "shares": 1,
     "saved": 1,
     "follows": 0,
     "profile_visits": 3,
-    "views": 78,
+    "views": 80,
     "likes": 6,
     "comments": 0
    }
@@ -57,32 +57,14 @@
  ],
  "bottom": [
   {
-   "titulo": "La campana cambia de curvatura **justo** a una desviación del centro",
-   "formato": "curva",
-   "hook": "asombro",
-   "tema": "puntos de inflexión de la campana de Gauss en x = ±1",
-   "fondo": "formulas",
-   "score": 0.35,
-   "metricas": {
-    "reach": 24,
-    "shares": 0,
-    "saved": 0,
-    "follows": 0,
-    "profile_visits": 0,
-    "views": 53,
-    "likes": 1,
-    "comments": 0
-   }
-  },
-  {
    "titulo": "$\\pi$ vive **escondido** dentro de la campana de Gauss",
    "formato": "curva",
    "hook": "metafora",
    "tema": "π dentro de la campana de Gauss: el área bajo e^(−x²/2) es √(2π)",
    "fondo": "geometria",
-   "score": 0.328,
+   "score": 0.358,
    "metricas": {
-    "reach": 22,
+    "reach": 23,
     "shares": 0,
     "saved": 0,
     "follows": 0,
@@ -98,7 +80,7 @@
    "hook": "historia",
    "tema": "Pitágoras por reacomodo y la tablilla babilónica Plimpton 322",
    "fondo": "geometria",
-   "score": 0.32,
+   "score": 0.353,
    "metricas": {
     "reach": 19,
     "shares": 0,
@@ -107,6 +89,24 @@
     "profile_visits": 0,
     "views": 38,
     "likes": 2,
+    "comments": 0
+   }
+  },
+  {
+   "titulo": "¿Sabías que $\\pi$ se esconde en un producto de **fracciones**?",
+   "formato": "identidad",
+   "hook": "pregunta",
+   "tema": "producto de Wallis π/2 = 2/1 · 2/3 · 4/3 · 4/5 · …",
+   "fondo": "espiral",
+   "score": 0.352,
+   "metricas": {
+    "reach": 19,
+    "shares": 0,
+    "saved": 0,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 43,
+    "likes": 0,
     "comments": 0
    }
   }
