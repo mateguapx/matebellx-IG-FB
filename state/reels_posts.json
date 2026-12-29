@@ -1081,5 +1081,26 @@
   "fb_id": "1513904914179312",
   "th_id": "17908323357377211",
   "ts": "2026-12-29T11:29:40+00:00"
+ },
+ {
+  "fecha": "2026-12-29",
+  "horario": 1,
+  "figura": {
+   "tipo": "mobius"
+  },
+  "arriba": [
+   "esta cinta tiene",
+   "una sola cara 🐜"
+  ],
+  "cierre": [
+   "Una superficie de un solo lado:",
+   "la **cinta de Möbius**"
+  ],
+  "musica": 21,
+  "semilla": 14,
+  "ig_id": "18123482663605462",
+  "fb_id": "3812315449298414",
+  "th_id": "18115209539258531",
+  "ts": "2026-12-29T22:52:12+00:00"
  }
 ]
