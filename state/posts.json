@@ -11501,5 +11501,31 @@
   "ig_id": "17923181136542720",
   "fb_id": "1382195514976052_122130511317500466",
   "th_id": "18124150949319880"
+ },
+ {
+  "id": "20261229-0000-t1",
+  "ts": "2026-12-29T00:01:56+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "identidad",
+  "hook": "dato_preciso",
+  "tema_clave": "el número 1729 de Hardy y Ramanujan",
+  "area": "el número 1729 de Hardy y Ramanujan",
+  "key": null,
+  "nivel": "general",
+  "fondo": "espiral",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "1729: suma de dígitos por su reverso (1, 81, 1458, 1729)",
+  "titulo": "Suma sus dígitos, voltea el resultado, multiplica: vuelve **1729**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17983424034178907",
+  "fb_id": "1382195514976052_122130656637500466",
+  "th_id": "18039031445676652"
  }
 ]
