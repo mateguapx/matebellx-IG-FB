@@ -1060,5 +1060,26 @@
   "fb_id": "2266512087587795",
   "th_id": "18153492556572555",
   "ts": "2026-12-29T04:22:23+00:00"
+ },
+ {
+  "fecha": "2026-12-27",
+  "horario": 3,
+  "figura": {
+   "tipo": "angulos_triangulo"
+  },
+  "arriba": [
+   "corté las esquinas",
+   "de un triángulo ✂️"
+  ],
+  "cierre": [
+   "En todo triángulo, la suma de",
+   "sus **ángulos** es 180°"
+  ],
+  "musica": 23,
+  "semilla": 7,
+  "ig_id": "18123863825100954",
+  "fb_id": "1513904914179312",
+  "th_id": "17908323357377211",
+  "ts": "2026-12-29T11:29:40+00:00"
  }
 ]
