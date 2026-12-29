@@ -1017,5 +1017,26 @@
   "fb_id": "1721879349588232",
   "th_id": "17928533088222231",
   "ts": "2026-12-28T12:05:23+00:00"
+ },
+ {
+  "fecha": "2026-12-28",
+  "horario": 1,
+  "figura": {
+   "tipo": "cubo_desarrollo"
+  },
+  "arriba": [
+   "así se ve un dado",
+   "desarmado 🎲"
+  ],
+  "cierre": [
+   "Esta figura de cruz es un",
+   "**desarrollo** del cubo"
+  ],
+  "musica": 0,
+  "semilla": 8,
+  "ig_id": "17981056028942303",
+  "fb_id": "1202145562322040",
+  "th_id": "18135889660868694",
+  "ts": "2026-12-29T01:14:36+00:00"
  }
 ]
