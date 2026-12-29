@@ -11527,5 +11527,31 @@
   "ig_id": "17983424034178907",
   "fb_id": "1382195514976052_122130656637500466",
   "th_id": "18039031445676652"
+ },
+ {
+  "id": "20261229-0208-t2",
+  "ts": "2026-12-29T02:09:11+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "demostracion",
+  "hook": "pregunta",
+  "tema_clave": "libro:TRIGONOMETRIA",
+  "area": "ecuaciones trigonométricas",
+  "key": "TRIGONOMETRIA",
+  "nivel": "bach",
+  "fondo": "formulas",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "sen x + cos x = √2 sen(x + π/4): nunca pasa de √2",
+  "titulo": "¿Sabías que seno más coseno **nunca** pasa de $\\sqrt{2}$?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18113178662460453",
+  "fb_id": "1382195514976052_122130670449500466",
+  "th_id": "18358566013269274"
  }
 ]
