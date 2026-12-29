@@ -11579,5 +11579,31 @@
   "ig_id": "18139510471792033",
   "fb_id": "1382195514976052_122130701217500466",
   "th_id": "17880919437586776"
+ },
+ {
+  "id": "20261229-0906-t4",
+  "ts": "2026-12-29T09:07:56+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "naturaleza",
+  "hook": "metafora",
+  "tema_clave": "idea:naturaleza",
+  "area": "Las pompas de jabón son esféricas porque la esfera encierra el mayor volumen con la menor superficie (desigualdad isoperimétrica, probada en 3D por Schwarz en 1884).",
+  "key": null,
+  "nivel": "general",
+  "fondo": "lissajous",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202610260350-28",
+  "frase_id": null,
+  "tema": "pompas de jabón y la desigualdad isoperimétrica en 3D",
+  "titulo": "Una pompa de jabón **abraza** el mayor aire con la menor piel",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18113793653575694",
+  "fb_id": "1382195514976052_122130716841500466",
+  "th_id": "18079175321769421"
  }
 ]
