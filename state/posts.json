@@ -11670,5 +11670,31 @@
   "ig_id": "18122938475045755",
   "fb_id": "1382195514976052_122130951303500466",
   "th_id": "18109820681421625"
+ },
+ {
+  "id": "20261230-0002-t2",
+  "ts": "2026-12-30T00:03:34+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "identidad",
+  "hook": "asombro",
+  "tema_clave": "libro:GEOMETRIA",
+  "area": "la hipérbola",
+  "key": "GEOMETRIA",
+  "nivel": "bach",
+  "fondo": "geometria",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "y = 1/x es una hipérbola girada 45°",
+  "titulo": "La gráfica de $y=1/x$ es una hipérbola **girada** 45°",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17902015356420754",
+  "fb_id": "1382195514976052_122130965355500466",
+  "th_id": "18162898702520156"
  }
 ]
