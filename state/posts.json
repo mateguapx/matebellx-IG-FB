@@ -11696,5 +11696,31 @@
   "ig_id": "17902015356420754",
   "fb_id": "1382195514976052_122130965355500466",
   "th_id": "18162898702520156"
+ },
+ {
+  "id": "20261230-0536-t3",
+  "ts": "2026-12-30T05:37:06+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "metafora",
+  "tema_clave": "curva:corazon",
+  "area": "curva del corazón x = 16 sen³t, y = 13 cos t − 5 cos 2t − 2 cos 3t − cos 4t",
+  "key": null,
+  "nivel": "general",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": "corazon",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "curva del corazón: un seno al cubo y cuatro cosenos",
+  "titulo": "Este corazón late con un seno al cubo y cuatro **cosenos**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17952720501072457",
+  "fb_id": "1382195514976052_122131035765500466",
+  "th_id": "17921080074561772"
  }
 ]
