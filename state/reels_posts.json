@@ -1126,5 +1126,26 @@
   "fb_id": "1785860255838823",
   "th_id": "18105463868558519",
   "ts": "2026-12-30T02:58:18+00:00"
+ },
+ {
+  "fecha": "2026-12-29",
+  "horario": 3,
+  "figura": {
+   "tipo": "serie_geometrica"
+  },
+  "arriba": [
+   "me comí la mitad",
+   "y luego otra mitad… 🍰"
+  ],
+  "cierre": [
+   "Una suma infinita que da 1:",
+   "la **serie geométrica**"
+  ],
+  "musica": 5,
+  "semilla": 8,
+  "ig_id": "18184445389387228",
+  "fb_id": "2362113944585807",
+  "th_id": "18135503813486063",
+  "ts": "2026-12-30T11:03:58+00:00"
  }
 ]
