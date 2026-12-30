@@ -11722,5 +11722,31 @@
   "ig_id": "17952720501072457",
   "fb_id": "1382195514976052_122131035765500466",
   "th_id": "17921080074561772"
+ },
+ {
+  "id": "20261230-0859-t4",
+  "ts": "2026-12-30T09:00:32+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "demostracion",
+  "hook": "dato_preciso",
+  "tema_clave": "idea:demostracion",
+  "area": "Ningún cuadrado perfecto termina en 2, 3, 7 u 8: la última cifra de n² depende solo de la última de n, y 0², 1², …, 9² terminan solo en 0, 1, 4, 5, 6 o 9.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "espiral",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": "Domingo de demostraciones",
+  "idea_id": "202612280350-05",
+  "frase_id": null,
+  "tema": "ningún cuadrado perfecto termina en 2, 3, 7 u 8",
+  "titulo": "Ningún cuadrado perfecto termina en **2, 3, 7 u 8**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18000922673841231",
+  "fb_id": "1382195514976052_122131061577500466",
+  "th_id": "18197268343404792"
  }
 ]
