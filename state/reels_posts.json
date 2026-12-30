@@ -1147,5 +1147,26 @@
   "fb_id": "2362113944585807",
   "th_id": "18135503813486063",
   "ts": "2026-12-30T11:03:58+00:00"
+ },
+ {
+  "fecha": "2026-12-30",
+  "horario": 1,
+  "figura": {
+   "tipo": "braquistocrona"
+  },
+  "arriba": [
+   "¿cuál llega primero?",
+   "la recta o la curva 🏁"
+  ],
+  "cierre": [
+   "El camino más rápido es la",
+   "**braquistócrona**"
+  ],
+  "musica": 12,
+  "semilla": 9,
+  "ig_id": "18101561822158022",
+  "fb_id": "4173914416246763",
+  "th_id": "18122837993089974",
+  "ts": "2026-12-30T22:55:35+00:00"
  }
 ]
