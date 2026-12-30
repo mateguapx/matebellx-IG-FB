@@ -1102,5 +1102,29 @@
   "fb_id": "3812315449298414",
   "th_id": "18115209539258531",
   "ts": "2026-12-29T22:52:12+00:00"
+ },
+ {
+  "fecha": "2026-12-29",
+  "horario": 2,
+  "figura": {
+   "tipo": "rumor",
+   "nodos": 130,
+   "contagio": 0.22,
+   "semilla": 4
+  },
+  "arriba": [
+   "así se vuelve viral",
+   "una canción 🎵"
+  ],
+  "cierre": [
+   "Este crecimiento dibuja una",
+   "**curva en S**"
+  ],
+  "musica": 28,
+  "semilla": 7,
+  "ig_id": "18137456128747350",
+  "fb_id": "1785860255838823",
+  "th_id": "18105463868558519",
+  "ts": "2026-12-30T02:58:18+00:00"
  }
 ]
