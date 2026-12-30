@@ -11788,5 +11788,31 @@
   "ig_id": "18000922673841231",
   "fb_id": "1382195514976052_122131061577500466",
   "th_id": "18197268343404792"
+ },
+ {
+  "id": "20261230-2059-t1",
+  "ts": "2026-12-30T21:00:31+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "naturaleza",
+  "hook": "asombro",
+  "tema_clave": "hexágonos en los panales",
+  "area": "hexágonos en los panales",
+  "key": null,
+  "nivel": "general",
+  "fondo": "lissajous",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "solo triángulos, cuadrados y hexágonos regulares cubren el plano; el hexágono con menos borde",
+  "titulo": "Solo tres polígonos regulares cubren el plano sin **huecos**",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18230064637349657",
+  "fb_id": "1382195514976052_122131176603500466",
+  "th_id": "18094320191302230"
  }
 ]
