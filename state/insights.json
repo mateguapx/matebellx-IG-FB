@@ -1,38 +1,20 @@
 {
  "top": [
   {
-   "titulo": "El símbolo ∞ nació en 1655. Su **ecuación** llegó en 1694",
-   "formato": "curva",
-   "hook": "asombro",
-   "tema": "Wallis y el símbolo ∞ (1655); Bernoulli y la lemniscata (1694)",
-   "fondo": "formulas",
-   "score": 5.0,
-   "metricas": {
-    "reach": 466,
-    "shares": 2,
-    "saved": 11,
-    "follows": 3,
-    "profile_visits": 3,
-    "views": 800,
-    "likes": 38,
-    "comments": 0
-   }
-  },
-  {
    "titulo": "$0.999\\ldots$ no se acerca a 1: **es** 1",
    "formato": "infinito",
    "hook": "dato_preciso",
    "tema": "0.999… = 1 con 10x − x = 9",
    "fondo": "formulas",
-   "score": 4.114,
+   "score": 4.474,
    "metricas": {
-    "reach": 7671,
+    "reach": 7737,
     "shares": 10,
-    "saved": 45,
+    "saved": 46,
     "follows": 7,
     "profile_visits": 25,
-    "views": 22977,
-    "likes": 436,
+    "views": 23230,
+    "likes": 441,
     "comments": 0
    }
   },
@@ -42,34 +24,70 @@
    "hook": "asombro",
    "tema": "frase de Euclides",
    "fondo": "geometria",
-   "score": 3.619,
+   "score": 3.625,
    "metricas": {
-    "reach": 41,
+    "reach": 43,
     "shares": 1,
     "saved": 1,
     "follows": 0,
     "profile_visits": 3,
-    "views": 80,
+    "views": 86,
     "likes": 6,
+    "comments": 0
+   }
+  },
+  {
+   "titulo": "¿Sabías que las espirales de un girasol se cuentan con **Fibonacci**?",
+   "formato": "naturaleza",
+   "hook": "pregunta",
+   "tema": "las espirales del girasol: 34 y 55, dos Fibonacci seguidos",
+   "fondo": "lissajous",
+   "score": 3.407,
+   "metricas": {
+    "reach": 28,
+    "shares": 0,
+    "saved": 1,
+    "follows": 1,
+    "profile_visits": 0,
+    "views": 78,
+    "likes": 1,
     "comments": 0
    }
   }
  ],
  "bottom": [
   {
-   "titulo": "En este infinito, el **producto** de dos distancias nunca cambia",
+   "titulo": "¿Sabías que esta flor sale de una rueda **girando** alrededor de otra?",
    "formato": "curva",
-   "hook": "asombro",
-   "tema": "lemniscata: producto de distancias a los focos constante (1/2 en r² = cos 2θ)",
+   "hook": "pregunta",
+   "tema": "epitrocoide: rueda de radio 1 alrededor de una de radio 5, cinco lazos",
    "fondo": "rejilla",
-   "score": 0.359,
+   "score": 0.366,
    "metricas": {
-    "reach": 28,
+    "reach": 16,
+    "shares": 0,
+    "saved": 0,
+    "follows": 0,
+    "profile_visits": 1,
+    "views": 33,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "titulo": "Una pompa de jabón **abraza** el mayor aire con la menor piel",
+   "formato": "naturaleza",
+   "hook": "metafora",
+   "tema": "pompas de jabón y la desigualdad isoperimétrica en 3D",
+   "fondo": "lissajous",
+   "score": 0.36,
+   "metricas": {
+    "reach": 18,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 90,
+    "views": 54,
     "likes": 0,
     "comments": 0
    }
@@ -80,33 +98,15 @@
    "hook": "pregunta",
    "tema": "producto de Wallis π/2 = 2/1 · 2/3 · 4/3 · 4/5 · …",
    "fondo": "espiral",
-   "score": 0.347,
+   "score": 0.351,
    "metricas": {
-    "reach": 19,
+    "reach": 20,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 43,
+    "views": 53,
     "likes": 0,
-    "comments": 0
-   }
-  },
-  {
-   "titulo": "¿Sabías que esta flor sale de una rueda **girando** alrededor de otra?",
-   "formato": "curva",
-   "hook": "pregunta",
-   "tema": "epitrocoide: rueda de radio 1 alrededor de una de radio 5, cinco lazos",
-   "fondo": "rejilla",
-   "score": 0.342,
-   "metricas": {
-    "reach": 15,
-    "shares": 0,
-    "saved": 0,
-    "follows": 0,
-    "profile_visits": 1,
-    "views": 31,
-    "likes": 1,
     "comments": 0
    }
   }
