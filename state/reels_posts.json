@@ -1168,5 +1168,26 @@
   "fb_id": "4173914416246763",
   "th_id": "18122837993089974",
   "ts": "2026-12-30T22:55:35+00:00"
+ },
+ {
+  "fecha": "2026-12-30",
+  "horario": 2,
+  "figura": {
+   "tipo": "pascal_fibonacci"
+  },
+  "arriba": [
+   "el triángulo de Pascal",
+   "esconde a Fibonacci 🤫"
+  ],
+  "cierre": [
+   "Aparecen, uno tras otro, los",
+   "números de **Fibonacci**"
+  ],
+  "musica": 19,
+  "semilla": 12,
+  "ig_id": "17982329505155990",
+  "fb_id": "2089848285027742",
+  "th_id": "17965326552278669",
+  "ts": "2026-12-31T02:56:55+00:00"
  }
 ]
