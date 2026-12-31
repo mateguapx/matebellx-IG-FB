@@ -11866,5 +11866,31 @@
   "ig_id": "17985034110159097",
   "fb_id": "1382195514976052_122131231329500466",
   "th_id": "17895828753689701"
+ },
+ {
+  "id": "20261231-0858-t4",
+  "ts": "2026-12-31T08:59:11+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "demostracion",
+  "hook": "pregunta",
+  "tema_clave": "idea:demostracion",
+  "area": "Si eliges 6 números del 1 al 10, dos de ellos son consecutivos y por lo tanto no tienen divisores comunes: las parejas {1,2}, {3,4}, …, {9,10} son solo 5 cajas (argumento de Erdős para n + 1 números de 1 a 2n).",
+  "key": null,
+  "nivel": "general",
+  "fondo": "primos",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202611090350-08",
+  "frase_id": null,
+  "tema": "de 6 números del 1 al 10, dos son consecutivos y primos entre sí",
+  "titulo": "¿Sabías que de 6 números del 1 al 10, dos no comparten **ningún** divisor?",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18202853008395780",
+  "fb_id": "1382195514976052_122131253799500466",
+  "th_id": "17985028584129713"
  }
 ]

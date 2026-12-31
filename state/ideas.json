@@ -627,7 +627,7 @@
   "formato": "demostracion",
   "idea": "Si eliges 6 números del 1 al 10, dos de ellos son consecutivos y por lo tanto no tienen divisores comunes: las parejas {1,2}, {3,4}, …, {9,10} son solo 5 cajas (argumento de Erdős para n + 1 números de 1 a 2n).",
   "creada": "20261109",
-  "usada": null
+  "usada": "2026-12-31T08:59:11+00:00"
  },
  {
   "id": "202611090350-09",
