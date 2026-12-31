@@ -11969,5 +11969,31 @@
   "ig_id": "17904194667396741",
   "fb_id": "1382195514976052_122131379421500466",
   "th_id": "18133803865860847"
+ },
+ {
+  "id": "20261231-2357-t2",
+  "ts": "2026-12-31T23:59:06+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "curva",
+  "hook": "metafora",
+  "tema_clave": "curva:rosa",
+  "area": "rosa polar r = cos(kθ); k entero da k pétalos si es impar y 2k si es par; k fraccionario da rosas entrelazadas",
+  "key": "EDP",
+  "nivel": "uni",
+  "fondo": "geometria",
+  "modo": "explorar",
+  "curva_tipo": "rosa",
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "rosa r = cos 8θ: dieciséis pétalos que cubren la mitad del círculo",
+  "titulo": "Dieciséis pétalos que cubren **justo** la mitad del círculo",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18039578555888030",
+  "fb_id": "1382195514976052_122131398975500466",
+  "th_id": "18137468020757433"
  }
 ]
