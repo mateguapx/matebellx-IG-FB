@@ -1189,5 +1189,26 @@
   "fb_id": "2089848285027742",
   "th_id": "17965326552278669",
   "ts": "2026-12-31T02:56:55+00:00"
+ },
+ {
+  "fecha": "2026-12-30",
+  "horario": 3,
+  "figura": {
+   "tipo": "panal"
+  },
+  "arriba": [
+   "las abejas sabían",
+   "más mate que tú 🐝"
+  ],
+  "cierre": [
+   "Lo demostró Thomas Hales en 1999:",
+   "la **conjetura del panal**"
+  ],
+  "musica": 26,
+  "semilla": 14,
+  "ig_id": "18108934337027121",
+  "fb_id": "926419067198080",
+  "th_id": "17879331909640429",
+  "ts": "2026-12-31T11:26:43+00:00"
  }
 ]
