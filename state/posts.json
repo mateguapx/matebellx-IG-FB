@@ -11943,5 +11943,31 @@
   "ig_id": "18202853008395780",
   "fb_id": "1382195514976052_122131253799500466",
   "th_id": "17985028584129713"
+ },
+ {
+  "id": "20261231-2108-t1",
+  "ts": "2026-12-31T21:09:50+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "identidad",
+  "hook": "metafora",
+  "tema_clave": "la fracción continua del número áureo",
+  "area": "la fracción continua del número áureo",
+  "key": null,
+  "nivel": "general",
+  "fondo": "espiral",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "fracción continua del número áureo: φ = 1 + 1/φ",
+  "titulo": "$\\varphi$ se contiene a sí mismo, como un **espejo** frente a otro",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "17904194667396741",
+  "fb_id": "1382195514976052_122131379421500466",
+  "th_id": "18133803865860847"
  }
 ]
