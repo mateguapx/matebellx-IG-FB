@@ -11814,5 +11814,31 @@
   "ig_id": "18230064637349657",
   "fb_id": "1382195514976052_122131176603500466",
   "th_id": "18094320191302230"
+ },
+ {
+  "id": "20261231-0015-t2",
+  "ts": "2026-12-31T00:16:46+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "curva",
+  "hook": "metafora",
+  "tema_clave": "curva:julia",
+  "area": "conjunto de Julia z → z² + c con c = c_re + i·c_im",
+  "key": "MULTIVARIABLE",
+  "nivel": "uni",
+  "fondo": "formulas",
+  "modo": "explotar",
+  "curva_tipo": "julia",
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "conjunto de Julia con c = −0.52 + 0.57i",
+  "titulo": "La frontera entre **quedarse** y escapar tiene esta forma",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18038182202870724",
+  "fb_id": "1382195514976052_122131196667500466",
+  "th_id": "18143586373787127"
  }
 ]
