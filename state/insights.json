@@ -6,15 +6,15 @@
    "hook": "dato_preciso",
    "tema": "0.999… = 1 con 10x − x = 9",
    "fondo": "formulas",
-   "score": 4.474,
+   "score": 5.0,
    "metricas": {
-    "reach": 7737,
+    "reach": 7783,
     "shares": 10,
     "saved": 46,
     "follows": 7,
     "profile_visits": 25,
-    "views": 23230,
-    "likes": 441,
+    "views": 23447,
+    "likes": 443,
     "comments": 0
    }
   },
@@ -24,14 +24,14 @@
    "hook": "asombro",
    "tema": "frase de Euclides",
    "fondo": "geometria",
-   "score": 3.625,
+   "score": 3.618,
    "metricas": {
-    "reach": 43,
+    "reach": 44,
     "shares": 1,
     "saved": 1,
     "follows": 0,
     "profile_visits": 3,
-    "views": 86,
+    "views": 87,
     "likes": 6,
     "comments": 0
    }
@@ -44,12 +44,12 @@
    "fondo": "lissajous",
    "score": 3.407,
    "metricas": {
-    "reach": 28,
+    "reach": 29,
     "shares": 0,
     "saved": 1,
     "follows": 1,
     "profile_visits": 0,
-    "views": 78,
+    "views": 79,
     "likes": 1,
     "comments": 0
    }
@@ -57,37 +57,37 @@
  ],
  "bottom": [
   {
-   "titulo": "¿Sabías que esta flor sale de una rueda **girando** alrededor de otra?",
-   "formato": "curva",
-   "hook": "pregunta",
-   "tema": "epitrocoide: rueda de radio 1 alrededor de una de radio 5, cinco lazos",
-   "fondo": "rejilla",
-   "score": 0.366,
-   "metricas": {
-    "reach": 16,
-    "shares": 0,
-    "saved": 0,
-    "follows": 0,
-    "profile_visits": 1,
-    "views": 33,
-    "likes": 1,
-    "comments": 0
-   }
-  },
-  {
    "titulo": "Una pompa de jabón **abraza** el mayor aire con la menor piel",
    "formato": "naturaleza",
    "hook": "metafora",
    "tema": "pompas de jabón y la desigualdad isoperimétrica en 3D",
    "fondo": "lissajous",
-   "score": 0.36,
+   "score": 0.38,
    "metricas": {
-    "reach": 18,
+    "reach": 20,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 54,
+    "views": 60,
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  {
+   "titulo": "En este infinito, el **producto** de dos distancias nunca cambia",
+   "formato": "curva",
+   "hook": "asombro",
+   "tema": "lemniscata: producto de distancias a los focos constante (1/2 en r² = cos 2θ)",
+   "fondo": "rejilla",
+   "score": 0.376,
+   "metricas": {
+    "reach": 30,
+    "shares": 0,
+    "saved": 0,
+    "follows": 0,
+    "profile_visits": 0,
+    "views": 92,
     "likes": 0,
     "comments": 0
    }
@@ -98,14 +98,14 @@
    "hook": "pregunta",
    "tema": "producto de Wallis π/2 = 2/1 · 2/3 · 4/3 · 4/5 · …",
    "fondo": "espiral",
-   "score": 0.351,
+   "score": 0.369,
    "metricas": {
-    "reach": 20,
+    "reach": 22,
     "shares": 0,
     "saved": 0,
     "follows": 0,
     "profile_visits": 0,
-    "views": 53,
+    "views": 57,
     "likes": 0,
     "comments": 0
    }
