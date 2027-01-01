@@ -1253,5 +1253,26 @@
   "fb_id": "1502542242946814",
   "th_id": "18016429334771421",
   "ts": "2027-01-01T03:04:12+00:00"
+ },
+ {
+  "fecha": "2026-12-31",
+  "horario": 3,
+  "figura": {
+   "tipo": "reloj"
+  },
+  "arriba": [
+   "¿cuántas veces al día",
+   "se enciman? 🕛"
+  ],
+  "cierre": [
+   "11 veces en 12 horas: así se",
+   "**encuentran las manecillas**"
+  ],
+  "musica": 4,
+  "semilla": 12,
+  "ig_id": "18102840554693537",
+  "fb_id": "4643281299256222",
+  "th_id": "18102532661450572",
+  "ts": "2027-01-01T11:38:06+00:00"
  }
 ]
