@@ -11995,5 +11995,31 @@
   "ig_id": "18039578555888030",
   "fb_id": "1382195514976052_122131398975500466",
   "th_id": "18137468020757433"
+ },
+ {
+  "id": "20270101-0557-t3",
+  "ts": "2027-01-01T05:58:25+00:00",
+  "tipo": 3,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "curva",
+  "hook": "metafora",
+  "tema_clave": "curva:espiral_arquimedes",
+  "area": "espiral de Arquímedes r = θ",
+  "key": null,
+  "nivel": "general",
+  "fondo": "geometria",
+  "modo": "explotar",
+  "curva_tipo": "espiral_arquimedes",
+  "serie": "Ecuación del día",
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "Arquímedes: la primera vuelta de la espiral encierra un tercio del círculo",
+  "titulo": "La primera vuelta de esta espiral abraza **un tercio** de su círculo",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18146889505625028",
+  "fb_id": "1382195514976052_122131446591500466",
+  "th_id": "18069769649797744"
  }
 ]
