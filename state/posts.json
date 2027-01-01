@@ -12100,5 +12100,31 @@
   "ig_id": "18105014135556421",
   "fb_id": "1382195514976052_122131478325500466",
   "th_id": "18016481859005900"
+ },
+ {
+  "id": "20270101-2131-t1",
+  "ts": "2027-01-01T21:32:31+00:00",
+  "tipo": 1,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "frase",
+  "hook": "asombro",
+  "tema_clave": "frase:Joseph Fourier",
+  "area": "El estudio profundo de la naturaleza es la fuente más fecunda de descubrimientos matemáticos.",
+  "key": null,
+  "nivel": "general",
+  "fondo": "lissajous",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": "fourier-naturaleza",
+  "tema": "frase de Joseph Fourier",
+  "titulo": "El estudio profundo de la naturaleza es la fuente más fecunda de descubrimientos matemáticos.",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18100133300185374",
+  "fb_id": "1382195514976052_122131624203500466",
+  "th_id": "18448506334183484"
  }
 ]
