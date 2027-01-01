@@ -12021,5 +12021,31 @@
   "ig_id": "18146889505625028",
   "fb_id": "1382195514976052_122131446591500466",
   "th_id": "18069769649797744"
+ },
+ {
+  "id": "20270101-0919-t4",
+  "ts": "2027-01-01T09:21:00+00:00",
+  "tipo": 4,
+  "kind": "single",
+  "cta": "follow",
+  "formato": "naturaleza",
+  "hook": "historia",
+  "tema_clave": "idea:naturaleza",
+  "area": "Número de besos: alrededor de una esfera caben exactamente 12 esferas iguales que la toquen; Newton y Gregory lo discutieron en 1694 y se probó en 1953 (Schütte y van der Waerden).",
+  "key": null,
+  "nivel": "general",
+  "fondo": "fractal",
+  "modo": "explorar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": "202612070350-10",
+  "frase_id": null,
+  "tema": "número de besos: Newton dijo 12, Gregory 13; probado en 1953",
+  "titulo": "Newton dijo 12 y Gregory, 13. La **respuesta** tardó 259 años",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18105014135556421",
+  "fb_id": "1382195514976052_122131478325500466",
+  "th_id": "18016481859005900"
  }
 ]
