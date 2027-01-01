@@ -1274,5 +1274,27 @@
   "fb_id": "4643281299256222",
   "th_id": "18102532661450572",
   "ts": "2027-01-01T11:38:06+00:00"
+ },
+ {
+  "fecha": "2027-01-01",
+  "horario": 1,
+  "figura": {
+   "tipo": "parabola_hilos",
+   "n": 20
+  },
+  "arriba": [
+   "puras líneas rectas",
+   "y sale una curva 🧵"
+  ],
+  "cierre": [
+   "Lo que envuelven las rectas",
+   "es una **parábola**"
+  ],
+  "musica": 17,
+  "semilla": 8,
+  "ig_id": "18146204092621944",
+  "fb_id": "2286648405564084",
+  "th_id": "18433176616159497",
+  "ts": "2027-01-01T22:52:38+00:00"
  }
 ]
