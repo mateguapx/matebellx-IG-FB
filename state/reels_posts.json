@@ -1232,5 +1232,26 @@
   "fb_id": "1678824267327400",
   "th_id": "18237410989332905",
   "ts": "2026-12-31T22:48:59+00:00"
+ },
+ {
+  "fecha": "2026-12-31",
+  "horario": 2,
+  "figura": {
+   "tipo": "fibo_phi"
+  },
+  "arriba": [
+   "divide un Fibonacci",
+   "entre el anterior 🌀"
+  ],
+  "cierre": [
+   "Todos se acercan al",
+   "**número áureo**: 1.618…"
+  ],
+  "musica": 10,
+  "semilla": 8,
+  "ig_id": "18131344055473553",
+  "fb_id": "1502542242946814",
+  "th_id": "18016429334771421",
+  "ts": "2027-01-01T03:04:12+00:00"
  }
 ]
