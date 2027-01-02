@@ -12126,5 +12126,31 @@
   "ig_id": "18100133300185374",
   "fb_id": "1382195514976052_122131624203500466",
   "th_id": "18448506334183484"
+ },
+ {
+  "id": "20270102-0024-t2",
+  "ts": "2027-01-02T00:25:52+00:00",
+  "tipo": 2,
+  "kind": "single",
+  "cta": "keyword",
+  "formato": "demostracion",
+  "hook": "asombro",
+  "tema_clave": "libro:FINANCIERAS",
+  "area": "inflación y valor presente",
+  "key": "FINANCIERAS",
+  "nivel": "bach",
+  "fondo": "lissajous",
+  "modo": "explotar",
+  "curva_tipo": null,
+  "serie": null,
+  "idea_id": null,
+  "frase_id": null,
+  "tema": "inflación del 5 % anual: el dinero pierde la mitad de su valor en 14.2 años",
+  "titulo": "Con 5 % de inflación anual, el dinero pierde la **mitad** en 14.2 años",
+  "respuesta": "",
+  "puntaje_idea": null,
+  "ig_id": "18357446845270002",
+  "fb_id": "1382195514976052_122131787337500466",
+  "th_id": "18126962392955199"
  }
 ]
