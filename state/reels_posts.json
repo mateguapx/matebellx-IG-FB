@@ -1296,5 +1296,27 @@
   "fb_id": "2286648405564084",
   "th_id": "18433176616159497",
   "ts": "2027-01-01T22:52:38+00:00"
+ },
+ {
+  "fecha": "2027-01-01",
+  "horario": 2,
+  "figura": {
+   "tipo": "hanoi",
+   "discos": 5
+  },
+  "arriba": [
+   "muévelos sin poner",
+   "uno grande arriba 🗼"
+  ],
+  "cierre": [
+   "Lo inventó Édouard Lucas en 1883:",
+   "las **torres de Hanói**"
+  ],
+  "musica": 9,
+  "semilla": 14,
+  "ig_id": "18384799552208881",
+  "fb_id": "1079345715179459",
+  "th_id": "18113309837339128",
+  "ts": "2027-01-02T02:51:46+00:00"
  }
 ]
