@@ -1318,5 +1318,27 @@
   "fb_id": "1079345715179459",
   "th_id": "18113309837339128",
   "ts": "2027-01-02T02:51:46+00:00"
+ },
+ {
+  "fecha": "2027-01-01",
+  "horario": 3,
+  "figura": {
+   "tipo": "persecucion",
+   "bichos": 4
+  },
+  "arriba": [
+   "4 bichos se persiguen",
+   "¿dónde se topan? 🐞"
+  ],
+  "cierre": [
+   "Se encuentran en el centro y cada",
+   "uno traza una **espiral logarítmica**"
+  ],
+  "musica": 26,
+  "semilla": 9,
+  "ig_id": "18095398340516118",
+  "fb_id": "1817393556007609",
+  "th_id": "18360813166280213",
+  "ts": "2027-01-02T10:43:29+00:00"
  }
 ]
